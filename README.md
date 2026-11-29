@@ -126,7 +126,7 @@ They never edit the owner's feature spot, top links or banner, which stay in the
 
 
 **Headline length rule (owner, Nov 29, 2026), every run (morning, midday and evening). This overrides any looser wording in a task prompt; the owner has had to fix long headlines more than once, so don't drift back:**
-- Every automatic headline (column, top and banner stories) is 3-8 words and at most 45 characters, counting spaces. One fact per headline: no semicolons, no second clause, no stat lists, no time/TV/city unless that IS the news.
-- Right length: "Horns grind past Aggies 16-6, on to Atlanta", "Volleyball angles for top-16 NCAA seed", "Shipping-container bakery opens in East Austin". Too long: "Selection Sunday: ESPN bracketology projects volleyball as a No. 4 seed; field revealed Sunday 5 PM CT".
-- Before committing, print every automatic headline in auto.json with its character count and shorten any over 45 (including ones from earlier runs), keeping the id and every other field.
-- Tweets follow the same spirit: each headline line in the NEW HEADLINES tweet and the story line in each NOW ON LONGHORNS DAILY tweet is at most ~60 characters.
+- Every automatic headline (column, top and banner stories) is 3-7 words and at most 40 characters, counting spaces (same rule as Sooners Daily). One fact per headline: no semicolons, no second clause, no stat lists, no time/TV/city unless that IS the news.
+- Right length: "Horns grind past Aggies 16-6", "Volleyball angles for top-16 NCAA seed", "Container bakery opens in East Austin". Too long: "Selection Sunday: ESPN bracketology projects volleyball as a No. 4 seed; field revealed Sunday 5 PM CT".
+- Before committing, print every automatic headline in auto.json with its character count and shorten any over 40 (including ones from earlier runs), keeping the id and every other field.
+- Tweets follow the same spirit: each headline line in the NEW HEADLINES tweet and the story line in each NOW ON LONGHORNS DAILY tweet is under ~50 characters.
