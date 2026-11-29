@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-11-29T01:20:00Z",
-  "ticker": "SUN: No. 6 Women at SEMO, 2 PM, ESPN+ ★ TUE: No. 7 Men at Louisville, 8 PM, ESPN2 ★ WED: No. 6 Women vs. Louisville, 8:15 PM, ESPN2",
+  "updatedAt": "2026-11-29T11:30:00Z",
+  "ticker": "TODAY: No. 6 Women at SEMO, 2 PM, ESPN+ ★ TUE: No. 7 Men at Louisville, 8 PM, ESPN2 ★ WED: No. 6 Women vs. Louisville, 8:15 PM, ESPN2",
   "tickerItems": [
     {
-      "text": "SUN: No. 6 Women at SEMO, 2 PM, ESPN+"
+      "text": "TODAY: No. 6 Women at SEMO, 2 PM, ESPN+"
     },
     {
       "text": "TUE: No. 7 Men at Louisville, 8 PM, ESPN2"
@@ -77,6 +77,44 @@
   ],
   "stories": [
     {
+      "id": "a20261129-b",
+      "slot": "banner",
+      "dropTo": "left",
+      "headline": "Nation's No. 1 senior prospect Beckham Black picks the Horns",
+      "url": "https://espn.com/mens-college-basketball/story/_/id/50628422/no-1-overall-senior-prospect-beckham-black-commits-texas",
+      "source": "ESPN",
+      "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752783_1296x729_16%2D9.jpg",
+      "imageCredit": "Photo: ESPN"
+    },
+    {
+      "id": "a20261129-3",
+      "slot": "right",
+      "headline": "Cunningham named national player of the week as unbeaten women visit SEMO today",
+      "url": "https://texaslonghorns.com/news/2026/11/28/womens-basketball-no-6-womens-basketball-preview-southeast-missouri-state",
+      "source": "Texas Athletics"
+    },
+    {
+      "id": "a20261129-2",
+      "slot": "center",
+      "headline": "Durant's sports bar, Domain Northside's Ema among Austin's 10 biggest restaurant openings of 2026",
+      "url": "https://www.yahoo.com/lifestyle/articles/nba-stars-big-comebacks-austins-180300043.html",
+      "source": "MySA via Yahoo"
+    },
+    {
+      "id": "a20261129-1",
+      "slot": "left",
+      "headline": "Last-ever SEC title game: Horns get one final shot at Georgia in Atlanta",
+      "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
+      "source": "CBS Sports"
+    },
+    {
+      "id": "a20261128-b",
+      "slot": "left",
+      "headline": "Horns grind past Aggies 16-6, punch ticket to Atlanta vs. No. 1 Georgia",
+      "url": "https://texaslonghorns.com/news/2026/11/27/football-no-5-6-3-clinches-sec-championship-berth-with-16-6-win-at-texas-am",
+      "source": "Texas Athletics"
+    },
+    {
       "id": "a20261128-13",
       "slot": "center",
       "headline": "Shipping-container Hannah Bakery opens doors in East Austin; soft openings through December",
@@ -142,16 +180,6 @@
       "source": "ESPN"
     },
     {
-      "id": "a20261128-b",
-      "slot": "banner",
-      "dropTo": "left",
-      "headline": "Horns grind past Aggies 16-6, punch ticket to Atlanta vs. No. 1 Georgia",
-      "url": "https://texaslonghorns.com/news/2026/11/27/football-no-5-6-3-clinches-sec-championship-berth-with-16-6-win-at-texas-am",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F11%2F27%2FCRH00683_16x9.jpg&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
-    },
-    {
       "id": "a20261128-4",
       "slot": "right",
       "headline": "Hoops doubleheader vs. Louisville: men Tuesday on the road, women Wednesday at Moody, both on ESPN2",
@@ -178,41 +206,6 @@
       "headline": "Bohls: Not always pretty, but 10-2 Horns are headed to the SEC title game",
       "url": "https://sports.yahoo.com/college-football/articles/not-always-pretty-longhorns-10-074312212.html",
       "source": "Houston Chronicle via Yahoo Sports"
-    },
-    {
-      "id": "a20261127-10",
-      "slot": "center",
-      "headline": "New eats: Kōbō sushi opens on Duval in Hyde Park among six fresh Austin-area spots",
-      "url": "https://communityimpact.com/central-austin/dining/skip-the-leftovers-6-new-central-texas-restaurants-to-try-after-thanksgiving/",
-      "source": "Community Impact"
-    },
-    {
-      "id": "a20261127-9",
-      "slot": "right",
-      "headline": "Horns rally from 11 down, Vokietaitis 29 and 11 as No. 7 Texas edges Saint Mary's 76-73 in San Diego final, goes 8-0",
-      "url": "https://ballexclusives.com/no-7-texas-beats-saint-marys-76-73-as-vokietaitis-and-johnson-combine-for-50/",
-      "source": "Ball Exclusives"
-    },
-    {
-      "id": "a20261127-7",
-      "slot": "right",
-      "headline": "Soccer's historic first year under Bates ends in OT; volleyball sits 15-9 after five-set SEC exit",
-      "url": "https://sports.yahoo.com/college-sports/articles/longhorns-women-sports-notes-texas-172302661.html",
-      "source": "Burnt Orange Nation"
-    },
-    {
-      "id": "a20261127-6",
-      "slot": "center",
-      "headline": "Sierra Canyon OL Lance Ciechanowski becomes third 2028 pledge",
-      "url": "https://sports.yahoo.com/articles/texas-lands-another-recruiting-commitment-005206780.html",
-      "source": "Longhorns On SI"
-    },
-    {
-      "id": "a20261127-4",
-      "slot": "right",
-      "headline": "Spears career-high 18, Punch double-double as Horns hit 7-0 for first time in over a decade",
-      "url": "https://www.si.com/college/texas/basketball/3-takeaways-after-texas-holds-off-georgetown-for-thanksgiving-win",
-      "source": "Texas Longhorns On SI"
     }
   ]
 }
