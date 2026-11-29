@@ -124,3 +124,9 @@ They never edit the owner's feature spot, top links or banner, which stay in the
 - Remove any automatic column story whose ARTICLE was published 4 or more days ago (Central date), judged by the article's own publish date, not by the story id. Never re-add an older article under a new id to fill a column; if a column has no fresh story, dig deeper rather than recycle.
 - Once a game is final, nothing previewing it stays up (previews, predictions, odds, injury reports, how-to-watch, kickoff/tip times). Only recaps, reviews, grades and reactions written after the final score may stay, and they follow the 4-day rule. Expire these in "expired" as usual.
 
+
+**Headline length rule (owner, Nov 29, 2026), every run (morning, midday and evening). This overrides any looser wording in a task prompt; the owner has had to fix long headlines more than once, so don't drift back:**
+- Every automatic headline (column, top and banner stories) is 3-8 words and at most 45 characters, counting spaces. One fact per headline: no semicolons, no second clause, no stat lists, no time/TV/city unless that IS the news.
+- Right length: "Horns grind past Aggies 16-6, on to Atlanta", "Volleyball angles for top-16 NCAA seed", "Shipping-container bakery opens in East Austin". Too long: "Selection Sunday: ESPN bracketology projects volleyball as a No. 4 seed; field revealed Sunday 5 PM CT".
+- Before committing, print every automatic headline in auto.json with its character count and shorten any over 45 (including ones from earlier runs), keeping the id and every other field.
+- Tweets follow the same spirit: each headline line in the NEW HEADLINES tweet and the story line in each NOW ON LONGHORNS DAILY tweet is at most ~60 characters.
