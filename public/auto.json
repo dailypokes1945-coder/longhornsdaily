@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-11-29T11:30:00Z",
+  "updatedAt": "2026-11-29T17:55:12Z",
   "ticker": "TODAY: No. 6 Women at SEMO, 2 PM, ESPN+ ★ TUE: No. 7 Men at Louisville, 8 PM, ESPN2 ★ WED: No. 6 Women vs. Louisville, 8:15 PM, ESPN2",
   "tickerItems": [
     {
@@ -87,6 +87,31 @@
       "imageCredit": "Photo: ESPN"
     },
     {
+      "id": "a20261129-6",
+      "slot": "left",
+      "headline": "Georgia tests Horns' playoff resume",
+      "url": "https://www.si.com/college/texas/football/texas-is-about-to-find-out-what-its-college-football-playoff-resume-is-really-worth",
+      "source": "Texas Longhorns On SI",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3317,h_1865/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m8jejpvtx0sk06k884.jpg",
+      "imageCredit": "Photo: Sports Illustrated"
+    },
+    {
+      "id": "a20261129-5",
+      "slot": "center",
+      "headline": "Dawgs expect another classic vs. Horns",
+      "url": "https://www.ajc.com/sports/2026/11/georgia-texas-sec-championship-game-classic/",
+      "source": "Atlanta Journal-Constitution"
+    },
+    {
+      "id": "a20261129-4",
+      "slot": "right",
+      "headline": "Spears' up-and-down San Diego trip",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-basketball-freshmen-marcus-spears-160000199.html",
+      "source": "Austin American-Statesman via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/bfc2617300cf6758669140a0721e83c995982851974bd786ede8d98231665773/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faustin_american_statesman_hearst_articles_361%2Fc7b9e9e57dff86a7354dae269768795d.jpg",
+      "imageCredit": "Photo: Austin American-Statesman via Yahoo Sports"
+    },
+    {
       "id": "a20261129-3",
       "slot": "right",
       "headline": "Cunningham named national player of week",
@@ -147,7 +172,7 @@
     {
       "id": "a20261128-9",
       "slot": "left",
-      "headline": "Run D holds Aggies to 33 rushing yards",
+      "headline": "Defense holds Aggies to 33 rush yards",
       "url": "https://sports.yahoo.com/college-football/articles/texas-m-game-texas-football-120000173.html",
       "source": "Austin American-Statesman via Yahoo Sports"
     },
