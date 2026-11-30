@@ -1,7 +1,7 @@
 // Builds the schedule bar and gameday box from ESPN (see _espn.js for settings).
 // buildSchedule(env, origin) -> { updatedAt, live, bar, gameday } where bar and gameday are
 // ready-to-insert HTML ("" when there's nothing to show or ESPN is down).
-import { TEAM, SPORTS, API, H, SCHOOL, SHORT, getJson, normalize, centralDay, dayText, timeText, oppText, resultText, esc } from "./_espn.js";
+import { TEAM, SPORTS, API, H, SCHOOL, SHORT, getJson, normalize, central, centralDay, dayText, timeText, oppText, resultText, esc } from "./_espn.js";
 
 const UPCOMING_DAYS = 45;   // bar: upcoming games this far ahead
 const FOOTBALL_DAYS = 8;    // gameday box: football game this far ahead
@@ -38,20 +38,28 @@ async function loadGames() {
 const isLive = (g) => g.state === "in";
 const isFinal = (g, now) => g.state === "post" || g.completed || (g.state !== "in" && now > g.end + 6 * H);
 
+// One game in the bar: a small status line, the matchup, and the sport
 function barItem(g, now) {
   const attrs = `href="${esc(g.url)}" target="_blank" rel="noopener" title="${esc(g.sportName)} · ESPN Gamecast"`;
-  if (isLive(g)) {
-    const sc = g.us.score !== "" ? ` ${esc(g.us.score)}-${esc(g.opp.score)}` : "";
-    return `<a class="sg live" ${attrs}><b>LIVE</b> <i>${esc(g.tag)}</i> ${esc(oppText(g))}${sc}${g.detail ? ` <em>${esc(g.detail)}</em>` : ""}</a>`;
-  }
-  if (isFinal(g, now)) {
-    const res = resultText(g);
-    const cls = res[0] === "W" ? " win" : res[0] === "L" ? " loss" : "";
-    return `<a class="sg final${cls}" ${attrs}><i>${esc(g.tag)}</i> <b>${esc(res)}</b> ${esc(oppText(g))}</a>`;
-  }
   const d = new Date(g.start);
-  const when = dayText(d, new Date(now)) + (g.timeValid ? " " + timeText(d) : "");
-  return `<a class="sg next" ${attrs}><i>${esc(g.tag)}</i> ${esc(when)} · ${esc(oppText(g))}${g.tv ? ` · ${esc(g.tv)}` : ""}</a>`;
+  const dash = (x) => String(x).replace(/(\d)-(\d)/, "$1\u2013$2");
+  let cls, top, mid;
+  if (isLive(g)) {
+    cls = "live";
+    top = "LIVE" + (g.detail ? " · " + g.detail : "") + (g.tv ? " · " + g.tv : "");
+    mid = oppText(g) + (g.us.score !== "" ? ` ${g.us.score}\u2013${g.opp.score}` : "");
+  } else if (isFinal(g, now)) {
+    const p = central(d);
+    cls = "final";
+    top = `FINAL · ${+p.month}/${+p.day}`;
+    mid = dash(resultText(g)) + " " + oppText(g);
+  } else {
+    cls = "next";
+    top = dayText(d, new Date(now)) + (g.timeValid ? " · " + timeText(d) : "") + (g.tv ? " · " + g.tv : "");
+    mid = oppText(g);
+  }
+  return `<a class="sg ${cls}" ${attrs}><span class="sg-top">${esc(top.toUpperCase())}</span>`
+    + `<span class="sg-mid">${esc(mid)}</span><span class="sg-sport">${esc(g.sportName)}</span></a>`;
 }
 
 function buildBar(games, now) {
@@ -67,7 +75,7 @@ function buildBar(games, now) {
   next.sort((a, b) => a.start - b.start);
   const items = [...finals, ...live, ...next.slice(0, 8)];
   if (!items.length) return "";
-  return `<div class="sched-in"><span class="sched-lbl">${esc(SHORT)}</span>` + items.map(g => barItem(g, now)).join("") + `</div>`;
+  return `<div class="sched-in">` + items.map(g => barItem(g, now)).join("") + `</div>`;
 }
 
 function pickGameday(games, now) {
