@@ -159,24 +159,8 @@
     });
     if (hasEmbed) loadWidgets();
 
-    // Ticker: plain text, or (with ticket links on) one ticket link after each game that has one
-    const t = $("ticker"); t.textContent = "";
-    let ticketsShown = false;
-    const tix = site.tickets || {};
-    const items = Array.isArray(site.tickerItems) ? site.tickerItems.filter(x => x && typeof x.text === "string" && x.text.trim()) : [];
-    if (tix.on && tix.link && items.length) {
-      items.forEach((it, i) => {
-        if (i) t.append(" ★ ");
-        t.append(it.text.trim());
-        const href = ticketUrl(tix.link, it.tickets);
-        if (href) {
-          t.append(" — ");
-          const a = link(href, "🎟 TICKETS*", "tix"); a.rel = "noopener sponsored";
-          t.appendChild(a); ticketsShown = true;
-        }
-      });
-    } else t.textContent = site.ticker || "";
-    t.hidden = !t.textContent;
+    // The ticker line was removed (Nov 30, 2026): the ESPN schedule bar at the top replaces it.
+    const ticketsShown = false;
 
     const sp = $("sponsor"); sp.textContent = "";
     if (site.sponsor && site.sponsor.on && site.sponsor.name) {
