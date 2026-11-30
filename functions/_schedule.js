@@ -50,16 +50,17 @@ function barItem(g, now) {
     mid = oppText(g) + (g.us.score !== "" ? ` ${g.us.score}\u2013${g.opp.score}` : "");
   } else if (isFinal(g, now)) {
     const p = central(d);
-    cls = "final";
+    const res = dash(resultText(g));
+    cls = "final" + (res[0] === "W" ? " win" : res[0] === "L" ? " loss" : "");
     top = `FINAL · ${+p.month}/${+p.day}`;
-    mid = dash(resultText(g)) + " " + oppText(g);
+    mid = `<b>${esc(res)}</b> ${esc(oppText(g))}`;
   } else {
     cls = "next";
     top = dayText(d, new Date(now)) + (g.timeValid ? " · " + timeText(d) : "") + (g.tv ? " · " + g.tv : "");
     mid = oppText(g);
   }
   return `<a class="sg ${cls}" ${attrs}><span class="sg-top">${esc(top.toUpperCase())}</span>`
-    + `<span class="sg-mid">${esc(mid)}</span><span class="sg-sport">${esc(g.sportName)}</span></a>`;
+    + `<span class="sg-mid">${cls.startsWith("final") ? mid : esc(mid)}</span><span class="sg-sport">${esc(g.sportName)}</span></a>`;
 }
 
 function buildBar(games, now) {
@@ -75,7 +76,7 @@ function buildBar(games, now) {
   next.sort((a, b) => a.start - b.start);
   const items = [...finals, ...live, ...next.slice(0, 8)];
   if (!items.length) return "";
-  return `<div class="sched-in">` + items.map(g => barItem(g, now)).join("") + `</div>`;
+  return `<div class="sched-in"><span class="sched-lbl">${esc(SHORT)}</span>` + items.map(g => barItem(g, now)).join("") + `</div>`;
 }
 
 function pickGameday(games, now) {
