@@ -332,6 +332,23 @@
       box.appendChild(ul); box.hidden = false;
     } catch (e) { /* box stays hidden */ }
   }
+  // Schedule bar + gameday box from ESPN (/api/schedule). The server fills them in on first
+  // load; this keeps them current. If ESPN is slow or down, both stay as they are (or hidden).
+  async function loadSchedule() {
+    try {
+      const r = await fetch("/api/schedule", { cache: "no-store" });
+      if (!r.ok) return;
+      const d = await r.json();
+      [["sched", d.bar], ["gameday", d.gameday]].forEach(([id, html]) => {
+        const el = $(id); if (!el) return;
+        if (typeof html === "string" && html) { if (el.innerHTML !== html) el.innerHTML = html; el.hidden = false; }
+        else if (html === "") { el.innerHTML = ""; el.hidden = true; }
+      });
+    } catch (e) { /* keep whatever is showing */ }
+  }
+  loadSchedule();
+  setInterval(() => { if (!document.hidden) loadSchedule(); }, 120000);
+
   loadHistory();
   load(true);
   // Refresh every 2 minutes, or every minute while a Texas game is live

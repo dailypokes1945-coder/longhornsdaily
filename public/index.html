@@ -29,9 +29,10 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/style.css?v=29">
+<link rel="stylesheet" href="/style.css?v=30">
 </head>
 <body>
+<nav class="sched" id="sched" aria-label="Schedule" hidden></nav>
 <div class="wrap">
   <div class="bar"><span id="dateline"></span><span id="updated"></span></div>
   <div class="status" id="status">Loading headlines…</div>
@@ -44,6 +45,7 @@
   <div class="tag">ALL HORNS · ALL THE TIME</div>
   <div class="save"><button type="button" class="save-btn" id="save-btn" hidden>&#9733; SAVE LONGHORNS DAILY</button></div>
   <div class="sponsor" id="sponsor" hidden></div>
+  <section class="gdbox" id="gameday" hidden></section>
   <div class="ticker" id="ticker" hidden></div>
 
   <div class="cols">
@@ -70,7 +72,7 @@
   <button type="button" class="save-tip-close" id="save-tip-close" aria-label="Close">&times;</button>
   <span id="save-tip-text"></span>
 </div>
-<script src="/app.js?v=25"></script>
+<script src="/app.js?v=26"></script>
 <script src="/save.js?v=1" defer></script>
 </body>
 </html>

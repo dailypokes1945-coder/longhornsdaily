@@ -16,6 +16,8 @@ functions/         small server code Cloudflare runs for /api/*
   api/site.js            public: returns the page content
   admin/api/site.js      editor: load + publish (login required)
   api/live.js            Texas games on ESPN (team 251) for Gamecast links
+  api/schedule.js        schedule bar + gameday box (ESPN); settings in _espn.js,
+                         built by _schedule.js, filled into the front page by _widgets.js
   _access.js             checks your Cloudflare Access login
   _lib.js                storage + input cleaning
   _seed.js               starter headlines shown before your first publish

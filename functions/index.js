@@ -5,6 +5,7 @@ import { loadSite } from "./_lib.js";
 import { SEED } from "./_seed.js";
 import { renderPage, mergeSite } from "./_render.js";
 import { maybeSnapshot } from "./_archive.js";
+import { widgets, fillWidgets } from "./_widgets.js";
 
 const TTL = 30; // seconds; matches /api/site, so a Publish shows up within about 30s
 
@@ -31,14 +32,15 @@ export async function onRequest(context) {
   const plain = await env.ASSETS.fetch(new Request(url.origin + "/"));
   if (!plain.ok) return plain;
   try {
-    const [template, site, auto, history, overrides] = await Promise.all([
+    const [template, site, auto, history, overrides, w] = await Promise.all([
       plain.clone().text(),
       loadSite(env, SEED),
       assetJson(env, url.origin, "/auto.json"),
       assetJson(env, url.origin, "/history.json"),
-      assetJson(env, url.origin, "/overrides.json")
+      assetJson(env, url.origin, "/overrides.json"),
+      widgets(env, url.origin)
     ]);
-    const html = renderPage(template, site, auto, history, new Date(), overrides);
+    const html = fillWidgets(renderPage(template, site, auto, history, new Date(), overrides), w);
     const res = new Response(html, {
       headers: {
         "content-type": "text/html; charset=utf-8",
