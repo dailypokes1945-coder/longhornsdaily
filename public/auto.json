@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-02T11:40:00Z",
+  "updatedAt": "2026-12-02T17:56:12Z",
   "ticker": "TONIGHT: No. 5 Women vs. No. 3 Louisville, 8:15 PM, ESPN2 ★ FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC",
   "tickerItems": [
     {
@@ -105,6 +105,48 @@
       "source": "SB Nation via Yahoo Sports",
       "image": "https://s.yimg.com/lo/mysterio/api/b227c6051474009cd1bc9d020f61b6736f895c5201a8a4242391a1ba413ea037/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F8a78a5c4fd779401fdf5b805abdd5164.jpg",
       "imageCredit": "Photo: SB Nation"
+    },
+    {
+      "id": "a20261202-15",
+      "slot": "right",
+      "headline": "Freshman Spears swats four at Louisville",
+      "url": "https://hookemheadlines.com/3-winners-and-2-losers-from-texas-mens-basketball-1st-ranked-win-of-season-vs-louisville",
+      "source": "Hook'Em Headlines"
+    },
+    {
+      "id": "a20261202-14",
+      "slot": "right",
+      "headline": "Volleyball hits road for NCAA opener",
+      "url": "https://pointtexas.substack.com/p/tournament-time",
+      "source": "Point Texas"
+    },
+    {
+      "id": "a20261202-13",
+      "slot": "center",
+      "headline": "4-star EDGE Cameron Hall signs",
+      "url": "https://sports.yahoo.com/high-school-sports/articles/four-star-texas-edge-signee-132651565.html",
+      "source": "Burnt Orange Nation via Yahoo Sports"
+    },
+    {
+      "id": "a20261202-12",
+      "slot": "center",
+      "headline": "4-star S Junior Tu'upo inks with Horns",
+      "url": "https://sports.yahoo.com/college-football/articles/rangy-four-star-junior-tu-133108565.html",
+      "source": "Burnt Orange Nation via Yahoo Sports"
+    },
+    {
+      "id": "a20261202-11",
+      "slot": "left",
+      "headline": "Arch 4-2 in rematches as Texas starter",
+      "url": "https://sports.yahoo.com/college-football/articles/arch-manning-ready-another-shot-153511170.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
+      "id": "a20261202-10",
+      "slot": "left",
+      "headline": "Muschamp puts boom back in Texas D",
+      "url": "https://sports.yahoo.com/college-football/articles/coach-boom-returned-texas-put-201343606.html",
+      "source": "AP via Yahoo Sports"
     },
     {
       "id": "a20261202-9",
