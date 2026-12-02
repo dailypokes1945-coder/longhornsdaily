@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-02T01:10:00Z",
-  "ticker": "TONIGHT: No. 5 Men at No. 7 Louisville, 8 PM, ESPN2 ★ WED: No. 5 Women vs. No. 3 Louisville, 8:15 PM, ESPN2 ★ FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, 4:30 PM, ESPN+",
+  "updatedAt": "2026-12-02T11:40:00Z",
+  "ticker": "TONIGHT: No. 5 Women vs. No. 3 Louisville, 8:15 PM, ESPN2 ★ FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC",
   "tickerItems": [
     {
-      "text": "TONIGHT: No. 5 Men at No. 7 Louisville, 8 PM, ESPN2"
+      "text": "TONIGHT: No. 5 Women vs. No. 3 Louisville, 8:15 PM, ESPN2"
     },
     {
-      "text": "WED: No. 5 Women vs. No. 3 Louisville, 8:15 PM, ESPN2"
+      "text": "FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+"
     },
     {
-      "text": "FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, 4:30 PM, ESPN+"
+      "text": "SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC"
     }
   ],
   "expired": [
@@ -81,18 +81,93 @@
     {
       "url": "https://semoredhawks.com/news/2026/11/25/womens-basketball-semo-hosts-missouri-valley-before-welcoming-no-6-ranked-texas",
       "reason": "SEMO game over (Texas W 112-40)"
+    },
+    {
+      "url": "https://texaslonghorns.com/news/2026/11/30/no-5-5-mens-basketball-preview-at-no-7-7-louisville-sec-acc-challenge",
+      "reason": "Louisville game over (W 77-64)"
+    },
+    {
+      "url": "https://bustingbrackets.com/texas-brings-an-unbeaten-record-to-louisville-after-the-cardinals-statement-win-basketball",
+      "reason": "Louisville game over (W 77-64)"
+    },
+    {
+      "url": "https://www.921theticket.com/2026/11/30/no-7-louisville-riding-players-era-high-into-battle-with-no-5-texas/",
+      "reason": "Louisville game over (W 77-64)"
     }
   ],
   "stories": [
     {
-      "id": "a20261201-b",
+      "id": "a20261202-b",
       "slot": "banner",
       "dropTo": "left",
-      "headline": "Unbeaten Horns meet red-hot Cards",
-      "url": "https://bustingbrackets.com/texas-brings-an-unbeaten-record-to-louisville-after-the-cardinals-statement-win-basketball",
-      "source": "Busting Brackets",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3816,h_2146/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/184/01m8na394r7jefm1tnkk.jpg",
-      "imageCredit": "Photo: Busting Brackets"
+      "headline": "Horns muscle past No. 7 Louisville",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-5-texas-notches-big-045243673.html",
+      "source": "SB Nation via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/b227c6051474009cd1bc9d020f61b6736f895c5201a8a4242391a1ba413ea037/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F8a78a5c4fd779401fdf5b805abdd5164.jpg",
+      "imageCredit": "Photo: SB Nation"
+    },
+    {
+      "id": "a20261202-9",
+      "slot": "right",
+      "headline": "Horns own the glass, 50-31",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/instant-takeaways-no-5-texas-045656619.html",
+      "source": "Texas Longhorns On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261202-8",
+      "slot": "right",
+      "headline": "Mikey Lewis nearing his return",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/longhorns-just-got-top-10-105750282.html",
+      "source": "ClutchPoints via Yahoo Sports"
+    },
+    {
+      "id": "a20261202-7",
+      "slot": "right",
+      "headline": "Women's golf eyes spring title run",
+      "url": "https://thedailytexan.com/2026/12/01/texas-ends-fall-season-with-hopes-for-postseason-run/",
+      "source": "The Daily Texan"
+    },
+    {
+      "id": "a20261202-6",
+      "slot": "center",
+      "headline": "Dawgs RB Frazier still a question",
+      "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-drops-nate-frazier-002021515.html",
+      "source": "Heavy via Yahoo Sports"
+    },
+    {
+      "id": "a20261202-5",
+      "slot": "center",
+      "headline": "DrinkWell to close after 15 years",
+      "url": "https://austin.culturemap.com/news/restaurants-bars/drinkwell-closing-new-years-eve/",
+      "source": "CultureMap Austin"
+    },
+    {
+      "id": "a20261202-4",
+      "slot": "center",
+      "headline": "Horns still chasing 5-star Fakatou",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-still-unfinished-business-heading-160005556.html",
+      "source": "Texas Longhorns On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261202-3",
+      "slot": "left",
+      "headline": "Horns 9.5-point dogs to Georgia",
+      "url": "https://247sports.com/college/texas/article/no-3-texas-can-move-up-or-down-in-cfp-rankings-depending-on-outcome-against-no-1-georgia-in-sec-title-game-293724869/",
+      "source": "Horns247"
+    },
+    {
+      "id": "a20261202-2",
+      "slot": "left",
+      "headline": "Six Dawgs to watch in Atlanta",
+      "url": "https://sports.yahoo.com/college-football/articles/georgia-bulldogs-watch-sec-championship-192018049.html",
+      "source": "Longhorns Wire via Yahoo Sports"
+    },
+    {
+      "id": "a20261202-1",
+      "slot": "left",
+      "headline": "Sark still seeking first Georgia win",
+      "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-texas-footballs-best-000000731.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
     },
     {
       "id": "a20261201-13",
@@ -153,13 +228,6 @@
       "source": "AP via Yahoo Sports"
     },
     {
-      "id": "a20261201-5",
-      "slot": "right",
-      "headline": "Horns tip at Louisville at 8 tonight",
-      "url": "https://texaslonghorns.com/news/2026/11/30/no-5-5-mens-basketball-preview-at-no-7-7-louisville-sec-acc-challenge",
-      "source": "Texas Athletics"
-    },
-    {
       "id": "a20261201-4",
       "slot": "right",
       "headline": "Johnson named SEC Player of the Week",
@@ -190,55 +258,6 @@
       "source": "Dallas Express via Yahoo Sports",
       "image": "https://s.yimg.com/lo/mysterio/api/98fb9e80ff3aaafb4beb2b9db5e6fe0a68f00f9812c74ee390dee34f3000f27d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdallas_express_media_articles_743%2Fa60ec26c9a57884929738e1218c82116.jpg",
       "imageCredit": "Photo: Dallas Express"
-    },
-    {
-      "id": "a20261130-7",
-      "slot": "left",
-      "headline": "Guard Baker questionable for Georgia",
-      "url": "https://www.aol.com/articles/texas-faces-uncertainty-over-key-183643000.html",
-      "source": "Newsweek via AOL"
-    },
-    {
-      "id": "a20261130-6",
-      "slot": "center",
-      "headline": "4-star DE Derwin Fields picks Horns",
-      "url": "https://hookemheadlines.com/horns-get-a-cherry-on-top-of-2027-class-ahead-of-signing-day-from-4-star-derwin-fields",
-      "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261130-5",
-      "slot": "right",
-      "headline": "Unbeaten Horns head to No. 7 Louisville",
-      "url": "https://www.921theticket.com/2026/11/30/no-7-louisville-riding-players-era-high-into-battle-with-no-5-texas/",
-      "source": "92.1 The Ticket"
-    },
-    {
-      "id": "a20261130-4",
-      "slot": "right",
-      "headline": "Horns women rise to No. 5",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50645562/texas-no-5-women-hoops-poll-south-carolina-no-1",
-      "source": "ESPN"
-    },
-    {
-      "id": "a20261130-3",
-      "slot": "left",
-      "headline": "Banks interviews for UTEP job",
-      "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-special-134900056.html",
-      "source": "Burnt Orange Nation"
-    },
-    {
-      "id": "a20261130-2",
-      "slot": "center",
-      "headline": "Smart praises Horns' physical D",
-      "url": "https://www.si.com/college/texas/football/everything-kirby-smart-said-about-texas-longhorns-before-sec-championship",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261130-1",
-      "slot": "left",
-      "headline": "Engel: Ugly Horns could make history",
-      "url": "https://sports.yahoo.com/college-football/articles/not-pretty-ugly-texas-longhorns-112300721.html",
-      "source": "Fort Worth Star-Telegram"
     }
   ]
 }
