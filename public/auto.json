@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-03T11:27:10Z",
+  "updatedAt": "2026-12-03T17:55:01Z",
   "ticker": "FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC ★ SUN: No. 5 Women vs. No. 15 TCU, Fort Worth",
   "tickerItems": [
     {
@@ -105,6 +105,27 @@
       "source": "USA Today Sports via Yahoo Sports",
       "image": "https://s.yimg.com/lo/mysterio/api/c1e4702c94c1398c2711801e77603218bf57ee0c7fe3140f3ddb7246b88bfca8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fa2d09896a73edbd6b42c1ab9bce20101.jpg",
       "imageCredit": "Photo: USA Today Sports"
+    },
+    {
+      "id": "a20261203-7",
+      "slot": "left",
+      "headline": "Loss could cost Horns a CFP bye",
+      "url": "https://sports.yahoo.com/college-football/articles/rece-davis-warns-texas-could-115747249.html",
+      "source": "Athlon Sports via Yahoo Sports"
+    },
+    {
+      "id": "a20261203-6",
+      "slot": "center",
+      "headline": "Georgia rules out three defenders",
+      "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-georgia-faces-sextuple-115000829.html",
+      "source": "EssentiallySports via Yahoo Sports"
+    },
+    {
+      "id": "a20261203-5",
+      "slot": "right",
+      "headline": "Pepperdine 4-12 all-time vs. Horns",
+      "url": "https://pepperdinewaves.com/news/2026/12/3/womens-volleyball-readies-for-ncaa-tournament-first-round-matchup-against-texas",
+      "source": "Pepperdine Athletics"
     },
     {
       "id": "a20261203-4",
