@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-03T00:56:29Z",
-  "ticker": "TONIGHT: No. 5 Women vs. No. 3 Louisville, 8:15 PM, ESPN2 ★ FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC",
+  "updatedAt": "2026-12-03T11:27:10Z",
+  "ticker": "FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC ★ SUN: No. 5 Women vs. No. 15 TCU, Fort Worth",
   "tickerItems": [
-    {
-      "text": "TONIGHT: No. 5 Women vs. No. 3 Louisville, 8:15 PM, ESPN2"
-    },
     {
       "text": "FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+"
     },
     {
       "text": "SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC"
+    },
+    {
+      "text": "SUN: No. 5 Women vs. No. 15 TCU, Fort Worth"
     }
   ],
   "expired": [
@@ -97,9 +97,46 @@
   ],
   "stories": [
     {
-      "id": "a20261202-b",
+      "id": "a20261203-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Booker's 32 sinks No. 3 Louisville",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/texas-womens-basketball-upsets-louisville-052550692.html",
+      "source": "USA Today Sports via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/c1e4702c94c1398c2711801e77603218bf57ee0c7fe3140f3ddb7246b88bfca8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fa2d09896a73edbd6b42c1ab9bce20101.jpg",
+      "imageCredit": "Photo: USA Today Sports"
+    },
+    {
+      "id": "a20261203-4",
+      "slot": "left",
+      "headline": "Simmons questionable for Georgia",
+      "url": "https://sports.yahoo.com/college-football/articles/colin-simmons-among-4-texas-014615261.html",
+      "source": "Texas Longhorns On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261203-3",
+      "slot": "right",
+      "headline": "Booker passes 2,000 career points",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/madison-booker-brilliance-leads-no-103000403.html",
+      "source": "SB Nation via Yahoo Sports"
+    },
+    {
+      "id": "a20261203-2",
+      "slot": "center",
+      "headline": "Horns flip Sooners DB Blaylock",
+      "url": "https://sports.yahoo.com/high-school-sports/articles/committed-longhorns-flip-sooners-db-190201761.html",
+      "source": "Longhorns Wire via Yahoo Sports"
+    },
+    {
+      "id": "a20261203-1",
+      "slot": "left",
+      "headline": "Dawgs D allows 12.75 points a game",
+      "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-vs-no-220800091.html",
+      "source": "SB Nation via Yahoo Sports"
+    },
+    {
+      "id": "a20261202-b",
+      "slot": "right",
       "headline": "Horns muscle past No. 7 Louisville",
       "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-5-texas-notches-big-045243673.html",
       "source": "SB Nation via Yahoo Sports",
@@ -249,92 +286,6 @@
       "headline": "Sark still seeking first Georgia win",
       "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-texas-footballs-best-000000731.html",
       "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261201-13",
-      "slot": "left",
-      "headline": "Horns hold No. 3 in CFP rankings",
-      "url": "https://sports.yahoo.com/college-football/articles/college-football-playoff-rankings-texas-003329938.html",
-      "source": "SB Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261201-12",
-      "slot": "left",
-      "headline": "CB Hayward Howard Jr. headed for portal",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-cb-hayward-howard-jr-155457360.html",
-      "source": "SB Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261201-11",
-      "slot": "center",
-      "headline": "Madam Mam's leaving West Campus",
-      "url": "https://thedailytexan.com/2026/11/30/madam-mams-set-to-close-west-campus-location-after-25-years/",
-      "source": "The Daily Texan"
-    },
-    {
-      "id": "a20261201-10",
-      "slot": "center",
-      "headline": "Golden: Georgia is the SEC's Everest",
-      "url": "https://sports.yahoo.com/college-football/articles/georgia-kirby-smart-secs-everest-120000920.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261201-9",
-      "slot": "right",
-      "headline": "Finnish golfer finds home in Austin",
-      "url": "https://thedailytexan.com/2026/12/01/from-finland-to-forty-acres-anastasia-hekkonen-finds-her-home/",
-      "source": "The Daily Texan"
-    },
-    {
-      "id": "a20261201-8",
-      "slot": "left",
-      "headline": "DB Wardell Mack hits the portal",
-      "url": "https://www.si.com/college/texas/football/texas-suffers-first-transfer-portal-loss-ahead-of-sec-championship",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261201-7",
-      "slot": "center",
-      "headline": "Dawgs brace for 'savvy' Arch",
-      "url": "https://www.dawgnation.com/football/georgia-expects-savvy-version-arch-manning-sec-championship-game/S2ZBM5WHQ5CLJERPR55MHZTS4U/",
-      "source": "DawgNation"
-    },
-    {
-      "id": "a20261201-6",
-      "slot": "right",
-      "headline": "Walz: Booker among nation's best",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/walz-touts-no-3-louisville-051207183.html",
-      "source": "AP via Yahoo Sports"
-    },
-    {
-      "id": "a20261201-4",
-      "slot": "right",
-      "headline": "Johnson named SEC Player of the Week",
-      "url": "https://texaslonghorns.com/news/2026/11/30/mens-basketball-johnson-named-sec-mens-basketball-player-of-the-week",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F11%2F26%2FBEH05609.jpg&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
-    },
-    {
-      "id": "a20261201-3",
-      "slot": "center",
-      "headline": "Signing day: Horns eye final pieces",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-early-signing-day-preview-130004269.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261201-2",
-      "slot": "left",
-      "headline": "One last shot at Georgia in Atlanta",
-      "url": "https://sports.yahoo.com/college-football/articles/one-last-shot-redemption-texas-013406657.html",
-      "source": "KXAN via Yahoo Sports"
-    },
-    {
-      "id": "a20261201-1",
-      "slot": "left",
-      "headline": "Horns climb to No. 5 before Georgia",
-      "url": "https://sports.yahoo.com/college-football/articles/longhorns-climb-poll-prep-no-233043320.html",
-      "source": "Dallas Express via Yahoo Sports"
     }
   ]
 }
