@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-03T17:56:21Z",
+  "updatedAt": "2026-12-04T00:55:32Z",
   "ticker": "FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC ★ SUN: No. 5 Women vs. No. 15 TCU, Fort Worth",
   "tickerItems": [
     {
@@ -105,6 +105,41 @@
       "source": "USA Today Sports via Yahoo Sports",
       "image": "https://s.yimg.com/lo/mysterio/api/c1e4702c94c1398c2711801e77603218bf57ee0c7fe3140f3ddb7246b88bfca8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fa2d09896a73edbd6b42c1ab9bce20101.jpg",
       "imageCredit": "Photo: USA Today Sports"
+    },
+    {
+      "id": "a20261203-13",
+      "slot": "center",
+      "headline": "Council advances Muny deal with UT",
+      "url": "https://communityimpact.com/central-austin/government/austin-advances-deal-for-muny-preservation-future-ut-development/",
+      "source": "Community Impact"
+    },
+    {
+      "id": "a20261203-12",
+      "slot": "left",
+      "headline": "Horns, Dawgs close out SEC title era",
+      "url": "https://sports.yahoo.com/college-football/articles/georgia-texas-bring-curtain-down-202401921.html",
+      "source": "AP via Yahoo Sports"
+    },
+    {
+      "id": "a20261203-11",
+      "slot": "right",
+      "headline": "Swim and dive dominate fall slate",
+      "url": "https://thedailytexan.com/2026/12/03/texas-swim-and-dive-establish-dominance-in-fall-slate/",
+      "source": "The Daily Texan"
+    },
+    {
+      "id": "a20261203-10",
+      "slot": "left",
+      "headline": "Two starting OL questionable",
+      "url": "https://hookemheadlines.com/texas-o-line-having-question-marks-for-sec-championship-vs-georgia-is-huge-concern",
+      "source": "Hook'Em Headlines"
+    },
+    {
+      "id": "a20261203-9",
+      "slot": "center",
+      "headline": "Beckham Black joins Nike NIL roster",
+      "url": "https://hookemheadlines.com/5-star-texas-longhorns-commit-beckham-black-part-of-elite-new-nike-nil-roster-01m8vp8q43a5",
+      "source": "Hook'Em Headlines"
     },
     {
       "id": "a20261203-8",
@@ -307,13 +342,6 @@
       "headline": "Six Dawgs to watch in Atlanta",
       "url": "https://sports.yahoo.com/college-football/articles/georgia-bulldogs-watch-sec-championship-192018049.html",
       "source": "Longhorns Wire via Yahoo Sports"
-    },
-    {
-      "id": "a20261202-1",
-      "slot": "left",
-      "headline": "Sark still seeking first Georgia win",
-      "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-texas-footballs-best-000000731.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
     }
   ]
 }
