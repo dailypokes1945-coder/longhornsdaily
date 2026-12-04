@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-04T00:55:32Z",
-  "ticker": "FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC ★ SUN: No. 5 Women vs. No. 15 TCU, Fort Worth",
+  "updatedAt": "2026-12-04T11:35:52Z",
+  "ticker": "TODAY: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC ★ SUN: No. 5 Women vs. No. 15 TCU, Fort Worth",
   "tickerItems": [
     {
-      "text": "FRI: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+"
+      "text": "TODAY: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+"
     },
     {
       "text": "SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC"
@@ -97,14 +97,39 @@
   ],
   "stories": [
     {
-      "id": "a20261203-b",
+      "id": "a20261204-b",
       "slot": "banner",
       "dropTo": "left",
-      "headline": "Booker's 32 sinks No. 3 Louisville",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/texas-womens-basketball-upsets-louisville-052550692.html",
-      "source": "USA Today Sports via Yahoo Sports",
-      "image": "https://s.yimg.com/lo/mysterio/api/c1e4702c94c1398c2711801e77603218bf57ee0c7fe3140f3ddb7246b88bfca8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fa2d09896a73edbd6b42c1ab9bce20101.jpg",
-      "imageCredit": "Photo: USA Today Sports"
+      "headline": "Sark: Seed CFP before title games",
+      "url": "https://sports.yahoo.com/college-football/articles/sarkisian-questions-impact-conference-championship-033926215.html",
+      "source": "KXAN via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/439149729e59df79f8ae3310e0f5084f823c3b02825db0a97205b863545467c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkxan_articles_390%2F74ef0f7200c72cdd045cbd7f1277d52b.jpg_up.jpg",
+      "imageCredit": "Photo: KXAN"
+    },
+    {
+      "id": "a20261204-3",
+      "slot": "left",
+      "headline": "Sark asks Arch for confident football",
+      "url": "https://athlonsports.com/college-football/arch-manning-clear-request-steve-sarkisian-georgia-sec-championship",
+      "source": "Athlon Sports",
+      "image": "https://athlonsports.com/.image/MjY6MDAwMDAwMDAxNjQ5MDI0/ncaa-football-texas-at-mississippi-state.jpg?profile=share16-9",
+      "imageCredit": "Photo: Athlon Sports"
+    },
+    {
+      "id": "a20261204-2",
+      "slot": "center",
+      "headline": "UT's Senate seat up for grabs",
+      "url": "https://thedailytexan.com/2026/12/04/the-texan-explains-future-of-texas-state-senate-district-that-represents-ut/",
+      "source": "The Daily Texan",
+      "image": "https://thedailytexan.com/wp-content/uploads/2026/12/12-3-26_saraheck-huh_MakennaMorgan.jpg",
+      "imageCredit": "Photo: The Daily Texan"
+    },
+    {
+      "id": "a20261204-1",
+      "slot": "right",
+      "headline": "TCU showdown could follow Pepperdine",
+      "url": "https://roundtable.io/sports/ncaa/texas-longhorns/more-sports/texas-volleyball-draws-pepperdine-with-potential-tcu-showdown-looming",
+      "source": "Roundtable"
     },
     {
       "id": "a20261203-13",
@@ -198,150 +223,13 @@
       "source": "SB Nation via Yahoo Sports"
     },
     {
-      "id": "a20261202-b",
+      "id": "a20261203-b",
       "slot": "right",
-      "headline": "Horns muscle past No. 7 Louisville",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-5-texas-notches-big-045243673.html",
-      "source": "SB Nation via Yahoo Sports",
-      "image": "https://s.yimg.com/lo/mysterio/api/b227c6051474009cd1bc9d020f61b6736f895c5201a8a4242391a1ba413ea037/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F8a78a5c4fd779401fdf5b805abdd5164.jpg",
-      "imageCredit": "Photo: SB Nation"
-    },
-    {
-      "id": "a20261202-20",
-      "slot": "left",
-      "headline": "Simmons a Walter Camp POY finalist",
-      "url": "https://texaslonghorns.com/news/2026/12/2/no-5-5-3-footballs-simmons-named-walter-camp-player-of-the-year-finalist",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F2%2F260912_fb_vs_osu_simmons_colin_sack-08410.jpg&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
-    },
-    {
-      "id": "a20261202-19",
-      "slot": "center",
-      "headline": "5-star OL Camara delays signing",
-      "url": "https://www.si.com/college/texas/football/texas-no-1-recruit-ismael-camara-wont-sign-with-longhorns-on-early-signing-day",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261202-18",
-      "slot": "center",
-      "headline": "2027 class puts pen to paper",
-      "url": "https://texaslonghorns.com/news/2026/12/2/footballs-nsd27-headquarters",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F2%2FATB00868.jpg&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
-    },
-    {
-      "id": "a20261202-17",
-      "slot": "left",
-      "headline": "McElroy picks Dawgs 24-16",
-      "url": "https://www.si.com/fannation/college/cfb-hq/news/greg-mcelroy-predicts-whether-texas-can-make-ap-poll-history-against-georgia",
-      "source": "College Football HQ"
-    },
-    {
-      "id": "a20261202-16",
-      "slot": "right",
-      "headline": "Horns top dog in Fort Worth regional",
-      "url": "https://www.si.com/college/tcu/more-sports/tcu-volleyball-ncaa-tournament-fort-worth-preview",
-      "source": "Killer Frogs On SI"
-    },
-    {
-      "id": "a20261202-15",
-      "slot": "right",
-      "headline": "Freshman Spears swats four at Louisville",
-      "url": "https://hookemheadlines.com/3-winners-and-2-losers-from-texas-mens-basketball-1st-ranked-win-of-season-vs-louisville",
-      "source": "Hook'Em Headlines"
-    },
-    {
-      "id": "a20261202-14",
-      "slot": "right",
-      "headline": "Volleyball hits road for NCAA opener",
-      "url": "https://pointtexas.substack.com/p/tournament-time",
-      "source": "Point Texas"
-    },
-    {
-      "id": "a20261202-13",
-      "slot": "center",
-      "headline": "4-star EDGE Cameron Hall signs",
-      "url": "https://sports.yahoo.com/high-school-sports/articles/four-star-texas-edge-signee-132651565.html",
-      "source": "Burnt Orange Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261202-12",
-      "slot": "center",
-      "headline": "4-star S Junior Tu'upo inks with Horns",
-      "url": "https://sports.yahoo.com/college-football/articles/rangy-four-star-junior-tu-133108565.html",
-      "source": "Burnt Orange Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261202-11",
-      "slot": "left",
-      "headline": "Arch 4-2 in rematches as Texas starter",
-      "url": "https://sports.yahoo.com/college-football/articles/arch-manning-ready-another-shot-153511170.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261202-10",
-      "slot": "left",
-      "headline": "Muschamp puts boom back in Texas D",
-      "url": "https://sports.yahoo.com/college-football/articles/coach-boom-returned-texas-put-201343606.html",
-      "source": "AP via Yahoo Sports"
-    },
-    {
-      "id": "a20261202-9",
-      "slot": "right",
-      "headline": "Horns own the glass, 50-31",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/instant-takeaways-no-5-texas-045656619.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261202-8",
-      "slot": "right",
-      "headline": "Mikey Lewis nearing his return",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/longhorns-just-got-top-10-105750282.html",
-      "source": "ClutchPoints via Yahoo Sports"
-    },
-    {
-      "id": "a20261202-7",
-      "slot": "right",
-      "headline": "Women's golf eyes spring title run",
-      "url": "https://thedailytexan.com/2026/12/01/texas-ends-fall-season-with-hopes-for-postseason-run/",
-      "source": "The Daily Texan"
-    },
-    {
-      "id": "a20261202-6",
-      "slot": "center",
-      "headline": "Dawgs RB Frazier still a question",
-      "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-drops-nate-frazier-002021515.html",
-      "source": "Heavy via Yahoo Sports"
-    },
-    {
-      "id": "a20261202-5",
-      "slot": "center",
-      "headline": "DrinkWell to close after 15 years",
-      "url": "https://austin.culturemap.com/news/restaurants-bars/drinkwell-closing-new-years-eve/",
-      "source": "CultureMap Austin"
-    },
-    {
-      "id": "a20261202-4",
-      "slot": "center",
-      "headline": "Horns still chasing 5-star Fakatou",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-still-unfinished-business-heading-160005556.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261202-3",
-      "slot": "left",
-      "headline": "Horns 9.5-point dogs to Georgia",
-      "url": "https://247sports.com/college/texas/article/no-3-texas-can-move-up-or-down-in-cfp-rankings-depending-on-outcome-against-no-1-georgia-in-sec-title-game-293724869/",
-      "source": "Horns247"
-    },
-    {
-      "id": "a20261202-2",
-      "slot": "left",
-      "headline": "Six Dawgs to watch in Atlanta",
-      "url": "https://sports.yahoo.com/college-football/articles/georgia-bulldogs-watch-sec-championship-192018049.html",
-      "source": "Longhorns Wire via Yahoo Sports"
+      "headline": "Booker's 32 sinks No. 3 Louisville",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/texas-womens-basketball-upsets-louisville-052550692.html",
+      "source": "USA Today Sports via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/c1e4702c94c1398c2711801e77603218bf57ee0c7fe3140f3ddb7246b88bfca8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fa2d09896a73edbd6b42c1ab9bce20101.jpg",
+      "imageCredit": "Photo: USA Today Sports"
     }
   ]
 }
