@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-04T17:55:17Z",
+  "updatedAt": "2026-12-04T17:56:18Z",
   "ticker": "TODAY: No. 15 Volleyball vs. Pepperdine, NCAA 1st Rd, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC ★ SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2",
   "tickerItems": [
     {
@@ -105,6 +105,13 @@
       "source": "KXAN via Yahoo Sports",
       "image": "https://s.yimg.com/lo/mysterio/api/439149729e59df79f8ae3310e0f5084f823c3b02825db0a97205b863545467c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkxan_articles_390%2F74ef0f7200c72cdd045cbd7f1277d52b.jpg_up.jpg",
       "imageCredit": "Photo: KXAN"
+    },
+    {
+      "id": "a20261204-7",
+      "slot": "left",
+      "headline": "Arch can't carry Texas alone",
+      "url": "https://www.si.com/college/texas/football/texas-cant-put-the-entire-sec-championship-on-arch-mannings-shoulders",
+      "source": "Texas Longhorns On SI"
     },
     {
       "id": "a20261204-6",
