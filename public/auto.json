@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-04T11:35:52Z",
-  "ticker": "TODAY: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC ★ SUN: No. 5 Women vs. No. 15 TCU, Fort Worth",
+  "updatedAt": "2026-12-04T17:55:17Z",
+  "ticker": "TODAY: No. 15 Volleyball vs. Pepperdine, NCAA 1st Rd, 4:30 PM, ESPN+ ★ SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC ★ SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2",
   "tickerItems": [
     {
-      "text": "TODAY: Volleyball vs. Pepperdine, NCAA 1st Rd, Fort Worth, 4:30 PM, ESPN+"
+      "text": "TODAY: No. 15 Volleyball vs. Pepperdine, NCAA 1st Rd, 4:30 PM, ESPN+"
     },
     {
       "text": "SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, Atlanta, 3 PM, ABC"
     },
     {
-      "text": "SUN: No. 5 Women vs. No. 15 TCU, Fort Worth"
+      "text": "SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2"
     }
   ],
   "expired": [
@@ -107,6 +107,27 @@
       "imageCredit": "Photo: KXAN"
     },
     {
+      "id": "a20261204-6",
+      "slot": "right",
+      "headline": "Volleyball embraces underdog role",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/were-going-hunt-teams-down-125500888.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
+      "id": "a20261204-5",
+      "slot": "center",
+      "headline": "Signee Jackson: Win the SEC title",
+      "url": "https://hookemheadlines.com/4-star-texas-signee-montre-jackson-is-already-all-about-longhorns-winning-the-biggest-games",
+      "source": "Hook'Em Headlines"
+    },
+    {
+      "id": "a20261204-4",
+      "slot": "left",
+      "headline": "Simmons trending toward playing",
+      "url": "https://hookemheadlines.com/texas-latest-colin-simmons-injury-update-should-strike-fear-into-georgias-backfield",
+      "source": "Hook'Em Headlines"
+    },
+    {
       "id": "a20261204-3",
       "slot": "left",
       "headline": "Sark asks Arch for confident football",
@@ -193,13 +214,6 @@
       "headline": "Pepperdine 4-12 all-time vs. Horns",
       "url": "https://pepperdinewaves.com/news/2026/12/3/womens-volleyball-readies-for-ncaa-tournament-first-round-matchup-against-texas",
       "source": "Pepperdine Athletics"
-    },
-    {
-      "id": "a20261203-4",
-      "slot": "left",
-      "headline": "Simmons questionable for Georgia",
-      "url": "https://sports.yahoo.com/college-football/articles/colin-simmons-among-4-texas-014615261.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
     },
     {
       "id": "a20261203-3",
