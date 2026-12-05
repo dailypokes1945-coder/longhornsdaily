@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-05T00:55:35Z",
-  "ticker": "SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, 3 PM, ABC · Volleyball 2nd Rd, 7 PM ★ SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2 ★ TUE: Men vs. Jackson State, 7 PM, SECN+",
+  "updatedAt": "2026-12-05T11:21:31Z",
+  "ticker": "TODAY: No. 3 Texas vs. No. 1 Georgia, SEC title, 3 PM, ABC · Volleyball at No. 17 TCU, 7 PM, ESPN+ ★ SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2 ★ TUE: Men vs. Jackson State, 7 PM",
   "tickerItems": [
     {
-      "text": "SAT: No. 3 Texas vs. No. 1 Georgia, SEC title, 3 PM, ABC · Volleyball 2nd Rd, 7 PM"
+      "text": "TODAY: No. 3 Texas vs. No. 1 Georgia, SEC title, 3 PM, ABC · Volleyball at No. 17 TCU, 7 PM, ESPN+"
     },
     {
       "text": "SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2"
     },
     {
-      "text": "TUE: Men vs. Jackson State, 7 PM, SECN+"
+      "text": "TUE: Men vs. Jackson State, 7 PM"
     }
   ],
   "expired": [
@@ -105,9 +105,71 @@
   ],
   "stories": [
     {
-      "id": "a20261204-b",
+      "id": "a20261205-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Horns chase first SEC crown",
+      "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-seeks-first-232558341.html",
+      "source": "KXAN via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/dbc4f136ec951b30bf239f372e361d39f65afaf102558edcc64805ee826ce28e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkxan_articles_390%2Fa46a44205283e23e30384832687b88e1.jpg_up.jpg",
+      "imageCredit": "Photo: KXAN"
+    },
+    {
+      "id": "a20261205-7",
+      "slot": "right",
+      "headline": "Volleyball meets TCU in round two",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/longhorns-women-sports-roundup-texas-025915291.html",
+      "source": "SB Nation via Yahoo Sports"
+    },
+    {
+      "id": "a20261205-6",
+      "slot": "right",
+      "headline": "Unbeaten TCU awaits No. 5 women",
+      "url": "https://texaslonghorns.com/news/2026/12/4/womens-basketball-no-5-womens-basketball-preview-tcu",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F4%2FMadison_Booker_Women_s_Basketball__vs_South_Dakota_State_AMH3148_cQUDQ.JPG&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261205-5",
+      "slot": "center",
+      "headline": "UT lands CDC flu forecasting center",
+      "url": "https://yahoo.com/news/science/articles/cdc-backed-center-ut-austin-191534632.html",
+      "source": "KVUE via Yahoo News"
+    },
+    {
+      "id": "a20261205-4",
+      "slot": "center",
+      "headline": "UT approves 176 new core courses",
+      "url": "https://news.utexas.edu/2026/12/04/implementation-of-new-core-curriculum-progresses-under-leadership-of-faculty/",
+      "source": "UT News",
+      "image": "https://news.utexas.edu/wp-content/uploads/Tower-through-trees-with-yellow-leaves-in-the-fall-20172350-scaled.jpg",
+      "imageCredit": "Photo: UT News"
+    },
+    {
+      "id": "a20261205-3",
+      "slot": "left",
+      "headline": "Dawgs site predicts five Arch sacks",
+      "url": "https://sports.yahoo.com/college-football/articles/three-bold-predictions-georgia-texas-120009003.html",
+      "source": "Georgia Bulldogs On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261205-2",
+      "slot": "left",
+      "headline": "Georgia a 9.5-point favorite",
+      "url": "https://www.cbssports.com/college-football/news/georgia-texas-prediction-pick-odds-spread-where-to-watch-live-sec-championship-game-2026/",
+      "source": "CBS Sports"
+    },
+    {
+      "id": "a20261205-1",
+      "slot": "left",
+      "headline": "SI staff: Five of seven pick Georgia",
+      "url": "https://www.si.com/college/texas/football/can-texas-finally-beat-georgia-our-staff-predicts-the-sec-championship",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261204-b",
+      "slot": "left",
       "headline": "Sark: Seed CFP before title games",
       "url": "https://sports.yahoo.com/college-football/articles/sarkisian-questions-impact-conference-championship-033926215.html",
       "source": "KXAN via Yahoo Sports",
@@ -175,104 +237,14 @@
       "slot": "left",
       "headline": "Sark asks Arch for confident football",
       "url": "https://athlonsports.com/college-football/arch-manning-clear-request-steve-sarkisian-georgia-sec-championship",
-      "source": "Athlon Sports",
-      "image": "https://athlonsports.com/.image/MjY6MDAwMDAwMDAxNjQ5MDI0/ncaa-football-texas-at-mississippi-state.jpg?profile=share16-9",
-      "imageCredit": "Photo: Athlon Sports"
+      "source": "Athlon Sports"
     },
     {
       "id": "a20261204-2",
       "slot": "center",
       "headline": "UT's Senate seat up for grabs",
       "url": "https://thedailytexan.com/2026/12/04/the-texan-explains-future-of-texas-state-senate-district-that-represents-ut/",
-      "source": "The Daily Texan",
-      "image": "https://thedailytexan.com/wp-content/uploads/2026/12/12-3-26_saraheck-huh_MakennaMorgan.jpg",
-      "imageCredit": "Photo: The Daily Texan"
-    },
-    {
-      "id": "a20261203-13",
-      "slot": "center",
-      "headline": "Council advances Muny deal with UT",
-      "url": "https://communityimpact.com/central-austin/government/austin-advances-deal-for-muny-preservation-future-ut-development/",
-      "source": "Community Impact"
-    },
-    {
-      "id": "a20261203-12",
-      "slot": "left",
-      "headline": "Horns, Dawgs close out SEC title era",
-      "url": "https://sports.yahoo.com/college-football/articles/georgia-texas-bring-curtain-down-202401921.html",
-      "source": "AP via Yahoo Sports"
-    },
-    {
-      "id": "a20261203-11",
-      "slot": "right",
-      "headline": "Swim and dive dominate fall slate",
-      "url": "https://thedailytexan.com/2026/12/03/texas-swim-and-dive-establish-dominance-in-fall-slate/",
       "source": "The Daily Texan"
-    },
-    {
-      "id": "a20261203-10",
-      "slot": "left",
-      "headline": "Two starting OL questionable",
-      "url": "https://hookemheadlines.com/texas-o-line-having-question-marks-for-sec-championship-vs-georgia-is-huge-concern",
-      "source": "Hook'Em Headlines"
-    },
-    {
-      "id": "a20261203-9",
-      "slot": "center",
-      "headline": "Beckham Black joins Nike NIL roster",
-      "url": "https://hookemheadlines.com/5-star-texas-longhorns-commit-beckham-black-part-of-elite-new-nike-nil-roster-01m8vp8q43a5",
-      "source": "Hook'Em Headlines"
-    },
-    {
-      "id": "a20261203-8",
-      "slot": "left",
-      "headline": "Cowherd: Arch should go pro",
-      "url": "https://athlonsports.com/college-football/arch-manning-receives-clear-advice-ahead-of-sec-championship-game",
-      "source": "Athlon Sports"
-    },
-    {
-      "id": "a20261203-7",
-      "slot": "left",
-      "headline": "Loss could cost Horns a CFP bye",
-      "url": "https://sports.yahoo.com/college-football/articles/rece-davis-warns-texas-could-115747249.html",
-      "source": "Athlon Sports via Yahoo Sports"
-    },
-    {
-      "id": "a20261203-6",
-      "slot": "center",
-      "headline": "Georgia rules out three defenders",
-      "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-georgia-faces-sextuple-115000829.html",
-      "source": "EssentiallySports via Yahoo Sports"
-    },
-    {
-      "id": "a20261203-3",
-      "slot": "right",
-      "headline": "Booker passes 2,000 career points",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/madison-booker-brilliance-leads-no-103000403.html",
-      "source": "SB Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261203-2",
-      "slot": "center",
-      "headline": "Horns flip Sooners DB Blaylock",
-      "url": "https://sports.yahoo.com/high-school-sports/articles/committed-longhorns-flip-sooners-db-190201761.html",
-      "source": "Longhorns Wire via Yahoo Sports"
-    },
-    {
-      "id": "a20261203-1",
-      "slot": "left",
-      "headline": "Dawgs D allows 12.75 points a game",
-      "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-vs-no-220800091.html",
-      "source": "SB Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261203-b",
-      "slot": "right",
-      "headline": "Booker's 32 sinks No. 3 Louisville",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/texas-womens-basketball-upsets-louisville-052550692.html",
-      "source": "USA Today Sports via Yahoo Sports",
-      "image": "https://s.yimg.com/lo/mysterio/api/c1e4702c94c1398c2711801e77603218bf57ee0c7fe3140f3ddb7246b88bfca8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fa2d09896a73edbd6b42c1ab9bce20101.jpg",
-      "imageCredit": "Photo: USA Today Sports"
     }
   ]
 }
