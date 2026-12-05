@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-05T11:21:31Z",
+  "updatedAt": "2026-12-05T17:55:06Z",
   "ticker": "TODAY: No. 3 Texas vs. No. 1 Georgia, SEC title, 3 PM, ABC · Volleyball at No. 17 TCU, 7 PM, ESPN+ ★ SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2 ★ TUE: Men vs. Jackson State, 7 PM",
   "tickerItems": [
     {
@@ -115,6 +115,27 @@
       "imageCredit": "Photo: KXAN"
     },
     {
+      "id": "a20261205-10",
+      "slot": "left",
+      "headline": "Simmons expected to play vs. Georgia",
+      "url": "https://www.nationalfootballpost.com/2026/12/05/report-texas-edge-colin-simmons-available-vs-georgia",
+      "source": "National Football Post"
+    },
+    {
+      "id": "a20261205-9",
+      "slot": "center",
+      "headline": "Texas flips Cal safety Henley",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-nabs-safety-flipping-cal-081833672.html",
+      "source": "ClutchPoints via Yahoo Sports"
+    },
+    {
+      "id": "a20261205-8",
+      "slot": "right",
+      "headline": "TCU sweeps Towson to set Texas clash",
+      "url": "https://www.si.com/college/tcu/tcu-volleyball-sweeps-towson-ncaa-tournament",
+      "source": "TCU Horned Frogs On SI"
+    },
+    {
       "id": "a20261205-7",
       "slot": "right",
       "headline": "Volleyball meets TCU in round two",
@@ -223,13 +244,6 @@
       "slot": "center",
       "headline": "Signee Jackson: Win the SEC title",
       "url": "https://hookemheadlines.com/4-star-texas-signee-montre-jackson-is-already-all-about-longhorns-winning-the-biggest-games",
-      "source": "Hook'Em Headlines"
-    },
-    {
-      "id": "a20261204-4",
-      "slot": "left",
-      "headline": "Simmons trending toward playing",
-      "url": "https://hookemheadlines.com/texas-latest-colin-simmons-injury-update-should-strike-fear-into-georgias-backfield",
       "source": "Hook'Em Headlines"
     },
     {
