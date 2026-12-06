@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-05T17:55:06Z",
-  "ticker": "TODAY: No. 3 Texas vs. No. 1 Georgia, SEC title, 3 PM, ABC · Volleyball at No. 17 TCU, 7 PM, ESPN+ ★ SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2 ★ TUE: Men vs. Jackson State, 7 PM",
+  "updatedAt": "2026-12-06T00:55:55Z",
+  "ticker": "TONIGHT: Volleyball at No. 17 TCU, 7 PM, ESPN+ ★ SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2 ★ TUE: Men vs. Jackson State, 7 PM",
   "tickerItems": [
     {
-      "text": "TODAY: No. 3 Texas vs. No. 1 Georgia, SEC title, 3 PM, ABC · Volleyball at No. 17 TCU, 7 PM, ESPN+"
+      "text": "TONIGHT: Volleyball at No. 17 TCU, 7 PM, ESPN+"
     },
     {
       "text": "SUN: No. 5 Women at No. 15 TCU, 4 PM, ESPN2"
@@ -101,6 +101,38 @@
     {
       "url": "https://pepperdinewaves.com/news/2026/12/3/womens-volleyball-readies-for-ncaa-tournament-first-round-matchup-against-texas",
       "reason": "Pepperdine match over (Texas W 3-0)"
+    },
+    {
+      "url": "https://www.nationalfootballpost.com/2026/12/05/report-texas-edge-colin-simmons-available-vs-georgia",
+      "reason": "Georgia game over (Texas L 34-17)"
+    },
+    {
+      "url": "https://sports.yahoo.com/college-football/articles/three-bold-predictions-georgia-texas-120009003.html",
+      "reason": "Georgia game over (Texas L 34-17)"
+    },
+    {
+      "url": "https://www.cbssports.com/college-football/news/georgia-texas-prediction-pick-odds-spread-where-to-watch-live-sec-championship-game-2026/",
+      "reason": "Georgia game over (Texas L 34-17)"
+    },
+    {
+      "url": "https://www.si.com/college/texas/football/can-texas-finally-beat-georgia-our-staff-predicts-the-sec-championship",
+      "reason": "Georgia game over (Texas L 34-17)"
+    },
+    {
+      "url": "https://sports.yahoo.com/college-football/articles/arch-manning-gunner-stockton-enter-220107926.html",
+      "reason": "Georgia game over (Texas L 34-17)"
+    },
+    {
+      "url": "https://sports.yahoo.com/college-football/articles/keys-texas-sec-title-game-195100240.html",
+      "reason": "Georgia game over (Texas L 34-17)"
+    },
+    {
+      "url": "https://www.si.com/college/texas/football/texas-cant-put-the-entire-sec-championship-on-arch-mannings-shoulders",
+      "reason": "Georgia game over (Texas L 34-17)"
+    },
+    {
+      "url": "https://athlonsports.com/college-football/arch-manning-clear-request-steve-sarkisian-georgia-sec-championship",
+      "reason": "Georgia game over (Texas L 34-17)"
     }
   ],
   "stories": [
@@ -108,11 +140,41 @@
       "id": "a20261205-b",
       "slot": "banner",
       "dropTo": "left",
-      "headline": "Horns chase first SEC crown",
-      "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-seeks-first-232558341.html",
-      "source": "KXAN via Yahoo Sports",
-      "image": "https://s.yimg.com/lo/mysterio/api/dbc4f136ec951b30bf239f372e361d39f65afaf102558edcc64805ee826ce28e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkxan_articles_390%2Fa46a44205283e23e30384832687b88e1.jpg_up.jpg",
-      "imageCredit": "Photo: KXAN"
+      "headline": "Georgia tops Horns for SEC crown",
+      "url": "https://cbsaustin.com/news/local/texas-comes-up-short-against-georgia-in-sec-championship",
+      "source": "CBS Austin",
+      "image": "https://cbsaustin.com/resources/media2/16x9/1024/1320/0x54/90/65255f40-15be-4609-8d20-d5e52ca0f536-GettyImages2246894612.jpg",
+      "imageCredit": "Photo: CBS Austin"
+    },
+    {
+      "id": "a20261205-14",
+      "slot": "left",
+      "headline": "Georgia holds off Texas rally",
+      "url": "https://www.saturdaydownsouth.com/news/college-football/georgia-fends-off-texas-rally-captures-third-straight-sec-crown/",
+      "source": "Saturday Down South",
+      "image": "https://www.saturdaydownsouth.com/app/uploads/2026/12/2026-12-05T213004Z_1452687419_MT1USATODAY30518719_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-scaled-e1796507730869.jpg",
+      "imageCredit": "Photo: Saturday Down South"
+    },
+    {
+      "id": "a20261205-13",
+      "slot": "right",
+      "headline": "Unbeaten TCU women rout Memphis",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/tcu-women-dominate-memphis-ahead-130043755.html",
+      "source": "Roundtable Sports via Yahoo Sports"
+    },
+    {
+      "id": "a20261205-12",
+      "slot": "center",
+      "headline": "SI projects Texas as No. 5 seed",
+      "url": "https://www.si.com/fannation/college/cfb-hq/rankings/college-football-playoff-bracket-rankings-projection-sec-championship-game-georgia-texas-2026",
+      "source": "College Football HQ On SI"
+    },
+    {
+      "id": "a20261205-11",
+      "slot": "left",
+      "headline": "Arch's two turnovers sink Texas",
+      "url": "https://sportsnaut.com/college-football/sec-championship-game-2026-winners-losers-texas-vs-georgia",
+      "source": "Sportsnaut"
     },
     {
       "id": "a20261205-10",
@@ -193,9 +255,7 @@
       "slot": "left",
       "headline": "Sark: Seed CFP before title games",
       "url": "https://sports.yahoo.com/college-football/articles/sarkisian-questions-impact-conference-championship-033926215.html",
-      "source": "KXAN via Yahoo Sports",
-      "image": "https://s.yimg.com/lo/mysterio/api/439149729e59df79f8ae3310e0f5084f823c3b02825db0a97205b863545467c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkxan_articles_390%2F74ef0f7200c72cdd045cbd7f1277d52b.jpg_up.jpg",
-      "imageCredit": "Photo: KXAN"
+      "source": "KXAN via Yahoo Sports"
     },
     {
       "id": "a20261204-11",
