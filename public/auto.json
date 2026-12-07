@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-07T00:54:57Z",
-  "ticker": "TUE: Men vs. Jackson State ★ THU: No. 5 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
+  "updatedAt": "2026-12-07T11:21:27Z",
+  "ticker": "TUE: No. 5 Men vs. Jackson State, 7 PM ★ THU: No. 5 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
   "tickerItems": [
     {
-      "text": "TUE: Men vs. Jackson State"
+      "text": "TUE: No. 5 Men vs. Jackson State, 7 PM"
     },
     {
       "text": "THU: No. 5 Women vs. Arkansas State, 7 PM, SECN+"
@@ -153,14 +153,53 @@
   ],
   "stories": [
     {
-      "id": "a20261206-b",
+      "id": "a20261207-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Horns host Boise Dec. 19 on TNT",
+      "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F6%2FSark_OSU_DSC01330.jpg&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261207-4",
+      "slot": "right",
+      "headline": "No. 5 Horns host Jackson State",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/jackson-state-faces-no-5-092445502.html",
+      "source": "AP via Yahoo Sports"
+    },
+    {
+      "id": "a20261207-3",
+      "slot": "center",
+      "headline": "Sark: Boise will travel well",
+      "url": "https://www.si.com/college/boise-state/football/what-texas-coach-steve-sarkisian-said-about-facing-boise-state-in-college-football-playoff",
+      "source": "Boise State On SI",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3317,h_1865/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/boise_state_broncos/01m96k0qkxbwz5v56hvq.jpg",
+      "imageCredit": "Photo: Boise State On SI"
+    },
+    {
+      "id": "a20261207-2",
+      "slot": "center",
+      "headline": "Sark baffled by early portal exits",
+      "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-doesn-t-hold-055309802.html",
+      "source": "Heavy via Yahoo Sports"
+    },
+    {
+      "id": "a20261207-1",
+      "slot": "left",
+      "headline": "Arch shrugs off injury worries",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-blows-170930304.html",
+      "source": "ClutchPoints via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/1e18829726fbb48570776591ec4d132347199da134b5a28f1cb1248e7884b72e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Ff837c3dcff750ca1ba3ac6f9353c6124.jpg_up.jpg",
+      "imageCredit": "Photo: ClutchPoints"
+    },
+    {
+      "id": "a20261206-b",
+      "slot": "left",
       "headline": "Sark tells Horns to flush it",
       "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
-      "source": "ESPN",
-      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1205%2Fr1756070_2_1296x729_16%2D9.jpg",
-      "imageCredit": "Photo: ESPN"
+      "source": "ESPN"
     },
     {
       "id": "a20261206-13",
@@ -247,59 +286,6 @@
       "headline": "Time to move on from Georgia",
       "url": "https://www.orangebloods.com/2026/12/06/texas-longhorn-football-georgia-loss/",
       "source": "Orangebloods"
-    },
-    {
-      "id": "a20261206-1",
-      "slot": "left",
-      "headline": "Loss may cost Texas a CFP bye",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-loss-georgia-sec-title-015510365.html",
-      "source": "Dallas Morning News via Yahoo Sports"
-    },
-    {
-      "id": "a20261205-b",
-      "slot": "left",
-      "headline": "Georgia tops Horns for SEC crown",
-      "url": "https://cbsaustin.com/news/local/texas-comes-up-short-against-georgia-in-sec-championship",
-      "source": "CBS Austin"
-    },
-    {
-      "id": "a20261205-14",
-      "slot": "left",
-      "headline": "Georgia holds off Texas rally",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/georgia-fends-off-texas-rally-captures-third-straight-sec-crown/",
-      "source": "Saturday Down South",
-      "image": "https://www.saturdaydownsouth.com/app/uploads/2026/12/2026-12-05T213004Z_1452687419_MT1USATODAY30518719_RTRMADP_3_NCAA-FOOTBALL-SEC-CHAMPIONSHIP-TEXAS-AT-GEORGIA-scaled-e1796507730869.jpg",
-      "imageCredit": "Photo: Saturday Down South"
-    },
-    {
-      "id": "a20261205-11",
-      "slot": "left",
-      "headline": "Arch's two turnovers sink Texas",
-      "url": "https://sportsnaut.com/college-football/sec-championship-game-2026-winners-losers-texas-vs-georgia",
-      "source": "Sportsnaut"
-    },
-    {
-      "id": "a20261205-9",
-      "slot": "center",
-      "headline": "Texas flips Cal safety Henley",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-nabs-safety-flipping-cal-081833672.html",
-      "source": "ClutchPoints via Yahoo Sports"
-    },
-    {
-      "id": "a20261205-5",
-      "slot": "center",
-      "headline": "UT lands CDC flu forecasting center",
-      "url": "https://yahoo.com/news/science/articles/cdc-backed-center-ut-austin-191534632.html",
-      "source": "KVUE via Yahoo News"
-    },
-    {
-      "id": "a20261205-4",
-      "slot": "center",
-      "headline": "UT approves 176 new core courses",
-      "url": "https://news.utexas.edu/2026/12/04/implementation-of-new-core-curriculum-progresses-under-leadership-of-faculty/",
-      "source": "UT News",
-      "image": "https://news.utexas.edu/wp-content/uploads/Tower-through-trees-with-yellow-leaves-in-the-fall-20172350-scaled.jpg",
-      "imageCredit": "Photo: UT News"
     }
   ]
 }
