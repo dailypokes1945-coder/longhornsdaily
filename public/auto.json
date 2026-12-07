@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-06T17:55:24Z",
-  "ticker": "TODAY: No. 5 Women at No. 15 TCU, 4 PM, ESPN2 ★ TUE: Men vs. Jackson State ★ THU: Women vs. Arkansas State, 7 PM, SECN+",
+  "updatedAt": "2026-12-07T00:54:57Z",
+  "ticker": "TUE: Men vs. Jackson State ★ THU: No. 5 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
   "tickerItems": [
-    {
-      "text": "TODAY: No. 5 Women at No. 15 TCU, 4 PM, ESPN2"
-    },
     {
       "text": "TUE: Men vs. Jackson State"
     },
     {
-      "text": "THU: Women vs. Arkansas State, 7 PM, SECN+"
+      "text": "THU: No. 5 Women vs. Arkansas State, 7 PM, SECN+"
+    },
+    {
+      "text": "FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2"
     }
   ],
   "expired": [
@@ -141,6 +141,14 @@
     {
       "url": "https://www.si.com/college/tcu/tcu-volleyball-sweeps-towson-ncaa-tournament",
       "reason": "TCU volleyball match over (Texas W 3-1)"
+    },
+    {
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/tcu-women-dominate-memphis-ahead-130043755.html",
+      "reason": "TCU women's game over (Texas W 72-57)"
+    },
+    {
+      "url": "https://texaslonghorns.com/news/2026/12/4/womens-basketball-no-5-womens-basketball-preview-tcu",
+      "reason": "TCU women's game over (Texas W 72-57)"
     }
   ],
   "stories": [
@@ -153,6 +161,29 @@
       "source": "ESPN",
       "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1205%2Fr1756070_2_1296x729_16%2D9.jpg",
       "imageCredit": "Photo: ESPN"
+    },
+    {
+      "id": "a20261206-13",
+      "slot": "right",
+      "headline": "Booker, Horns hand TCU first loss",
+      "url": "https://www.tsn.ca/ncaa/basketball/article/booker-scores-21-as-no-5-texas-beats-no-15-tcu-at-neutral-site-near-frogs-campus/",
+      "source": "AP via TSN",
+      "image": "https://www.tsn.ca/resizer/v2/IS4SBBXNHBBFZJOLMM7YTQP3EQ.jpg?smart=true&auth=d0b735d5954aca5cc75e62f48a9fd415bfb91dea43e1158ed287f37b631e1c4a&width=1200&height=630",
+      "imageCredit": "Photo: AP via TSN"
+    },
+    {
+      "id": "a20261206-12",
+      "slot": "left",
+      "headline": "Sark: disappointment was yesterday",
+      "url": "https://sports.yahoo.com/college-football/articles/disappointment-yesterday-texas-coach-steve-215000505.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
+      "id": "a20261206-11",
+      "slot": "center",
+      "headline": "Boise coach calls Texas a blue blood",
+      "url": "https://www.si.com/college/boise-state/football/what-spencer-danielson-said-after-boise-state-college-football-playoff-selection",
+      "source": "Boise State On SI"
     },
     {
       "id": "a20261206-10",
@@ -241,13 +272,6 @@
       "imageCredit": "Photo: Saturday Down South"
     },
     {
-      "id": "a20261205-13",
-      "slot": "right",
-      "headline": "Unbeaten TCU women rout Memphis",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/tcu-women-dominate-memphis-ahead-130043755.html",
-      "source": "Roundtable Sports via Yahoo Sports"
-    },
-    {
       "id": "a20261205-11",
       "slot": "left",
       "headline": "Arch's two turnovers sink Texas",
@@ -260,15 +284,6 @@
       "headline": "Texas flips Cal safety Henley",
       "url": "https://sports.yahoo.com/college-football/articles/texas-nabs-safety-flipping-cal-081833672.html",
       "source": "ClutchPoints via Yahoo Sports"
-    },
-    {
-      "id": "a20261205-6",
-      "slot": "right",
-      "headline": "Unbeaten TCU awaits No. 5 women",
-      "url": "https://texaslonghorns.com/news/2026/12/4/womens-basketball-no-5-womens-basketball-preview-tcu",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F4%2FMadison_Booker_Women_s_Basketball__vs_South_Dakota_State_AMH3148_cQUDQ.JPG&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
     },
     {
       "id": "a20261205-5",
