@@ -1,13 +1,13 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-07T11:21:27Z",
-  "ticker": "TUE: No. 5 Men vs. Jackson State, 7 PM ★ THU: No. 5 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
+  "updatedAt": "2026-12-07T17:55:23Z",
+  "ticker": "TUE: Men vs. Jackson State, 7 PM ★ THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
   "tickerItems": [
     {
-      "text": "TUE: No. 5 Men vs. Jackson State, 7 PM"
+      "text": "TUE: Men vs. Jackson State, 7 PM"
     },
     {
-      "text": "THU: No. 5 Women vs. Arkansas State, 7 PM, SECN+"
+      "text": "THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+"
     },
     {
       "text": "FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2"
@@ -163,6 +163,29 @@
       "imageCredit": "Photo: Texas Athletics"
     },
     {
+      "id": "a20261207-7",
+      "slot": "center",
+      "headline": "6,000-seat Longhorn Live arena coming",
+      "url": "https://www.ticketnews.com/2026/12/live-nation-c3-presents-longhorn-live-austin-arena-2/",
+      "source": "TicketNews",
+      "image": "https://www.ticketnews.com/wp-content/uploads/2026/12/gensler-bluebonnet-hill-university-campus-texas-austin-united-states-aerial-plan-featured-zoa-studio.webp",
+      "imageCredit": "Photo: TicketNews"
+    },
+    {
+      "id": "a20261207-6",
+      "slot": "right",
+      "headline": "Women's hoops climbs to No. 3",
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50707328/ap-womens-top-25-poll-reaction-2026-27-week-5",
+      "source": "ESPN"
+    },
+    {
+      "id": "a20261207-5",
+      "slot": "left",
+      "headline": "Horns open as 21.5-point favorites",
+      "url": "https://www.si.com/college/texas/football/no-5-texas-opens-as-heavy-favorite-vs-no-12-boise-state-in-cfp-first-round",
+      "source": "Texas Longhorns On SI"
+    },
+    {
       "id": "a20261207-4",
       "slot": "right",
       "headline": "No. 5 Horns host Jackson State",
@@ -174,9 +197,7 @@
       "slot": "center",
       "headline": "Sark: Boise will travel well",
       "url": "https://www.si.com/college/boise-state/football/what-texas-coach-steve-sarkisian-said-about-facing-boise-state-in-college-football-playoff",
-      "source": "Boise State On SI",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3317,h_1865/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/boise_state_broncos/01m96k0qkxbwz5v56hvq.jpg",
-      "imageCredit": "Photo: Boise State On SI"
+      "source": "Boise State On SI"
     },
     {
       "id": "a20261207-2",
