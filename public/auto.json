@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-08T00:55:13Z",
-  "ticker": "TUE: No. 3 Men vs. Jackson State, 7 PM, SECN+ ★ THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
+  "updatedAt": "2026-12-08T11:30:23Z",
+  "ticker": "TONIGHT: No. 3 Men vs. Jackson State, 7 PM, SECN+ ★ THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
   "tickerItems": [
     {
-      "text": "TUE: No. 3 Men vs. Jackson State, 7 PM, SECN+"
+      "text": "TONIGHT: No. 3 Men vs. Jackson State, 7 PM, SECN+"
     },
     {
       "text": "THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+"
@@ -153,14 +153,53 @@
   ],
   "stories": [
     {
-      "id": "a20261207-b",
+      "id": "a20261208-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Bye week comes at perfect time",
+      "url": "https://www.si.com/college/texas/football/texas-longhorns-finally-get-much-needed-break-at-perfect-time",
+      "source": "Texas Longhorns On SI",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_67,w_1460,h_821/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m973qt86e78ah0mz8s.jpg",
+      "imageCredit": "Photo: Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261208-4",
+      "slot": "right",
+      "headline": "Unbeaten Horns host Jackson State",
+      "url": "https://fieldlevelmedia.com/ncaab/no-3-texas-looks-to-continue-unbeaten-start-as-it-hosts-jackson-state/",
+      "source": "Field Level Media",
+      "image": "https://fieldlevelmedia.com/wp-content/uploads/2026/12/30490673.jpg",
+      "imageCredit": "Photo: Field Level Media"
+    },
+    {
+      "id": "a20261208-3",
+      "slot": "center",
+      "headline": "Horns still need linebackers",
+      "url": "https://www.si.com/college/texas/football/the-biggest-recruiting-needs-texas-must-address-after-early-signing-day",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261208-2",
+      "slot": "left",
+      "headline": "Arch's 98-yard drive shows the way",
+      "url": "https://www.si.com/college/texas/football/what-texas-best-drive-against-georgia-revealed-about-arch-manning",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261208-1",
+      "slot": "left",
+      "headline": "Boise State scouting report",
+      "url": "https://www.si.com/college/texas/football/everything-texas-fans-need-to-know-about-boise-state-before-college-football-playoff",
+      "source": "Texas Longhorns On SI",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4842,h_2723/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m96ar7dzhwps9nf4v2.jpg",
+      "imageCredit": "Photo: Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261207-b",
+      "slot": "left",
       "headline": "Horns host Boise Dec. 19 on TNT",
       "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F6%2FSark_OSU_DSC01330.jpg&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
+      "source": "Texas Athletics"
     },
     {
       "id": "a20261207-10",
@@ -207,13 +246,6 @@
       "source": "Texas Longhorns On SI"
     },
     {
-      "id": "a20261207-4",
-      "slot": "right",
-      "headline": "No. 5 Horns host Jackson State",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/jackson-state-faces-no-5-092445502.html",
-      "source": "AP via Yahoo Sports"
-    },
-    {
       "id": "a20261207-3",
       "slot": "center",
       "headline": "Sark: Boise will travel well",
@@ -232,102 +264,7 @@
       "slot": "left",
       "headline": "Arch shrugs off injury worries",
       "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-blows-170930304.html",
-      "source": "ClutchPoints via Yahoo Sports",
-      "image": "https://s.yimg.com/lo/mysterio/api/1e18829726fbb48570776591ec4d132347199da134b5a28f1cb1248e7884b72e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Ff837c3dcff750ca1ba3ac6f9353c6124.jpg_up.jpg",
-      "imageCredit": "Photo: ClutchPoints"
-    },
-    {
-      "id": "a20261206-b",
-      "slot": "left",
-      "headline": "Sark tells Horns to flush it",
-      "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
-      "source": "ESPN"
-    },
-    {
-      "id": "a20261206-13",
-      "slot": "right",
-      "headline": "Booker, Horns hand TCU first loss",
-      "url": "https://www.tsn.ca/ncaa/basketball/article/booker-scores-21-as-no-5-texas-beats-no-15-tcu-at-neutral-site-near-frogs-campus/",
-      "source": "AP via TSN",
-      "image": "https://www.tsn.ca/resizer/v2/IS4SBBXNHBBFZJOLMM7YTQP3EQ.jpg?smart=true&auth=d0b735d5954aca5cc75e62f48a9fd415bfb91dea43e1158ed287f37b631e1c4a&width=1200&height=630",
-      "imageCredit": "Photo: AP via TSN"
-    },
-    {
-      "id": "a20261206-12",
-      "slot": "left",
-      "headline": "Sark: disappointment was yesterday",
-      "url": "https://sports.yahoo.com/college-football/articles/disappointment-yesterday-texas-coach-steve-215000505.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261206-11",
-      "slot": "center",
-      "headline": "Boise coach calls Texas a blue blood",
-      "url": "https://www.si.com/college/boise-state/football/what-spencer-danielson-said-after-boise-state-college-football-playoff-selection",
-      "source": "Boise State On SI"
-    },
-    {
-      "id": "a20261206-10",
-      "slot": "left",
-      "headline": "Texas gets No. 5 seed, hosts Boise",
-      "url": "https://www.fox4news.com/sports/texas-texas-tech-secure-spots-12-team-college-football-playoff-bracket",
-      "source": "FOX 4"
-    },
-    {
-      "id": "a20261206-9",
-      "slot": "left",
-      "headline": "Coaches Poll drops Horns to No. 8",
-      "url": "https://sports.yahoo.com/college-football/articles/extra-game-costs-texas-longhorns-170111463.html",
-      "source": "Longhorns Wire via Yahoo Sports"
-    },
-    {
-      "id": "a20261206-8",
-      "slot": "center",
-      "headline": "Boise State lands No. 12 seed",
-      "url": "https://www.kivitv.com/news/local-news/in-your-neighborhood/boise-state/boise-state-earns-no-12-seed-in-college-football-playoff",
-      "source": "Idaho News 6"
-    },
-    {
-      "id": "a20261206-7",
-      "slot": "right",
-      "headline": "Nebraska match set for Friday, ESPN2",
-      "url": "https://www.ketv.com/article/ncaa-volleyball-tournament-match-time-nebraska/74621375",
-      "source": "KETV"
-    },
-    {
-      "id": "a20261206-6",
-      "slot": "right",
-      "headline": "Horns end TCU's record season",
-      "url": "https://sports.yahoo.com/college-sports/articles/tcu-volleyball-comeback-falls-short-032334553.html",
-      "source": "Fort Worth Star-Telegram via Yahoo Sports"
-    },
-    {
-      "id": "a20261206-5",
-      "slot": "right",
-      "headline": "Volleyball tops TCU, Nebraska next",
-      "url": "https://www.orangebloods.com/2026/12/05/texas-volleyball-advances-to-21st-straight-sweet-16/",
-      "source": "Orangebloods"
-    },
-    {
-      "id": "a20261206-4",
-      "slot": "center",
-      "headline": "New Tex-Mex spot near campus",
-      "url": "https://austin.culturemap.com/news/restaurants-bars/food-news-bad-larrys-moderno/",
-      "source": "CultureMap Austin"
-    },
-    {
-      "id": "a20261206-3",
-      "slot": "center",
-      "headline": "300-foot tower eyed for West Campus",
-      "url": "https://www.connectcre.com/stories/landmark-pursuing-300-foot-ut-residential-tower/",
-      "source": "Connect CRE"
-    },
-    {
-      "id": "a20261206-2",
-      "slot": "left",
-      "headline": "Time to move on from Georgia",
-      "url": "https://www.orangebloods.com/2026/12/06/texas-longhorn-football-georgia-loss/",
-      "source": "Orangebloods"
+      "source": "ClutchPoints via Yahoo Sports"
     }
   ]
 }
