@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-08T11:30:23Z",
+  "updatedAt": "2026-12-08T17:55:33Z",
   "ticker": "TONIGHT: No. 3 Men vs. Jackson State, 7 PM, SECN+ ★ THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
   "tickerItems": [
     {
@@ -161,6 +161,27 @@
       "source": "Texas Longhorns On SI",
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_67,w_1460,h_821/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m973qt86e78ah0mz8s.jpg",
       "imageCredit": "Photo: Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261208-7",
+      "slot": "right",
+      "headline": "Vokietaitis named SEC co-player of week",
+      "url": "https://texaslonghorns.com/news/2026/12/7/mens-basketball-vokietaitis-named-sec-mens-basketball-co-player-of-the-week",
+      "source": "Texas Athletics"
+    },
+    {
+      "id": "a20261208-6",
+      "slot": "center",
+      "headline": "Tasting menu spot takes Olamaie space",
+      "url": "https://communityimpact.com/central-austin/dining/north-of-sunday-tasting-menu-coming-near-downtown-austin/",
+      "source": "Community Impact"
+    },
+    {
+      "id": "a20261208-5",
+      "slot": "left",
+      "headline": "Simmons wins Nagurski Trophy",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-colin-simmons-wins-national-040327284.html",
+      "source": "Texas Longhorns On SI via Yahoo Sports"
     },
     {
       "id": "a20261208-4",
