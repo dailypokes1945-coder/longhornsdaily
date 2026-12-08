@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-07T17:55:23Z",
-  "ticker": "TUE: Men vs. Jackson State, 7 PM ★ THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
+  "updatedAt": "2026-12-08T00:55:13Z",
+  "ticker": "TUE: No. 3 Men vs. Jackson State, 7 PM, SECN+ ★ THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
   "tickerItems": [
     {
-      "text": "TUE: Men vs. Jackson State, 7 PM"
+      "text": "TUE: No. 3 Men vs. Jackson State, 7 PM, SECN+"
     },
     {
       "text": "THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+"
@@ -161,6 +161,27 @@
       "source": "Texas Athletics",
       "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F6%2FSark_OSU_DSC01330.jpg&width=1600&type=jpeg",
       "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261207-10",
+      "slot": "center",
+      "headline": "TenTen to close after 7 years",
+      "url": "https://austin.culturemap.com/news/restaurants-bars/tenten-closing-sixth-street/",
+      "source": "CultureMap Austin"
+    },
+    {
+      "id": "a20261207-9",
+      "slot": "right",
+      "headline": "Men's hoops jumps to No. 3",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/good-times-create-weak-men-231500498.html",
+      "source": "Austin American-Statesman"
+    },
+    {
+      "id": "a20261207-8",
+      "slot": "left",
+      "headline": "Don't sleep on Boise's offense",
+      "url": "https://si.com/college/texas/football/texas-has-no-business-overlooking-boise-state-offense",
+      "source": "Longhorns On SI"
     },
     {
       "id": "a20261207-7",
