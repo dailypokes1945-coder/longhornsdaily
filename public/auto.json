@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-09T00:55:55Z",
-  "ticker": "TONIGHT: No. 3 Men vs. Jackson State, 7 PM, SECN+ ★ THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2",
+  "updatedAt": "2026-12-09T11:32:00Z",
+  "ticker": "THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2 ★ SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN",
   "tickerItems": [
-    {
-      "text": "TONIGHT: No. 3 Men vs. Jackson State, 7 PM, SECN+"
-    },
     {
       "text": "THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+"
     },
     {
       "text": "FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2"
+    },
+    {
+      "text": "SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN"
     }
   ],
   "expired": [
@@ -149,18 +149,82 @@
     {
       "url": "https://texaslonghorns.com/news/2026/12/4/womens-basketball-no-5-womens-basketball-preview-tcu",
       "reason": "TCU women's game over (Texas W 72-57)"
+    },
+    {
+      "url": "https://fieldlevelmedia.com/ncaab/no-3-texas-looks-to-continue-unbeaten-start-as-it-hosts-jackson-state/",
+      "reason": "Jackson State game over (Texas W 83-41)"
     }
   ],
   "stories": [
     {
-      "id": "a20261208-b",
+      "id": "a20261209-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Arch in sling as precaution",
+      "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener",
+      "source": "Texas Longhorns On SI",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_580,y_51,w_3388,h_1905/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m99srb0yp95ew0tw0y.jpg",
+      "imageCredit": "Photo: Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261209-7",
+      "slot": "right",
+      "headline": "Isaiah Johnson sprain called mild",
+      "url": "https://www.si.com/college/texas/basketball/sean-miller-shares-positive-injury-update-isaiah-johnson-before-texas-miami",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261209-6",
+      "slot": "right",
+      "headline": "Horns rout Jackson State 83-41",
+      "url": "https://texaslonghorns.com/news/2026/12/8/no-3-3-mens-basketball-tops-jackson-state-83-41",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F8%2FKPB07028.JPG&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261209-5",
+      "slot": "center",
+      "headline": "Boise could win by draining clock",
+      "url": "https://www.si.com/college/texas/football/boise-state-most-dangerous-weapon-against-texas-isnt-a-player",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261209-4",
+      "slot": "center",
+      "headline": "Longhorn Live arena breaks ground",
+      "url": "https://cbsaustin.com/news/local/ut-austin-breaks-ground-on-6000-seat-longhorn-live-arena",
+      "source": "CBS Austin",
+      "image": "https://cbsaustin.com/resources/media2/16x9/2048/1320/0x1/90/05ba9227-ef49-4092-aaec-f943d0a5cbc7-FE5C3457B9D44A54A523BD962E68899A.jpeg",
+      "imageCredit": "Photo: CBS Austin"
+    },
+    {
+      "id": "a20261209-3",
+      "slot": "left",
+      "headline": "Lessons from Boise's two losses",
+      "url": "https://www.si.com/college/texas/football/what-boise-state-two-losses-can-teach-texas-ahead-of-the-cfp",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261209-2",
+      "slot": "left",
+      "headline": "No room for special teams flops",
+      "url": "https://www.si.com/college/texas/football/texas-cant-afford-another-special-teams-failure-in-the-college-football-playoff",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261209-1",
+      "slot": "left",
+      "headline": "Sark won't overlook Boise State",
+      "url": "https://sports.yahoo.com/college-football/articles/boise-state-football-put-itself-170000781.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
+      "id": "a20261208-b",
+      "slot": "left",
       "headline": "Bye week comes at perfect time",
       "url": "https://www.si.com/college/texas/football/texas-longhorns-finally-get-much-needed-break-at-perfect-time",
-      "source": "Texas Longhorns On SI",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_67,w_1460,h_821/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m973qt86e78ah0mz8s.jpg",
-      "imageCredit": "Photo: Texas Longhorns On SI"
+      "source": "Texas Longhorns On SI"
     },
     {
       "id": "a20261208-11",
@@ -212,15 +276,6 @@
       "source": "Texas Longhorns On SI via Yahoo Sports"
     },
     {
-      "id": "a20261208-4",
-      "slot": "right",
-      "headline": "Unbeaten Horns host Jackson State",
-      "url": "https://fieldlevelmedia.com/ncaab/no-3-texas-looks-to-continue-unbeaten-start-as-it-hosts-jackson-state/",
-      "source": "Field Level Media",
-      "image": "https://fieldlevelmedia.com/wp-content/uploads/2026/12/30490673.jpg",
-      "imageCredit": "Photo: Field Level Media"
-    },
-    {
       "id": "a20261208-3",
       "slot": "center",
       "headline": "Horns still need linebackers",
@@ -242,78 +297,6 @@
       "source": "Texas Longhorns On SI",
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4842,h_2723/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m96ar7dzhwps9nf4v2.jpg",
       "imageCredit": "Photo: Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261207-b",
-      "slot": "left",
-      "headline": "Horns host Boise Dec. 19 on TNT",
-      "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round",
-      "source": "Texas Athletics"
-    },
-    {
-      "id": "a20261207-10",
-      "slot": "center",
-      "headline": "TenTen to close after 7 years",
-      "url": "https://austin.culturemap.com/news/restaurants-bars/tenten-closing-sixth-street/",
-      "source": "CultureMap Austin"
-    },
-    {
-      "id": "a20261207-9",
-      "slot": "right",
-      "headline": "Men's hoops jumps to No. 3",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/good-times-create-weak-men-231500498.html",
-      "source": "Austin American-Statesman"
-    },
-    {
-      "id": "a20261207-8",
-      "slot": "left",
-      "headline": "Don't sleep on Boise's offense",
-      "url": "https://si.com/college/texas/football/texas-has-no-business-overlooking-boise-state-offense",
-      "source": "Longhorns On SI"
-    },
-    {
-      "id": "a20261207-7",
-      "slot": "center",
-      "headline": "6,000-seat Longhorn Live arena coming",
-      "url": "https://www.ticketnews.com/2026/12/live-nation-c3-presents-longhorn-live-austin-arena-2/",
-      "source": "TicketNews",
-      "image": "https://www.ticketnews.com/wp-content/uploads/2026/12/gensler-bluebonnet-hill-university-campus-texas-austin-united-states-aerial-plan-featured-zoa-studio.webp",
-      "imageCredit": "Photo: TicketNews"
-    },
-    {
-      "id": "a20261207-6",
-      "slot": "right",
-      "headline": "Women's hoops climbs to No. 3",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50707328/ap-womens-top-25-poll-reaction-2026-27-week-5",
-      "source": "ESPN"
-    },
-    {
-      "id": "a20261207-5",
-      "slot": "left",
-      "headline": "Horns open as 21.5-point favorites",
-      "url": "https://www.si.com/college/texas/football/no-5-texas-opens-as-heavy-favorite-vs-no-12-boise-state-in-cfp-first-round",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261207-3",
-      "slot": "center",
-      "headline": "Sark: Boise will travel well",
-      "url": "https://www.si.com/college/boise-state/football/what-texas-coach-steve-sarkisian-said-about-facing-boise-state-in-college-football-playoff",
-      "source": "Boise State On SI"
-    },
-    {
-      "id": "a20261207-2",
-      "slot": "center",
-      "headline": "Sark baffled by early portal exits",
-      "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-doesn-t-hold-055309802.html",
-      "source": "Heavy via Yahoo Sports"
-    },
-    {
-      "id": "a20261207-1",
-      "slot": "left",
-      "headline": "Arch shrugs off injury worries",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-blows-170930304.html",
-      "source": "ClutchPoints via Yahoo Sports"
     }
   ]
 }
