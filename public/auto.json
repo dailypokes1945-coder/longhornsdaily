@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-10T00:54:58Z",
-  "ticker": "THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2 ★ SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN",
+  "updatedAt": "2026-12-10T11:20:39Z",
+  "ticker": "TONIGHT: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2 ★ SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN",
   "tickerItems": [
     {
-      "text": "THU: No. 3 Women vs. Arkansas State, 7 PM, SECN+"
+      "text": "TONIGHT: No. 3 Women vs. Arkansas State, 7 PM, SECN+"
     },
     {
       "text": "FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2"
@@ -157,9 +157,39 @@
   ],
   "stories": [
     {
-      "id": "a20261209-b",
+      "id": "a20261210-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Simmons adds Lombardi Award",
+      "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-simmons-wins-2026-lombardi-award",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F9%2FDSC06840.jpg&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261210-3",
+      "slot": "right",
+      "headline": "Volleyball plays spoiler at Nebraska",
+      "url": "https://247sports.com/college/texas/article/texas-volleyball-will-be-in-the-rare-role-of-spoiler-in-a-sweet-16-showdown-at-undefeated-no-1-nebraska-294114532/",
+      "source": "Horns247"
+    },
+    {
+      "id": "a20261210-2",
+      "slot": "center",
+      "headline": "Lone holdout Camara still all in",
+      "url": "https://hookemheadlines.com/texas-lone-signing-day-holdout-4-star-ismael-camara-isnt-backing-away-from-longhorns",
+      "source": "Hook 'Em Headlines"
+    },
+    {
+      "id": "a20261210-1",
+      "slot": "left",
+      "headline": "Why a home CFP game matters",
+      "url": "https://sports.yahoo.com/college-football/articles/why-hosting-cfp-game-means-160004026.html",
+      "source": "Texas Longhorns On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261209-b",
+      "slot": "left",
       "headline": "Arch in sling as precaution",
       "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener",
       "source": "Texas Longhorns On SI",
@@ -330,22 +360,6 @@
       "headline": "Horns still need linebackers",
       "url": "https://www.si.com/college/texas/football/the-biggest-recruiting-needs-texas-must-address-after-early-signing-day",
       "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261208-2",
-      "slot": "left",
-      "headline": "Arch's 98-yard drive shows the way",
-      "url": "https://www.si.com/college/texas/football/what-texas-best-drive-against-georgia-revealed-about-arch-manning",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261208-1",
-      "slot": "left",
-      "headline": "Boise State scouting report",
-      "url": "https://www.si.com/college/texas/football/everything-texas-fans-need-to-know-about-boise-state-before-college-football-playoff",
-      "source": "Texas Longhorns On SI",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4842,h_2723/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m96ar7dzhwps9nf4v2.jpg",
-      "imageCredit": "Photo: Texas Longhorns On SI"
     }
   ]
 }

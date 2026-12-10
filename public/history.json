@@ -433,5 +433,19 @@
       "url": "https://www.sports-reference.com/cbb/boxscores/2006-12-16-texas.html",
       "source": "Sports Reference"
     }
+  ],
+  "12-17": [
+    {
+      "year": 2023,
+      "text": "Texas sweeps No. 1 Nebraska in Tampa to win back-to-back NCAA volleyball titles.",
+      "url": "https://www.fox7austin.com/sports/texas-longhorns-volleyball-ncaa-championship-title-match",
+      "source": "FOX 7 Austin"
+    },
+    {
+      "year": 2022,
+      "text": "Logan Eggleston earns MVP as Texas sweeps Louisville in Omaha for the NCAA volleyball title.",
+      "url": "https://www.fox7austin.com/sports/texas-longhorns-louisville-ncaa-volleyball-championship",
+      "source": "FOX 7 Austin"
+    }
   ]
 }
