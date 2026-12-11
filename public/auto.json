@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-11T00:55:58Z",
-  "ticker": "TONIGHT: No. 3 Women vs. Arkansas State, 7 PM, SECN+ ★ FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2 ★ SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN",
+  "updatedAt": "2026-12-11T11:30:37Z",
+  "ticker": "TONIGHT: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2 ★ SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN ★ SUN: No. 3 Women vs. UTRGV, 2 PM, SECN+",
   "tickerItems": [
     {
-      "text": "TONIGHT: No. 3 Women vs. Arkansas State, 7 PM, SECN+"
-    },
-    {
-      "text": "FRI: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2"
+      "text": "TONIGHT: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2"
     },
     {
       "text": "SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN"
+    },
+    {
+      "text": "SUN: No. 3 Women vs. UTRGV, 2 PM, SECN+"
     }
   ],
   "expired": [
@@ -153,13 +153,61 @@
     {
       "url": "https://fieldlevelmedia.com/ncaab/no-3-texas-looks-to-continue-unbeaten-start-as-it-hosts-jackson-state/",
       "reason": "Jackson State game over (Texas W 83-41)"
+    },
+    {
+      "url": "https://texaslonghorns.com/news/2026/12/9/womens-basketball-no-3-womens-basketball-preview-arkansas-state",
+      "reason": "Arkansas State game over (Texas W 104-42)"
     }
   ],
   "stories": [
     {
-      "id": "a20261210-b",
+      "id": "a20261211-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Women's 30-0 run buries Arkansas State",
+      "url": "https://texaslonghorns.com/news/2026/12/10/womens-basketball-no-3-texas-womens-basketball-takes-down-arkansas-state-104-42",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F10%2FAMA08521.JPG&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261211-5",
+      "slot": "right",
+      "headline": "Men 10-0 for first time since 2009-10",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-basketball-accomplishes-something-hasn-071000476.html",
+      "source": "SEC Country via Yahoo Sports"
+    },
+    {
+      "id": "a20261211-4",
+      "slot": "left",
+      "headline": "Boise's missed tackles could aid Arch",
+      "url": "https://www.si.com/college/texas/football/boise-state-biggest-defensive-weakness-could-be-gift-for-arch-manning",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261211-3",
+      "slot": "center",
+      "headline": "Ex-Horn LB Ty'Anthony Smith hits portal",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/former-texas-lb-tyanthony-smith-plans-to-enter-the-transfer-portal/",
+      "source": "Inside Texas"
+    },
+    {
+      "id": "a20261211-2",
+      "slot": "center",
+      "headline": "Bad Larry's diner opens on Cesar Chavez",
+      "url": "https://communityimpact.com/san-marcos-buda-kyle/dining/smashburgers-scratch-made-brunch-and-a-prohibition-era-tavern-7-austin-metro-dining-updates/",
+      "source": "Community Impact"
+    },
+    {
+      "id": "a20261211-1",
+      "slot": "right",
+      "headline": "Elliott calls Nebraska clash Christmas",
+      "url": "https://sports.yahoo.com/college-sports/articles/christmas-volleyball-jerritt-elliott-loves-120000267.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
+      "id": "a20261210-b",
+      "slot": "left",
       "headline": "Simmons adds Lombardi Award",
       "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-simmons-wins-2026-lombardi-award",
       "source": "Texas Athletics",
@@ -236,9 +284,7 @@
       "slot": "left",
       "headline": "Arch in sling as precaution",
       "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener",
-      "source": "Texas Longhorns On SI",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_580,y_51,w_3388,h_1905/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m99srb0yp95ew0tw0y.jpg",
-      "imageCredit": "Photo: Texas Longhorns On SI"
+      "source": "Texas Longhorns On SI"
     },
     {
       "id": "a20261209-14",
@@ -246,13 +292,6 @@
       "headline": "Ex-Horns swap jerseys on MNF",
       "url": "https://hookemheadlines.com/steve-sarkisian-gains-even-more-recruiting-material-with-texas-sized-mnf-longhorn-reunion",
       "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261209-13",
-      "slot": "right",
-      "headline": "Horns eye 51st straight Moody win",
-      "url": "https://texaslonghorns.com/news/2026/12/9/womens-basketball-no-3-womens-basketball-preview-arkansas-state",
-      "source": "Texas Athletics"
     },
     {
       "id": "a20261209-12",
@@ -339,69 +378,6 @@
       "headline": "Sark won't overlook Boise State",
       "url": "https://sports.yahoo.com/college-football/articles/boise-state-football-put-itself-170000781.html",
       "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261208-b",
-      "slot": "left",
-      "headline": "Bye week comes at perfect time",
-      "url": "https://www.si.com/college/texas/football/texas-longhorns-finally-get-much-needed-break-at-perfect-time",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261208-11",
-      "slot": "right",
-      "headline": "Texas-Nebraska tops regional slate",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/six-rotations-why-could-dream-140005619.html",
-      "source": "Volleyball On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261208-10",
-      "slot": "center",
-      "headline": "Boise State lands CFP trip to Austin",
-      "url": "https://www.arbiteronline.com/2026/12/07/broncos-earn-cfp-berth/",
-      "source": "The Arbiter (Boise State)"
-    },
-    {
-      "id": "a20261208-9",
-      "slot": "center",
-      "headline": "Creed books Moody Center for June",
-      "url": "https://austin.culturemap.com/news/entertainment/creed-2027-tour-moody-center/",
-      "source": "CultureMap Austin"
-    },
-    {
-      "id": "a20261208-8",
-      "slot": "left",
-      "headline": "Seven Horns earn All-SEC honors",
-      "url": "https://www.orangebloods.com/2026/12/08/texas-all-conference/",
-      "source": "Orangebloods"
-    },
-    {
-      "id": "a20261208-7",
-      "slot": "right",
-      "headline": "Vokietaitis named SEC co-player of week",
-      "url": "https://texaslonghorns.com/news/2026/12/7/mens-basketball-vokietaitis-named-sec-mens-basketball-co-player-of-the-week",
-      "source": "Texas Athletics"
-    },
-    {
-      "id": "a20261208-6",
-      "slot": "center",
-      "headline": "Tasting menu spot takes Olamaie space",
-      "url": "https://communityimpact.com/central-austin/dining/north-of-sunday-tasting-menu-coming-near-downtown-austin/",
-      "source": "Community Impact"
-    },
-    {
-      "id": "a20261208-5",
-      "slot": "left",
-      "headline": "Simmons wins Nagurski Trophy",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-colin-simmons-wins-national-040327284.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261208-3",
-      "slot": "center",
-      "headline": "Horns still need linebackers",
-      "url": "https://www.si.com/college/texas/football/the-biggest-recruiting-needs-texas-must-address-after-early-signing-day",
-      "source": "Texas Longhorns On SI"
     }
   ]
 }
