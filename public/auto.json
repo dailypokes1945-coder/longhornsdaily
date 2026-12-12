@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-11T17:55:37Z",
+  "updatedAt": "2026-12-12T00:55:53Z",
   "ticker": "TONIGHT: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2 ★ SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN ★ SUN: No. 3 Women vs. UTRGV, 2 PM, SECN+",
   "tickerItems": [
     {
@@ -171,6 +171,34 @@
       "imageCredit": "Photo: Texas Athletics"
     },
     {
+      "id": "a20261211-13",
+      "slot": "left",
+      "headline": "OL Paris Patterson hits portal",
+      "url": "https://www.si.com/college/texas/football/texas-longhorns-losing-another-player-to-transfer-portal-before-cfp",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261211-12",
+      "slot": "center",
+      "headline": "Wake coaching exit could aid Horns",
+      "url": "https://hookemheadlines.com/texas-could-easily-end-up-biggest-beneficiary-of-jake-dickert-taking-michigan-job",
+      "source": "Hook 'Em Headlines"
+    },
+    {
+      "id": "a20261211-11",
+      "slot": "right",
+      "headline": "White touts deep softball defense",
+      "url": "https://hookemheadlines.com/mike-whites-latest-sentiments-should-have-texas-fans-ready-to-go-all-in-on-wcws-3-peat",
+      "source": "Hook 'Em Headlines"
+    },
+    {
+      "id": "a20261211-10",
+      "slot": "left",
+      "headline": "Simmons hints at NFL jump",
+      "url": "https://hookemheadlines.com/colin-simmons-virtually-confirms-his-intent-to-declare-for-2027-nfl-draft-in-lombardi-speech",
+      "source": "Hook 'Em Headlines"
+    },
+    {
       "id": "a20261211-9",
       "slot": "left",
       "headline": "Coleman's return less certain",
@@ -247,7 +275,9 @@
       "slot": "center",
       "headline": "PopUp Bagels hits Austin Dec. 18",
       "url": "https://austin.culturemap.com/news/restaurants-bars/food-news-cui-mae-dee/",
-      "source": "CultureMap Austin"
+      "source": "CultureMap Austin",
+      "image": "https://austin.culturemap.com/media-library/cui-austin-interior.png?id=68905827&width=1200&height=600&coordinates=0%2C19%2C0%2C19",
+      "imageCredit": "Photo: CultureMap Austin"
     },
     {
       "id": "a20261210-8",
@@ -378,34 +408,11 @@
       "source": "Texas Longhorns On SI"
     },
     {
-      "id": "a20261209-4",
-      "slot": "center",
-      "headline": "Longhorn Live arena breaks ground",
-      "url": "https://cbsaustin.com/news/local/ut-austin-breaks-ground-on-6000-seat-longhorn-live-arena",
-      "source": "CBS Austin",
-      "image": "https://cbsaustin.com/resources/media2/16x9/2048/1320/0x1/90/05ba9227-ef49-4092-aaec-f943d0a5cbc7-FE5C3457B9D44A54A523BD962E68899A.jpeg",
-      "imageCredit": "Photo: CBS Austin"
-    },
-    {
       "id": "a20261209-3",
       "slot": "left",
       "headline": "Lessons from Boise's two losses",
       "url": "https://www.si.com/college/texas/football/what-boise-state-two-losses-can-teach-texas-ahead-of-the-cfp",
       "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261209-2",
-      "slot": "left",
-      "headline": "No room for special teams flops",
-      "url": "https://www.si.com/college/texas/football/texas-cant-afford-another-special-teams-failure-in-the-college-football-playoff",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261209-1",
-      "slot": "left",
-      "headline": "Sark won't overlook Boise State",
-      "url": "https://sports.yahoo.com/college-football/articles/boise-state-football-put-itself-170000781.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
     }
   ]
 }
