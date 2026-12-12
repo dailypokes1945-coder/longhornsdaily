@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-12T00:55:53Z",
-  "ticker": "TONIGHT: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2 ★ SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN ★ SUN: No. 3 Women vs. UTRGV, 2 PM, SECN+",
+  "updatedAt": "2026-12-12T11:26:29Z",
+  "ticker": "TODAY: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN ★ SUN: No. 3 Women vs. UTRGV, 2 PM, SECN+ ★ WED: Women vs. Little Rock, 11 AM · Men vs. Memphis, 8 PM",
   "tickerItems": [
     {
-      "text": "TONIGHT: No. 15 Volleyball at No. 1 Nebraska, 8 PM, ESPN2"
-    },
-    {
-      "text": "SAT: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN"
+      "text": "TODAY: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN"
     },
     {
       "text": "SUN: No. 3 Women vs. UTRGV, 2 PM, SECN+"
+    },
+    {
+      "text": "WED: Women vs. Little Rock, 11 AM · Men vs. Memphis, 8 PM"
     }
   ],
   "expired": [
@@ -157,18 +157,72 @@
     {
       "url": "https://texaslonghorns.com/news/2026/12/9/womens-basketball-no-3-womens-basketball-preview-arkansas-state",
       "reason": "Arkansas State game over (Texas W 104-42)"
+    },
+    {
+      "url": "https://www.1011now.com/2026/12/11/big-time-street-fight-nebraska-texas-rematch-ncaa-tournament-regional-semifinal/",
+      "reason": "Nebraska match over (Texas L 3-1)"
+    },
+    {
+      "url": "https://sports.yahoo.com/college-sports/articles/christmas-volleyball-jerritt-elliott-loves-120000267.html",
+      "reason": "Nebraska match over (Texas L 3-1)"
+    },
+    {
+      "url": "https://247sports.com/college/texas/article/texas-volleyball-will-be-in-the-rare-role-of-spoiler-in-a-sweet-16-showdown-at-undefeated-no-1-nebraska-294114532/",
+      "reason": "Nebraska match over (Texas L 3-1)"
     }
   ],
   "stories": [
     {
-      "id": "a20261211-b",
+      "id": "a20261212-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Unbeaten Horns face Miami today",
+      "url": "https://www.si.com/college/texas/basketball/how-to-watch-no-3-texas-vs-no-16-miami-injuries-odds-more",
+      "source": "Texas Longhorns On SI",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_213,w_2667,h_1500/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9kg9hy59q511svk7c.jpg",
+      "imageCredit": "Photo: Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261212-6",
+      "slot": "right",
+      "headline": "Volleyball's season ends at Nebraska",
+      "url": "https://texaslonghorns.com/news/2026/12/11/no-15-volleyball-falls-to-no-1-nebraska-in-ncaa-regional-semifinal",
+      "source": "Texas Athletics"
+    },
+    {
+      "id": "a20261212-5",
+      "slot": "left",
+      "headline": "Arch misses practice, not shoulder",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/inside-the-program-texas-new-ol-changes-archs-injury-status-rb-depth-chart/",
+      "source": "Inside Texas"
+    },
+    {
+      "id": "a20261212-4",
+      "slot": "center",
+      "headline": "Wake names interim for Rose Bowl",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-receive-intriguing-development-220034506.html",
+      "source": "SEC Country via Yahoo Sports"
+    },
+    {
+      "id": "a20261212-3",
+      "slot": "right",
+      "headline": "Miller: turnovers top fix vs. Miami",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/everything-sean-miller-said-ahead-of-no-16-miami/",
+      "source": "Inside Texas"
+    },
+    {
+      "id": "a20261212-2",
+      "slot": "center",
+      "headline": "UT's 12 Days of Winter Research",
+      "url": "https://news.utexas.edu/2026/12/11/12-days-of-winter-research/",
+      "source": "UT News"
+    },
+    {
+      "id": "a20261211-b",
+      "slot": "right",
       "headline": "Women's 30-0 run buries Arkansas State",
       "url": "https://texaslonghorns.com/news/2026/12/10/womens-basketball-no-3-texas-womens-basketball-takes-down-arkansas-state-104-42",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F10%2FAMA08521.JPG&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
+      "source": "Texas Athletics"
     },
     {
       "id": "a20261211-13",
@@ -220,13 +274,6 @@
       "source": "UT News"
     },
     {
-      "id": "a20261211-6",
-      "slot": "right",
-      "headline": "Huskers brace for 'street fight'",
-      "url": "https://www.1011now.com/2026/12/11/big-time-street-fight-nebraska-texas-rematch-ncaa-tournament-regional-semifinal/",
-      "source": "KOLN 10/11 Lincoln"
-    },
-    {
       "id": "a20261211-5",
       "slot": "right",
       "headline": "Men 10-0 for first time since 2009-10",
@@ -253,13 +300,6 @@
       "headline": "Bad Larry's diner opens on Cesar Chavez",
       "url": "https://communityimpact.com/san-marcos-buda-kyle/dining/smashburgers-scratch-made-brunch-and-a-prohibition-era-tavern-7-austin-metro-dining-updates/",
       "source": "Community Impact"
-    },
-    {
-      "id": "a20261211-1",
-      "slot": "right",
-      "headline": "Elliott calls Nebraska clash Christmas",
-      "url": "https://sports.yahoo.com/college-sports/articles/christmas-volleyball-jerritt-elliott-loves-120000267.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
     },
     {
       "id": "a20261210-b",
@@ -317,13 +357,6 @@
       "source": "Community Impact"
     },
     {
-      "id": "a20261210-3",
-      "slot": "right",
-      "headline": "Volleyball plays spoiler at Nebraska",
-      "url": "https://247sports.com/college/texas/article/texas-volleyball-will-be-in-the-rare-role-of-spoiler-in-a-sweet-16-showdown-at-undefeated-no-1-nebraska-294114532/",
-      "source": "Horns247"
-    },
-    {
       "id": "a20261210-2",
       "slot": "center",
       "headline": "Lone holdout Camara still all in",
@@ -336,83 +369,6 @@
       "headline": "Why a home CFP game matters",
       "url": "https://sports.yahoo.com/college-football/articles/why-hosting-cfp-game-means-160004026.html",
       "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261209-b",
-      "slot": "left",
-      "headline": "Arch in sling as precaution",
-      "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261209-14",
-      "slot": "center",
-      "headline": "Ex-Horns swap jerseys on MNF",
-      "url": "https://hookemheadlines.com/steve-sarkisian-gains-even-more-recruiting-material-with-texas-sized-mnf-longhorn-reunion",
-      "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261209-12",
-      "slot": "left",
-      "headline": "Sark gives Horns three days off",
-      "url": "https://sports.yahoo.com/college-football/articles/why-steve-sarkisian-giving-texas-180752513.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261209-11",
-      "slot": "right",
-      "headline": "Fall report: Horns' new bats",
-      "url": "https://www.orangebloods.com/2026/12/08/texas-baseball-fall-report-2027-lineup/",
-      "source": "Orangebloods"
-    },
-    {
-      "id": "a20261209-10",
-      "slot": "center",
-      "headline": "Boise eyes road crowd record",
-      "url": "https://www.ktik.com/2026/12/09/scott-slant-a-scene-setter-deep-in-the-heart-of-texas/",
-      "source": "KTIK Boise"
-    },
-    {
-      "id": "a20261209-9",
-      "slot": "center",
-      "headline": "It's retention season for Texas",
-      "url": "https://www.orangebloods.com/2026/12/09/texas-retention-transfer-portal/",
-      "source": "Orangebloods"
-    },
-    {
-      "id": "a20261209-8",
-      "slot": "left",
-      "headline": "Boise's plan: get after Arch",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-three-losses-reveal-boise-130004813.html",
-      "source": "Boise State Broncos On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261209-7",
-      "slot": "right",
-      "headline": "Isaiah Johnson sprain called mild",
-      "url": "https://www.si.com/college/texas/basketball/sean-miller-shares-positive-injury-update-isaiah-johnson-before-texas-miami",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261209-6",
-      "slot": "right",
-      "headline": "Horns rout Jackson State 83-41",
-      "url": "https://texaslonghorns.com/news/2026/12/8/no-3-3-mens-basketball-tops-jackson-state-83-41",
-      "source": "Texas Athletics"
-    },
-    {
-      "id": "a20261209-5",
-      "slot": "center",
-      "headline": "Boise could win by draining clock",
-      "url": "https://www.si.com/college/texas/football/boise-state-most-dangerous-weapon-against-texas-isnt-a-player",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261209-3",
-      "slot": "left",
-      "headline": "Lessons from Boise's two losses",
-      "url": "https://www.si.com/college/texas/football/what-boise-state-two-losses-can-teach-texas-ahead-of-the-cfp",
-      "source": "Texas Longhorns On SI"
     }
   ]
 }
