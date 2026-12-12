@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-12T11:26:29Z",
+  "updatedAt": "2026-12-12T17:55:34Z",
   "ticker": "TODAY: No. 3 Men vs. No. 16 Miami, Houston, 4:30 PM, ESPN ★ SUN: No. 3 Women vs. UTRGV, 2 PM, SECN+ ★ WED: Women vs. Little Rock, 11 AM · Men vs. Memphis, 8 PM",
   "tickerItems": [
     {
@@ -181,6 +181,41 @@
       "source": "Texas Longhorns On SI",
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_213,w_2667,h_1500/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9kg9hy59q511svk7c.jpg",
       "imageCredit": "Photo: Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261212-11",
+      "slot": "left",
+      "headline": "McDonald brings UT record 4th Thorpe",
+      "url": "https://sports.yahoo.com/college-football/articles/jelani-mcdonald-wins-jim-thorpe-010323404.html",
+      "source": "Texas Longhorns On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261212-10",
+      "slot": "right",
+      "headline": "Horns slight favorites vs. Miami",
+      "url": "https://www.si.com/betting/miami-vs-texas-prediction-and-odds-for-houston-hoopfest-in-college-basketball-on-saturday-dec-12-01m9kn8h1ywx",
+      "source": "SI"
+    },
+    {
+      "id": "a20261212-9",
+      "slot": "center",
+      "headline": "Feral Pizza reopens on East 51st",
+      "url": "https://communityimpact.com/central-austin/dining/feral-pizza-reopens-in-new-east-51st-street-trailer/",
+      "source": "Community Impact"
+    },
+    {
+      "id": "a20261212-8",
+      "slot": "left",
+      "headline": "Horns don't need Vandy RB Alexander",
+      "url": "https://hookemheadlines.com/theres-no-need-for-steve-sarkisian-to-put-emphasis-on-bringing-sedrick-alexander-home",
+      "source": "Hook 'Em Headlines"
+    },
+    {
+      "id": "a20261212-7",
+      "slot": "right",
+      "headline": "Spaight shines in first career start",
+      "url": "https://hookemheadlines.com/lizzy-spaights-first-career-start-previewed-texas-bright-future-as-horns-beat-arkansas-state",
+      "source": "Hook 'Em Headlines"
     },
     {
       "id": "a20261212-6",
