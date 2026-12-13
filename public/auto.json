@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-13T11:33:21Z",
+  "updatedAt": "2026-12-13T17:56:52Z",
   "ticker": "TODAY: No. 3 Women vs. UTRGV, 2 PM, SECN+ ★ WED: Women vs. Little Rock, 11 AM · No. 3 Men vs. Memphis, 8 PM, ESPN2 ★ SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT",
   "tickerItems": [
     {
@@ -201,6 +201,27 @@
       "source": "Texas Athletics",
       "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F12%2FLHL_781.jpg&width=1600&type=jpeg",
       "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261213-7",
+      "slot": "center",
+      "headline": "French café opens at the Blanton",
+      "url": "https://glasstire.com/2026/12/13/cafe-fleurs-de-nuit-opens-at-the-blanton-museum-of-art/",
+      "source": "Glasstire"
+    },
+    {
+      "id": "a20261213-6",
+      "slot": "left",
+      "headline": "Arch 351 yards from top-10 mark",
+      "url": "https://www.si.com/college/texas/football/arch-manning-is-closing-in-on-milestone-at-texas",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261213-5",
+      "slot": "right",
+      "headline": "Miller: 'We have a special group'",
+      "url": "https://heavy.com/sports/mens-college-basketball/texas-longhorns-basketball/sean-miller-miami-win/",
+      "source": "Heavy"
     },
     {
       "id": "a20261213-4",
