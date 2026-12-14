@@ -1,11 +1,8 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-13T17:56:52Z",
-  "ticker": "TODAY: No. 3 Women vs. UTRGV, 2 PM, SECN+ ★ WED: Women vs. Little Rock, 11 AM · No. 3 Men vs. Memphis, 8 PM, ESPN2 ★ SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT",
+  "updatedAt": "2026-12-14T00:58:17Z",
+  "ticker": "WED: Women vs. Little Rock, 11 AM · No. 3 Men vs. Memphis, 8 PM, ESPN2 ★ SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT",
   "tickerItems": [
-    {
-      "text": "TODAY: No. 3 Women vs. UTRGV, 2 PM, SECN+"
-    },
     {
       "text": "WED: Women vs. Little Rock, 11 AM · No. 3 Men vs. Memphis, 8 PM, ESPN2"
     },
@@ -189,6 +186,10 @@
     {
       "url": "https://www.si.com/college/texas/basketball/how-to-watch-no-3-texas-vs-no-16-miami-injuries-odds-more",
       "reason": "Miami game over (W 85-80 OT)"
+    },
+    {
+      "url": "https://texaslonghorns.com/news/2026/12/11/womens-basketball-no-3-womens-basketball-preview-utrgv",
+      "reason": "UTRGV game over (Texas W 102-51)"
     }
   ],
   "stories": [
@@ -201,6 +202,48 @@
       "source": "Texas Athletics",
       "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F12%2FLHL_781.jpg&width=1600&type=jpeg",
       "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261213-13",
+      "slot": "right",
+      "headline": "Cunningham 11-for-11 in UTRGV rout",
+      "url": "https://texaslonghorns.com/news/2026/12/13/womens-basketball-cunningham-no-3-womens-basketball-take-down-utrgv-102-51",
+      "source": "Texas Athletics"
+    },
+    {
+      "id": "a20261213-12",
+      "slot": "right",
+      "headline": "Punch becoming Miller's must-have",
+      "url": "https://www.si.com/college/texas/basketball/one-player-is-becoming-indispensable-to-sean-miller-s-texas-longhorns",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261213-11",
+      "slot": "right",
+      "headline": "Freshman Goosby does it all",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-basketball-freshmen-austin-goosby-210000211.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
+      "id": "a20261213-10",
+      "slot": "left",
+      "headline": "McDonald: 'Blessed and highly favored'",
+      "url": "https://www.si.com/college/texas/football/everything-jelani-mcdonald-said-after-winning-the-jim-thorpe-award",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261213-9",
+      "slot": "left",
+      "headline": "Boise's two-back attack tests Horns",
+      "url": "https://www.si.com/college/texas/football/boise-state-backfield-presents-a-unique-challenge-for-the-texas-defense",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261213-8",
+      "slot": "center",
+      "headline": "Banged-up Memphis limps toward Austin",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/penny-hardaway-understands-why-memphis-054852730.html",
+      "source": "The Commercial Appeal via Yahoo Sports"
     },
     {
       "id": "a20261213-7",
@@ -277,13 +320,6 @@
       "headline": "Three Horns make Walter Camp 1st team",
       "url": "https://www.on3.com/teams/texas-longhorns/news/texas-football-trio-named-walter-camp-first-team-all-americans/",
       "source": "On3"
-    },
-    {
-      "id": "a20261212-12",
-      "slot": "right",
-      "headline": "Women eye 52nd straight home win",
-      "url": "https://texaslonghorns.com/news/2026/12/11/womens-basketball-no-3-womens-basketball-preview-utrgv",
-      "source": "Texas Athletics"
     },
     {
       "id": "a20261212-11",
@@ -403,13 +439,6 @@
       "headline": "Men 10-0 for first time since 2009-10",
       "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-basketball-accomplishes-something-hasn-071000476.html",
       "source": "SEC Country via Yahoo Sports"
-    },
-    {
-      "id": "a20261211-4",
-      "slot": "left",
-      "headline": "Boise's missed tackles could aid Arch",
-      "url": "https://www.si.com/college/texas/football/boise-state-biggest-defensive-weakness-could-be-gift-for-arch-manning",
-      "source": "Texas Longhorns On SI"
     },
     {
       "id": "a20261211-3",
