@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-15T00:54:51Z",
+  "updatedAt": "2026-12-15T11:25:48Z",
   "ticker": "WED: No. 3 Women vs. Little Rock, 11 AM · No. 2 Men vs. Memphis, 8 PM, ESPN2 ★ SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT",
   "tickerItems": [
     {
@@ -194,9 +194,46 @@
   ],
   "stories": [
     {
-      "id": "a20261214-b",
+      "id": "a20261215-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Rested Horns ready for Boise",
+      "url": "https://sports.yahoo.com/college-football/articles/longhorns-thankful-week-off-home-021952828.html",
+      "source": "KXAN via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/439149729e59df79f8ae3310e0f5084f823c3b02825db0a97205b863545467c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkxan_articles_390%2F74ef0f7200c72cdd045cbd7f1277d52b.jpg_up.jpg",
+      "imageCredit": "Photo: KXAN"
+    },
+    {
+      "id": "a20261215-4",
+      "slot": "right",
+      "headline": "Unbeaten Horns host Memphis Wednesday",
+      "url": "https://texaslonghorns.com/news/2026/12/14/no-2-2-mens-basketball-preview-memphis",
+      "source": "Texas Athletics"
+    },
+    {
+      "id": "a20261215-3",
+      "slot": "center",
+      "headline": "Boise-Texas tickets start at $164",
+      "url": "https://sports.yahoo.com/college-football/articles/boise-states-college-football-playoff-190002442.html",
+      "source": "Boise State On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261215-2",
+      "slot": "center",
+      "headline": "Arch tunes out draft talk for CFP",
+      "url": "https://sports.yahoo.com/college-football/breaking-news/article/texas-qb-arch-manning-focused-on-boise-state-cfp-instead-of-his-future-plans-it-would-be-selfish-215916619.html",
+      "source": "Yahoo Sports"
+    },
+    {
+      "id": "a20261215-1",
+      "slot": "left",
+      "headline": "Sark says Arch fine after sling scare",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-steve-sarkisian-gives-arch-012802996.html",
+      "source": "Heavy via Yahoo Sports"
+    },
+    {
+      "id": "a20261214-b",
+      "slot": "left",
       "headline": "Award-laden D must carry Horns",
       "url": "https://www.si.com/college/texas/football/texas-football-s-defense-is-earning-national-recognition-at-the-perfect-time",
       "source": "Texas Longhorns On SI",
@@ -278,9 +315,7 @@
       "slot": "left",
       "headline": "Four Thorpes make Texas the true DBU",
       "url": "https://www.si.com/college/texas/football/texas-proves-it-is-the-one-and-only-dbu",
-      "source": "Texas Longhorns On SI",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_518,y_10,w_5393,h_3033/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9rnhm1af7tj9qjs0d.jpg",
-      "imageCredit": "Photo: Texas Longhorns On SI"
+      "source": "Texas Longhorns On SI"
     },
     {
       "id": "a20261213-b",
@@ -383,69 +418,6 @@
       "source": "CultureMap Austin",
       "image": "https://austin.culturemap.com/media-library/paramount-theater.jpg?id=68909200&width=1200&height=600&coordinates=0%2C19%2C0%2C19",
       "imageCredit": "Photo: CultureMap Austin"
-    },
-    {
-      "id": "a20261212-15",
-      "slot": "left",
-      "headline": "Wingo as blocker could fix run game",
-      "url": "https://www.si.com/college/texas/football/how-steve-sarkisian-secret-weapon-can-get-texas-run-game-back-on-track",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261212-14",
-      "slot": "left",
-      "headline": "Smothers could return vs. Boise",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-receives-encouraging-injury-ahead-060500700.html",
-      "source": "SEC Country / Yahoo Sports"
-    },
-    {
-      "id": "a20261212-13",
-      "slot": "center",
-      "headline": "Three Horns make Walter Camp 1st team",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/texas-football-trio-named-walter-camp-first-team-all-americans/",
-      "source": "On3"
-    },
-    {
-      "id": "a20261212-11",
-      "slot": "left",
-      "headline": "McDonald brings UT record 4th Thorpe",
-      "url": "https://sports.yahoo.com/college-football/articles/jelani-mcdonald-wins-jim-thorpe-010323404.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261212-9",
-      "slot": "center",
-      "headline": "Feral Pizza reopens on East 51st",
-      "url": "https://communityimpact.com/central-austin/dining/feral-pizza-reopens-in-new-east-51st-street-trailer/",
-      "source": "Community Impact"
-    },
-    {
-      "id": "a20261212-8",
-      "slot": "left",
-      "headline": "Horns don't need Vandy RB Alexander",
-      "url": "https://hookemheadlines.com/theres-no-need-for-steve-sarkisian-to-put-emphasis-on-bringing-sedrick-alexander-home",
-      "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261212-7",
-      "slot": "right",
-      "headline": "Spaight shines in first career start",
-      "url": "https://hookemheadlines.com/lizzy-spaights-first-career-start-previewed-texas-bright-future-as-horns-beat-arkansas-state",
-      "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261212-4",
-      "slot": "center",
-      "headline": "Wake names interim for Rose Bowl",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-receive-intriguing-development-220034506.html",
-      "source": "SEC Country via Yahoo Sports"
-    },
-    {
-      "id": "a20261212-2",
-      "slot": "center",
-      "headline": "UT's 12 Days of Winter Research",
-      "url": "https://news.utexas.edu/2026/12/11/12-days-of-winter-research/",
-      "source": "UT News"
     }
   ]
 }

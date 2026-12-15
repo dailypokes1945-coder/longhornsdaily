@@ -504,5 +504,19 @@
       "source": "College Football Playoff",
       "top": true
     }
+  ],
+  "12-22": [
+    {
+      "year": 2025,
+      "text": "Matas Vokietaitis scored 22 and set a Texas record with 17 second-half free throw attempts as the Longhorns beat Maryland Eastern Shore 94-71.",
+      "url": "https://texaslonghorns.com/news/2025/12/22/mens-basketball-defeats-maryland-eastern-shore-94-71",
+      "source": "Texas Athletics"
+    },
+    {
+      "year": 2023,
+      "text": "Max Abmas scored 17 as No. 19 Texas beat Texas A&M-Corpus Christi 71-55 in Austin.",
+      "url": "https://texaslonghorns.com/news/2023/12/22/no-19-22-mens-basketball-tops-texas-am-corpus-christi-71-55",
+      "source": "Texas Athletics"
+    }
   ]
 }
