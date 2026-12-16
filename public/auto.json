@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-16T11:21:30Z",
+  "updatedAt": "2026-12-16T17:55:05Z",
   "ticker": "TODAY: No. 3 Women vs. Little Rock, 11 AM · No. 2 Men vs. Memphis, 8 PM, ESPN2 ★ SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT",
   "tickerItems": [
     {
@@ -204,6 +204,34 @@
       "imageCredit": "Photo: Texas Longhorns On SI"
     },
     {
+      "id": "a20261216-9",
+      "slot": "right",
+      "headline": "Stafford earns fourth All-America nod",
+      "url": "https://texaslonghorns.com/news/2026/12/16/no-15-volleyballs-stafford-named-avca-all-american",
+      "source": "Texas Athletics"
+    },
+    {
+      "id": "a20261216-8",
+      "slot": "center",
+      "headline": "Victory Lap hosts free CFP tailgate",
+      "url": "https://cbsaustin.com/features/we-are-austin/athletes-first-tailgate-brings-longhorn-playoff-excitement-to-victory-lap",
+      "source": "CBS Austin"
+    },
+    {
+      "id": "a20261216-7",
+      "slot": "center",
+      "headline": "CFP tickets dip below $100",
+      "url": "https://news4sanantonio.com/sports/austin-official-hoping-lower-cfp-ticket-prices-means-more-visitors-for-local-businesses",
+      "source": "CBS Austin via News 4 San Antonio"
+    },
+    {
+      "id": "a20261216-6",
+      "slot": "left",
+      "headline": "Texas run game among nation's worst",
+      "url": "https://sports.yahoo.com/college-football/articles/cfp-matchups-texas-boise-state-120000516.html",
+      "source": "Dallas Morning News via Yahoo Sports"
+    },
+    {
       "id": "a20261216-5",
       "slot": "left",
       "headline": "Muschamp 'good in his space' at Texas",
@@ -306,13 +334,6 @@
       "headline": "Unbeaten Horns host Memphis Wednesday",
       "url": "https://texaslonghorns.com/news/2026/12/14/no-2-2-mens-basketball-preview-memphis",
       "source": "Texas Athletics"
-    },
-    {
-      "id": "a20261215-3",
-      "slot": "center",
-      "headline": "Boise-Texas tickets start at $164",
-      "url": "https://sports.yahoo.com/college-football/articles/boise-states-college-football-playoff-190002442.html",
-      "source": "Boise State On SI via Yahoo Sports"
     },
     {
       "id": "a20261215-2",
