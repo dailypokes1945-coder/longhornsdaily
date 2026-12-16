@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-15T17:56:28Z",
+  "updatedAt": "2026-12-16T00:54:31Z",
   "ticker": "WED: No. 3 Women vs. Little Rock, 11 AM · No. 2 Men vs. Memphis, 8 PM, ESPN2 ★ SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT",
   "tickerItems": [
     {
@@ -202,6 +202,27 @@
       "source": "KXAN via Yahoo Sports",
       "image": "https://s.yimg.com/lo/mysterio/api/439149729e59df79f8ae3310e0f5084f823c3b02825db0a97205b863545467c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkxan_articles_390%2F74ef0f7200c72cdd045cbd7f1277d52b.jpg_up.jpg",
       "imageCredit": "Photo: KXAN"
+    },
+    {
+      "id": "a20261215-11",
+      "slot": "left",
+      "headline": "Four Horns make AP All-America teams",
+      "url": "https://www.si.com/college/texas/football/texas-is-well-represented-on-ap-all-american-teams",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261215-10",
+      "slot": "center",
+      "headline": "Overachieving Boise gets CFP shot",
+      "url": "https://sports.yahoo.com/college-football/articles/overachieving-boise-state-gets-another-210717580.html",
+      "source": "AP via Yahoo Sports"
+    },
+    {
+      "id": "a20261215-9",
+      "slot": "right",
+      "headline": "Four spikers earn academic honors",
+      "url": "https://texaslonghorns.com/news/2026/12/15/no-15-volleyball-places-four-on-csc-academic-all-district-team",
+      "source": "Texas Athletics"
     },
     {
       "id": "a20261215-8",
@@ -416,20 +437,6 @@
       "headline": "Miller: 'We have a special group'",
       "url": "https://heavy.com/sports/mens-college-basketball/texas-longhorns-basketball/sean-miller-miami-win/",
       "source": "Heavy"
-    },
-    {
-      "id": "a20261213-4",
-      "slot": "right",
-      "headline": "Spears' clutch FTs force OT vs. Miami",
-      "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/no-3-texas-stays-undefeated-after-ot-scare-from-no-16-miami-012341264.html",
-      "source": "Yahoo Sports"
-    },
-    {
-      "id": "a20261213-2",
-      "slot": "left",
-      "headline": "Bayless picks Horns to win it all",
-      "url": "https://sports.yahoo.com/college-football/articles/skip-bayless-becomes-college-footballs-160512476.html",
-      "source": "EssentiallySports via Yahoo Sports"
     },
     {
       "id": "a20261213-1",
