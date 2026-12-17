@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-17T11:26:41Z",
+  "updatedAt": "2026-12-17T17:56:17Z",
   "ticker": "SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT ★ SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2 ★ SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN",
   "tickerItems": [
     {
@@ -219,6 +219,34 @@
       "imageCredit": "Photo: Texas Athletics"
     },
     {
+      "id": "a20261217-11",
+      "slot": "left",
+      "headline": "Goosby wins FWAA Courage Award",
+      "url": "https://texaslonghorns.com/news/2026/12/16/no-5-footballs-goosby-wins-2026-capital-one-orange-bowl-fwaa-courage-award",
+      "source": "texaslonghorns.com"
+    },
+    {
+      "id": "a20261217-10",
+      "slot": "center",
+      "headline": "Your CFP gameday guide for DKR",
+      "url": "https://sports.yahoo.com/college-football/articles/everything-texas-fans-know-saturdays-212641253.html",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261217-9",
+      "slot": "right",
+      "headline": "Players Era pays big in Vegas",
+      "url": "https://www.news4jax.com/sports/2026/12/17/big-matchups-bigger-money-how-the-players-era-showcase-and-other-nil-games-fund-womens-teams/",
+      "source": "AP"
+    },
+    {
+      "id": "a20261217-8",
+      "slot": "center",
+      "headline": "Daruma Ramen is back in Austin",
+      "url": "https://communityimpact.com/east-austin/dining/daruma-ramen-to-reopen-in-east-austin-in-december/",
+      "source": "Community Impact"
+    },
+    {
       "id": "a20261217-7",
       "slot": "right",
       "headline": "Hardaway: Matas a top big in nation",
@@ -398,13 +426,6 @@
       "headline": "Horns must jolt sputtering offense",
       "url": "https://www.foxsports.com/articles/cfb/texas-needs-to-kickstart-sputtering-offense-as-manning-and-longhorns-face-boise-state-in-cfp",
       "source": "AP via FOX Sports"
-    },
-    {
-      "id": "a20261215-2",
-      "slot": "center",
-      "headline": "Arch tunes out draft talk for CFP",
-      "url": "https://sports.yahoo.com/college-football/breaking-news/article/texas-qb-arch-manning-focused-on-boise-state-cfp-instead-of-his-future-plans-it-would-be-selfish-215916619.html",
-      "source": "Yahoo Sports"
     }
   ]
 }
