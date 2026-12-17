@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-17T00:54:57Z",
-  "ticker": "TONIGHT: No. 2 Men vs. Memphis, 8 PM, ESPN2 ★ SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT ★ SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2",
+  "updatedAt": "2026-12-17T11:26:41Z",
+  "ticker": "SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT ★ SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2 ★ SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN",
   "tickerItems": [
-    {
-      "text": "TONIGHT: No. 2 Men vs. Memphis, 8 PM, ESPN2"
-    },
     {
       "text": "SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT"
     },
     {
       "text": "SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2"
+    },
+    {
+      "text": "SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN"
     }
   ],
   "expired": [
@@ -197,13 +197,79 @@
     {
       "url": "https://texaslonghorns.com/news/2026/12/15/womens-basketball-no-3-womens-basketball-preview-little-rock",
       "reason": "Little Rock game over (Texas W 99-49)"
+    },
+    {
+      "url": "https://fieldlevelmedia.com/ncaab/no-2-texas-takes-perfect-mark-into-matchup-with-memphis/",
+      "reason": "Memphis game over (Texas W 88-76)"
+    },
+    {
+      "url": "https://texaslonghorns.com/news/2026/12/14/no-2-2-mens-basketball-preview-memphis",
+      "reason": "Memphis game over (Texas W 88-76)"
     }
   ],
   "stories": [
     {
-      "id": "a20261216-b",
+      "id": "a20261217-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Vokietaitis powers Horns to 12-0",
+      "url": "https://texaslonghorns.com/news/2026/12/17/no-2-2-mens-basketball-defeats-memphis-88-76",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F17%2FMatas_with_left_vs_Memphis.JPG&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261217-7",
+      "slot": "right",
+      "headline": "Hardaway: Matas a top big in nation",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/matas-vokietaitis-shows-much-hes-080906798.html",
+      "source": "Houston Chronicle via Yahoo Sports"
+    },
+    {
+      "id": "a20261217-6",
+      "slot": "center",
+      "headline": "Two UT scientists win O'Donnell Awards",
+      "url": "https://news.utexas.edu/2026/12/16/in-brief-two-ut-scientists-receive-odonnell-awards/",
+      "source": "UT News"
+    },
+    {
+      "id": "a20261217-5",
+      "slot": "center",
+      "headline": "Boise's Riley gets no injury tag",
+      "url": "https://sports.yahoo.com/college-football/articles/boise-state-receives-mixed-injury-015805675.html",
+      "source": "Boise State On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261217-4",
+      "slot": "left",
+      "headline": "Horns own two most-watched games",
+      "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-football-150314352.html",
+      "source": "Burnt Orange Nation via Yahoo Sports"
+    },
+    {
+      "id": "a20261217-3",
+      "slot": "left",
+      "headline": "2027 slate: Michigan, Georgia at home",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-release-full-schedule-192823518.html",
+      "source": "Texas Longhorns On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261217-2",
+      "slot": "left",
+      "headline": "Sark tweaks CFP routine after 2024",
+      "url": "https://www.essentiallysports.com/ncaa-college-football-news-steve-sarkisian-confirms-one-major-change-to-texas-cfp-plans-after-learning-from-past-mistakes/",
+      "source": "EssentiallySports"
+    },
+    {
+      "id": "a20261217-1",
+      "slot": "left",
+      "headline": "Six Horns ruled out vs. Boise",
+      "url": "https://www.si.com/college/texas/football/6-texas-players-ruled-out-for-cfp-first-round-vs-boise-state",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261216-b",
+      "slot": "left",
       "headline": "Smothers won't return for Boise",
       "url": "https://www.si.com/college/texas/football/texas-longhorns-practice-observations-injury-notes-before-cfp",
       "source": "Texas Longhorns On SI",
@@ -269,13 +335,6 @@
       "source": "Inside Texas (On3)"
     },
     {
-      "id": "a20261216-4",
-      "slot": "right",
-      "headline": "Horns, Memphis meet first time since '08",
-      "url": "https://fieldlevelmedia.com/ncaab/no-2-texas-takes-perfect-mark-into-matchup-with-memphis/",
-      "source": "Field Level Media"
-    },
-    {
       "id": "a20261216-3",
       "slot": "center",
       "headline": "Danielson: Texas D among best he's seen",
@@ -303,9 +362,7 @@
       "slot": "left",
       "headline": "Rested Horns ready for Boise",
       "url": "https://sports.yahoo.com/college-football/articles/longhorns-thankful-week-off-home-021952828.html",
-      "source": "KXAN via Yahoo Sports",
-      "image": "https://s.yimg.com/lo/mysterio/api/439149729e59df79f8ae3310e0f5084f823c3b02825db0a97205b863545467c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkxan_articles_390%2F74ef0f7200c72cdd045cbd7f1277d52b.jpg_up.jpg",
-      "imageCredit": "Photo: KXAN"
+      "source": "KXAN via Yahoo Sports"
     },
     {
       "id": "a20261215-11",
@@ -343,109 +400,11 @@
       "source": "AP via FOX Sports"
     },
     {
-      "id": "a20261215-5",
-      "slot": "left",
-      "headline": "Sportsnaut sees 35-14 Horns rout",
-      "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-texas-preview-165818761.html",
-      "source": "Sportsnaut via Yahoo Sports"
-    },
-    {
-      "id": "a20261215-4",
-      "slot": "right",
-      "headline": "Unbeaten Horns host Memphis Wednesday",
-      "url": "https://texaslonghorns.com/news/2026/12/14/no-2-2-mens-basketball-preview-memphis",
-      "source": "Texas Athletics"
-    },
-    {
       "id": "a20261215-2",
       "slot": "center",
       "headline": "Arch tunes out draft talk for CFP",
       "url": "https://sports.yahoo.com/college-football/breaking-news/article/texas-qb-arch-manning-focused-on-boise-state-cfp-instead-of-his-future-plans-it-would-be-selfish-215916619.html",
       "source": "Yahoo Sports"
-    },
-    {
-      "id": "a20261215-1",
-      "slot": "left",
-      "headline": "Sark says Arch fine after sling scare",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-steve-sarkisian-gives-arch-012802996.html",
-      "source": "Heavy via Yahoo Sports"
-    },
-    {
-      "id": "a20261214-b",
-      "slot": "left",
-      "headline": "Award-laden D must carry Horns",
-      "url": "https://www.si.com/college/texas/football/texas-football-s-defense-is-earning-national-recognition-at-the-perfect-time",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261214-11",
-      "slot": "right",
-      "headline": "Horns climb to No. 2 in AP",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50773580/ap-mens-top-25-poll-reaction-week-6",
-      "source": "ESPN"
-    },
-    {
-      "id": "a20261214-10",
-      "slot": "center",
-      "headline": "Safety Zelus Hicks hits the portal",
-      "url": "https://www.si.com/college/texas/football/another-texas-longhorns-db-entering-transfer-portal-before-cfp",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261214-9",
-      "slot": "left",
-      "headline": "Arch says he's fine for Boise",
-      "url": "https://www.cbssports.com/college-football/news/arch-manning-injury-concerns-future-texas-cfp-boise-state/",
-      "source": "CBS Sports"
-    },
-    {
-      "id": "a20261214-8",
-      "slot": "right",
-      "headline": "Texas women stay No. 3 in AP",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/women-college-basketball-rankings-2026-172849738.html",
-      "source": "The Big Lead via Yahoo Sports"
-    },
-    {
-      "id": "a20261214-7",
-      "slot": "center",
-      "headline": "Boise QB Madsen out-rates Arch",
-      "url": "https://www.si.com/college/boise-state/football/how-boise-state-maddux-madsen-stacks-up-against-texas-quarterback-arch-manning",
-      "source": "Boise State On SI"
-    },
-    {
-      "id": "a20261214-6",
-      "slot": "left",
-      "headline": "Riley tops list of Boise threats",
-      "url": "https://www.si.com/college/texas/football/ranking-boise-state-players-who-could-give-texas-the-most-trouble",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261214-5",
-      "slot": "right",
-      "headline": "Freeman, Punch each drop 20",
-      "url": "https://www.si.com/college/texas/basketball/biggest-takeaways-after-no-3-texas-wins-overtime-thriller-vs-no-16-miami",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261214-4",
-      "slot": "right",
-      "headline": "Mikey Lewis still awaits Texas debut",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/undefeated-texas-basketball-still-another-020537337.html",
-      "source": "The Sporting News via Yahoo Sports"
-    },
-    {
-      "id": "a20261214-3",
-      "slot": "center",
-      "headline": "Petersen: Boise must bring its best",
-      "url": "https://sports.yahoo.com/college-football/articles/bring-best-chris-petersen-suggests-110000276.html",
-      "source": "Idaho Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261214-2",
-      "slot": "left",
-      "headline": "Boise's No. 11 offense tests Horns D",
-      "url": "https://sports.yahoo.com/college-football/articles/boise-state-brings-one-college-175212912.html",
-      "source": "Boise State On SI via Yahoo Sports"
     }
   ]
 }
