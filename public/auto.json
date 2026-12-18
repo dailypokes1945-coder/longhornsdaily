@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-17T17:56:17Z",
+  "updatedAt": "2026-12-18T00:55:30Z",
   "ticker": "SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT ★ SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2 ★ SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN",
   "tickerItems": [
     {
@@ -219,6 +219,27 @@
       "imageCredit": "Photo: Texas Athletics"
     },
     {
+      "id": "a20261217-14",
+      "slot": "left",
+      "headline": "Simmons, Biles unanimous All-Americans",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-now-boast-two-193603495.html",
+      "source": "Longhorns Wire via Yahoo Sports"
+    },
+    {
+      "id": "a20261217-13",
+      "slot": "center",
+      "headline": "Boise frosh Jones tops 1,000 yards",
+      "url": "https://idahonews.com/sports/boise-state/boise-state-heads-to-austin-to-face-texas-in-college-football-playoff-opener",
+      "source": "Idaho News 6"
+    },
+    {
+      "id": "a20261217-12",
+      "slot": "right",
+      "headline": "Volleyball lands Kansas setter Cline",
+      "url": "https://sports.yahoo.com/college-sports/articles/setter-genevieve-harris-leaving-texas-232215389.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
       "id": "a20261217-11",
       "slot": "left",
       "headline": "Goosby wins FWAA Courage Award",
@@ -412,20 +433,6 @@
       "headline": "Four spikers earn academic honors",
       "url": "https://texaslonghorns.com/news/2026/12/15/no-15-volleyball-places-four-on-csc-academic-all-district-team",
       "source": "Texas Athletics"
-    },
-    {
-      "id": "a20261215-7",
-      "slot": "center",
-      "headline": "Sark: Boise won't shrink on big stage",
-      "url": "https://www.si.com/college/boise-state/football/texas-coach-steve-sarkisian-on-boise-state-i-don-t-think-the-stage-is-going-to-be-too-big-for-them",
-      "source": "Boise State On SI"
-    },
-    {
-      "id": "a20261215-6",
-      "slot": "left",
-      "headline": "Horns must jolt sputtering offense",
-      "url": "https://www.foxsports.com/articles/cfb/texas-needs-to-kickstart-sputtering-offense-as-manning-and-longhorns-face-boise-state-in-cfp",
-      "source": "AP via FOX Sports"
     }
   ]
 }
