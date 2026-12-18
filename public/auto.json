@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-18T00:55:30Z",
+  "updatedAt": "2026-12-18T11:26:51Z",
   "ticker": "SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT ★ SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2 ★ SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN",
   "tickerItems": [
     {
@@ -209,9 +209,78 @@
   ],
   "stories": [
     {
-      "id": "a20261217-b",
+      "id": "a20261218-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Horns host Boise in CFP opener",
+      "url": "https://sports.yahoo.com/college-football/articles/know-texas-returns-cfp-3rd-155833787.html",
+      "source": "AP via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/8224341097cd33c063ef120cdb2454fcfc0d84a69f0acef071b74c34b10715ae/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F26cc28e7aa86dcd7315232f1200c69fc.jpg",
+      "imageCredit": "Photo: AP"
+    },
+    {
+      "id": "a20261218-8",
+      "slot": "right",
+      "headline": "First 12-0 start since 2009-10",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-pulls-off-mega-rare-142037643.html",
+      "source": "ClutchPoints via Yahoo Sports"
+    },
+    {
+      "id": "a20261218-7",
+      "slot": "right",
+      "headline": "CBS ranks 12-0 Texas No. 1",
+      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-matas-vokietaitis-texas-12-0-top-25-1/",
+      "source": "CBS Sports"
+    },
+    {
+      "id": "a20261218-6",
+      "slot": "center",
+      "headline": "UT wins global Excel title",
+      "url": "https://news.utexas.edu/2026/12/17/longhorns-win-excel-team-championship/",
+      "source": "UT News"
+    },
+    {
+      "id": "a20261218-5",
+      "slot": "center",
+      "headline": "PopUp Bagels opens first Austin shop",
+      "url": "https://communityimpact.com/northwest-austin/dining/ramen-returns-bagels-debut-and-a-bistro-reopens-7-austin-metro-dining-updates",
+      "source": "Community Impact"
+    },
+    {
+      "id": "a20261218-4",
+      "slot": "center",
+      "headline": "CFP-record $116M gap vs. Boise",
+      "url": "https://sports.yahoo.com/college-football/articles/boise-state-faces-historic-financial-164611074.html",
+      "source": "Heavy via Yahoo Sports"
+    },
+    {
+      "id": "a20261218-3",
+      "slot": "center",
+      "headline": "UT enrollment hits record 55,172",
+      "url": "https://news.utexas.edu/2026/12/17/a-record-breaking-year-on-the-forty-acres/",
+      "source": "UT News",
+      "image": "https://news.utexas.edu/wp-content/uploads/2023/02/Tower-and-campus-aerials-from-the-roof-of-Dobie-20171780-scaled-1.jpg",
+      "imageCredit": "Photo: UT News"
+    },
+    {
+      "id": "a20261218-2",
+      "slot": "left",
+      "headline": "Horns can't beat themselves vs. Boise",
+      "url": "https://sports.yahoo.com/college-football/articles/keys-texas-win-over-boise-173207492.html",
+      "source": "Longhorns Wire via Yahoo Sports"
+    },
+    {
+      "id": "a20261218-1",
+      "slot": "left",
+      "headline": "Defense carries Horns into CFP",
+      "url": "https://fieldlevelmedia.com/ncaaf/longhorns-bank-on-defense-as-boise-state-hits-texas-for-cfp-opener/",
+      "source": "Field Level Media",
+      "image": "https://fieldlevelmedia.com/wp-content/uploads/2026/12/30521910.jpg",
+      "imageCredit": "Photo: Field Level Media"
+    },
+    {
+      "id": "a20261217-b",
+      "slot": "right",
       "headline": "Vokietaitis powers Horns to 12-0",
       "url": "https://texaslonghorns.com/news/2026/12/17/no-2-2-mens-basketball-defeats-memphis-88-76",
       "source": "Texas Athletics",
@@ -315,124 +384,6 @@
       "headline": "Six Horns ruled out vs. Boise",
       "url": "https://www.si.com/college/texas/football/6-texas-players-ruled-out-for-cfp-first-round-vs-boise-state",
       "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261216-b",
-      "slot": "left",
-      "headline": "Smothers won't return for Boise",
-      "url": "https://www.si.com/college/texas/football/texas-longhorns-practice-observations-injury-notes-before-cfp",
-      "source": "Texas Longhorns On SI",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_40,w_3588,h_2018/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/longhorns_country/01m9xdewbjgch3r82pt9.jpg",
-      "imageCredit": "Photo: Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261216-12",
-      "slot": "right",
-      "headline": "Preston drops 26 in 99-49 rout",
-      "url": "https://texaslonghorns.com/news/2026/12/16/womens-basketball-preston-career-high-leads-no-3-womens-basketball-to-99-49-win-over-little-rock",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F16%2FSAM07378.jpeg&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
-    },
-    {
-      "id": "a20261216-11",
-      "slot": "left",
-      "headline": "Sark: Pass game dam about to break",
-      "url": "https://on3.com/teams/texas-longhorns/news/watch-everything-steve-sarkisian-said-before-boise-state-texas-cfp-playoff",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261216-10",
-      "slot": "center",
-      "headline": "Leaky Boise D ranks 97th in yards",
-      "url": "https://sports.yahoo.com/college-football/articles/no-5-texas-vs-no-172343864.html",
-      "source": "Burnt Orange Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261216-9",
-      "slot": "right",
-      "headline": "Stafford earns fourth All-America nod",
-      "url": "https://texaslonghorns.com/news/2026/12/16/no-15-volleyballs-stafford-named-avca-all-american",
-      "source": "Texas Athletics"
-    },
-    {
-      "id": "a20261216-8",
-      "slot": "center",
-      "headline": "Victory Lap hosts free CFP tailgate",
-      "url": "https://cbsaustin.com/features/we-are-austin/athletes-first-tailgate-brings-longhorn-playoff-excitement-to-victory-lap",
-      "source": "CBS Austin"
-    },
-    {
-      "id": "a20261216-7",
-      "slot": "center",
-      "headline": "CFP tickets dip below $100",
-      "url": "https://news4sanantonio.com/sports/austin-official-hoping-lower-cfp-ticket-prices-means-more-visitors-for-local-businesses",
-      "source": "CBS Austin via News 4 San Antonio"
-    },
-    {
-      "id": "a20261216-6",
-      "slot": "left",
-      "headline": "Texas run game among nation's worst",
-      "url": "https://sports.yahoo.com/college-football/articles/cfp-matchups-texas-boise-state-120000516.html",
-      "source": "Dallas Morning News via Yahoo Sports"
-    },
-    {
-      "id": "a20261216-5",
-      "slot": "left",
-      "headline": "Muschamp 'good in his space' at Texas",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/good-in-his-space-texas-dc-defensive-coordinator-will-muschamp-sets-texas-tone-cfp/",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261216-3",
-      "slot": "center",
-      "headline": "Danielson: Texas D among best he's seen",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/what-boise-state-coach-spencer-danielson-said-hair-on-fire-texas-defense/",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261216-2",
-      "slot": "center",
-      "headline": "Band Perry to rock LBJ Lawn Saturday",
-      "url": "https://texaslonghorns.com/news/2026/12/15/longhorn-sports-properties-learfield-the-band-perry-to-headline-longhorn-city-limits-presented-by-hollister-on-december-19",
-      "source": "Texas Athletics"
-    },
-    {
-      "id": "a20261216-1",
-      "slot": "center",
-      "headline": "UT research spending hits $1.56B",
-      "url": "https://news.utexas.edu/2026/12/15/in-brief-texas-research-year-of-impact/",
-      "source": "UT News",
-      "image": "https://news.utexas.edu/wp-content/uploads/2020/03/tacc.jpg",
-      "imageCredit": "Photo: UT News"
-    },
-    {
-      "id": "a20261215-b",
-      "slot": "left",
-      "headline": "Rested Horns ready for Boise",
-      "url": "https://sports.yahoo.com/college-football/articles/longhorns-thankful-week-off-home-021952828.html",
-      "source": "KXAN via Yahoo Sports"
-    },
-    {
-      "id": "a20261215-11",
-      "slot": "left",
-      "headline": "Four Horns make AP All-America teams",
-      "url": "https://www.si.com/college/texas/football/texas-is-well-represented-on-ap-all-american-teams",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261215-10",
-      "slot": "center",
-      "headline": "Overachieving Boise gets CFP shot",
-      "url": "https://sports.yahoo.com/college-football/articles/overachieving-boise-state-gets-another-210717580.html",
-      "source": "AP via Yahoo Sports"
-    },
-    {
-      "id": "a20261215-9",
-      "slot": "right",
-      "headline": "Four spikers earn academic honors",
-      "url": "https://texaslonghorns.com/news/2026/12/15/no-15-volleyball-places-four-on-csc-academic-all-district-team",
-      "source": "Texas Athletics"
     }
   ]
 }
