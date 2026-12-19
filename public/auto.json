@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-19T11:26:04Z",
+  "updatedAt": "2026-12-19T17:55:41Z",
   "ticker": "SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT ★ SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2 ★ SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN",
   "tickerItems": [
     {
@@ -217,6 +217,34 @@
       "source": "FOX 7 Austin",
       "image": "https://images.foxtv.com/static.fox7austin.com/www.fox7austin.com/content/uploads/2026/12/1200/630/gettyimages-2306277665.jpg?ve=1&tl=1",
       "imageCredit": "Photo: FOX 7 Austin"
+    },
+    {
+      "id": "a20261219-10",
+      "slot": "left",
+      "headline": "Arch's NFL future looms over CFP",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-playoff-hopes-ride-151913471.html",
+      "source": "El Paso Times via Yahoo Sports"
+    },
+    {
+      "id": "a20261219-9",
+      "slot": "left",
+      "headline": "FanSided picks Texas 34-17",
+      "url": "https://sports.yahoo.com/college-football/articles/breaking-down-texas-vs-boise-110005655.html",
+      "source": "FanSided via Yahoo Sports"
+    },
+    {
+      "id": "a20261219-8",
+      "slot": "center",
+      "headline": "Eleven Texans on Boise's roster",
+      "url": "https://www.idahopress.com/blueturfsports/football/broncos-bring-texas-roots-back-for-cfp-game-in-austin/article_17209075-b87c-41cf-ae16-a54c6239e992.html",
+      "source": "Idaho Press"
+    },
+    {
+      "id": "a20261219-7",
+      "slot": "right",
+      "headline": "Volleyball lands Kansas setter Cline",
+      "url": "https://sports.yahoo.com/college-sports/articles/setter-genevieve-harris-leaving-texas-232215389.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
     },
     {
       "id": "a20261219-6",
