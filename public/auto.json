@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-19T00:54:49Z",
+  "updatedAt": "2026-12-19T11:26:04Z",
   "ticker": "SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT ★ SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2 ★ SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN",
   "tickerItems": [
     {
@@ -209,21 +209,72 @@
   ],
   "stories": [
     {
-      "id": "a20261218-b",
+      "id": "a20261219-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Fans flood Austin for CFP opener",
+      "url": "https://fox7austin.com/news/texas-vs-boise-state-fans-across-country-flood-austin-cfp-game",
+      "source": "FOX 7 Austin",
+      "image": "https://images.foxtv.com/static.fox7austin.com/www.fox7austin.com/content/uploads/2026/12/1200/630/gettyimages-2306277665.jpg?ve=1&tl=1",
+      "imageCredit": "Photo: FOX 7 Austin"
+    },
+    {
+      "id": "a20261219-6",
+      "slot": "right",
+      "headline": "Horns, Duke meet after 20 years",
+      "url": "https://goduke.com/news/2026/12/18/womens-basketball-no-16-duke-meets-no-3-texas-in-doordash-players-era-showcase",
+      "source": "Duke Athletics"
+    },
+    {
+      "id": "a20261219-5",
+      "slot": "center",
+      "headline": "The Well heads to East Austin",
+      "url": "https://communityimpact.com/central-austin/dining/the-well-to-move-to-east-austin-with-a-new-location-coming-next-year/",
+      "source": "Community Impact"
+    },
+    {
+      "id": "a20261219-4",
+      "slot": "left",
+      "headline": "Wire staff all pick Texas",
+      "url": "https://sports.yahoo.com/college-football/articles/expert-picks-longhorns-wire-staff-150301884.html",
+      "source": "Longhorns Wire via Yahoo Sports"
+    },
+    {
+      "id": "a20261219-3",
+      "slot": "left",
+      "headline": "Sark won't let Horns overlook Boise",
+      "url": "https://lindyssports.com/college-football/texas-longhorns/longhorns-hc-details-why-he-wont-let-team-overlook-boise-state",
+      "source": "Lindy's Sports"
+    },
+    {
+      "id": "a20261219-2",
+      "slot": "left",
+      "headline": "No changes on Horns injury report",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/latest-from-texas-on-fridays-cfb-playoffs-injury-report-vs-boise-state/",
+      "source": "Inside Texas (On3)"
+    },
+    {
+      "id": "a20261219-1",
+      "slot": "left",
+      "headline": "Arch ready despite shoulder injury",
+      "url": "https://www.orangebloods.com/2026/12/18/texas-longhorns-football-about-arch/",
+      "source": "Orangebloods"
+    },
+    {
+      "id": "a20261218-b",
+      "slot": "left",
       "headline": "Horns host Boise in CFP opener",
       "url": "https://sports.yahoo.com/college-football/articles/know-texas-returns-cfp-3rd-155833787.html",
-      "source": "AP via Yahoo Sports",
-      "image": "https://s.yimg.com/lo/mysterio/api/8224341097cd33c063ef120cdb2454fcfc0d84a69f0acef071b74c34b10715ae/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F26cc28e7aa86dcd7315232f1200c69fc.jpg",
-      "imageCredit": "Photo: AP"
+      "source": "AP via Yahoo Sports"
     },
     {
       "id": "a20261218-15",
       "slot": "right",
       "headline": "Horns chase Vegas repeat vs. Duke",
       "url": "https://texaslonghorns.com/news/2026/12/18/womens-basketball-no-3-womens-basketball-preview-players-era-showcase",
-      "source": "Texas Athletics"
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F17%2FTeam_Women_s_Basketball_vs_Little_Rock_SAM166.JPG&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
     },
     {
       "id": "a20261218-14",
@@ -326,113 +377,6 @@
       "source": "Field Level Media",
       "image": "https://fieldlevelmedia.com/wp-content/uploads/2026/12/30521910.jpg",
       "imageCredit": "Photo: Field Level Media"
-    },
-    {
-      "id": "a20261217-b",
-      "slot": "right",
-      "headline": "Vokietaitis powers Horns to 12-0",
-      "url": "https://texaslonghorns.com/news/2026/12/17/no-2-2-mens-basketball-defeats-memphis-88-76",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F17%2FMatas_with_left_vs_Memphis.JPG&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
-    },
-    {
-      "id": "a20261217-14",
-      "slot": "left",
-      "headline": "Simmons, Biles unanimous All-Americans",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-now-boast-two-193603495.html",
-      "source": "Longhorns Wire via Yahoo Sports"
-    },
-    {
-      "id": "a20261217-13",
-      "slot": "center",
-      "headline": "Boise frosh Jones tops 1,000 yards",
-      "url": "https://idahonews.com/sports/boise-state/boise-state-heads-to-austin-to-face-texas-in-college-football-playoff-opener",
-      "source": "Idaho News 6"
-    },
-    {
-      "id": "a20261217-12",
-      "slot": "right",
-      "headline": "Volleyball lands Kansas setter Cline",
-      "url": "https://sports.yahoo.com/college-sports/articles/setter-genevieve-harris-leaving-texas-232215389.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261217-11",
-      "slot": "left",
-      "headline": "Goosby wins FWAA Courage Award",
-      "url": "https://texaslonghorns.com/news/2026/12/16/no-5-footballs-goosby-wins-2026-capital-one-orange-bowl-fwaa-courage-award",
-      "source": "texaslonghorns.com"
-    },
-    {
-      "id": "a20261217-10",
-      "slot": "center",
-      "headline": "Your CFP gameday guide for DKR",
-      "url": "https://sports.yahoo.com/college-football/articles/everything-texas-fans-know-saturdays-212641253.html",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261217-9",
-      "slot": "right",
-      "headline": "Players Era pays big in Vegas",
-      "url": "https://www.news4jax.com/sports/2026/12/17/big-matchups-bigger-money-how-the-players-era-showcase-and-other-nil-games-fund-womens-teams/",
-      "source": "AP"
-    },
-    {
-      "id": "a20261217-8",
-      "slot": "center",
-      "headline": "Daruma Ramen is back in Austin",
-      "url": "https://communityimpact.com/east-austin/dining/daruma-ramen-to-reopen-in-east-austin-in-december/",
-      "source": "Community Impact"
-    },
-    {
-      "id": "a20261217-7",
-      "slot": "right",
-      "headline": "Hardaway: Matas a top big in nation",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/matas-vokietaitis-shows-much-hes-080906798.html",
-      "source": "Houston Chronicle via Yahoo Sports"
-    },
-    {
-      "id": "a20261217-6",
-      "slot": "center",
-      "headline": "Two UT scientists win O'Donnell Awards",
-      "url": "https://news.utexas.edu/2026/12/16/in-brief-two-ut-scientists-receive-odonnell-awards/",
-      "source": "UT News"
-    },
-    {
-      "id": "a20261217-5",
-      "slot": "center",
-      "headline": "Boise's Riley gets no injury tag",
-      "url": "https://sports.yahoo.com/college-football/articles/boise-state-receives-mixed-injury-015805675.html",
-      "source": "Boise State On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261217-4",
-      "slot": "left",
-      "headline": "Horns own two most-watched games",
-      "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-football-150314352.html",
-      "source": "Burnt Orange Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261217-3",
-      "slot": "left",
-      "headline": "2027 slate: Michigan, Georgia at home",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-release-full-schedule-192823518.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261217-2",
-      "slot": "left",
-      "headline": "Sark tweaks CFP routine after 2024",
-      "url": "https://www.essentiallysports.com/ncaa-college-football-news-steve-sarkisian-confirms-one-major-change-to-texas-cfp-plans-after-learning-from-past-mistakes/",
-      "source": "EssentiallySports"
-    },
-    {
-      "id": "a20261217-1",
-      "slot": "left",
-      "headline": "Six Horns ruled out vs. Boise",
-      "url": "https://www.si.com/college/texas/football/6-texas-players-ruled-out-for-cfp-first-round-vs-boise-state",
-      "source": "Texas Longhorns On SI"
     }
   ]
 }
