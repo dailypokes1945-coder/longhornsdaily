@@ -1,16 +1,16 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-19T17:56:10Z",
-  "ticker": "SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT ★ SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2 ★ SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN",
+  "updatedAt": "2026-12-20T00:56:36Z",
+  "ticker": "SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN ★ MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+ ★ DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+",
   "tickerItems": [
     {
-      "text": "SAT: No. 5 Football vs. No. 12 Boise State, CFP, 2:30 PM, TNT"
-    },
-    {
-      "text": "SAT: No. 3 Women vs. No. 16 Duke, Las Vegas, 5 PM, ESPN2"
-    },
-    {
       "text": "SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN"
+    },
+    {
+      "text": "MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+"
+    },
+    {
+      "text": "DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+"
     }
   ],
   "expired": [
@@ -219,25 +219,43 @@
       "imageCredit": "Photo: FOX 7 Austin"
     },
     {
-      "id": "a20261219-10",
+      "id": "a20261219-15",
       "slot": "left",
-      "headline": "Arch's NFL future looms over CFP",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-playoff-hopes-ride-151913471.html",
-      "source": "El Paso Times via Yahoo Sports"
+      "headline": "Horns rout Boise, Rose Bowl next",
+      "url": "https://fieldlevelmedia.com/recap/no-5-texas-blows-out-no-12-boise-state-in-cfp-opener/",
+      "source": "Field Level Media",
+      "image": "https://fieldlevelmedia.com/wp-content/uploads/2026/12/30628185.jpg",
+      "imageCredit": "Photo: Field Level Media"
     },
     {
-      "id": "a20261219-9",
-      "slot": "left",
-      "headline": "FanSided picks Texas 34-17",
-      "url": "https://sports.yahoo.com/college-football/articles/breaking-down-texas-vs-boise-110005655.html",
-      "source": "FanSided via Yahoo Sports"
-    },
-    {
-      "id": "a20261219-8",
+      "id": "a20261219-14",
       "slot": "center",
-      "headline": "Eleven Texans on Boise's roster",
-      "url": "https://www.idahopress.com/blueturfsports/football/broncos-bring-texas-roots-back-for-cfp-game-in-austin/article_17209075-b87c-41cf-ae16-a54c6239e992.html",
-      "source": "Idaho Press"
+      "headline": "Heisman finalist Lopez awaits Horns",
+      "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-rose-bowl-2027-preview-odds-college-football-playoff/",
+      "source": "CBS Sports"
+    },
+    {
+      "id": "a20261219-13",
+      "slot": "left",
+      "headline": "Freshman Cooper runs for 143",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/derrek-cooper-runs-wild-as-texas-cruises-past-boise-state/",
+      "source": "Inside Texas (On3)"
+    },
+    {
+      "id": "a20261219-12",
+      "slot": "left",
+      "headline": "Coleman still missing in action",
+      "url": "https://www.si.com/college/texas/football/5-instant-takeaways-from-texas-college-football-playoff-win-over-boise-state",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20261219-11",
+      "slot": "right",
+      "headline": "Unbeaten Horns host Prairie View",
+      "url": "https://texaslonghorns.com/news/2026/12/19/no-2-2-mens-basketball-preview-prairie-view-am",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F14%2FMarcus_Spears_Jr.__David_Punch__Isaiah_Johnson_Men_s_Basketball_at_the_Texas_Children_s_Hoopfest_BH3271.JPG&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
     },
     {
       "id": "a20261219-7",
@@ -247,62 +265,11 @@
       "source": "UCLA Athletics"
     },
     {
-      "id": "a20261219-6",
-      "slot": "right",
-      "headline": "Horns, Duke meet after 20 years",
-      "url": "https://goduke.com/news/2026/12/18/womens-basketball-no-16-duke-meets-no-3-texas-in-doordash-players-era-showcase",
-      "source": "Duke Athletics"
-    },
-    {
       "id": "a20261219-5",
       "slot": "center",
       "headline": "The Well heads to East Austin",
       "url": "https://communityimpact.com/central-austin/dining/the-well-to-move-to-east-austin-with-a-new-location-coming-next-year/",
       "source": "Community Impact"
-    },
-    {
-      "id": "a20261219-4",
-      "slot": "left",
-      "headline": "Wire staff all pick Texas",
-      "url": "https://sports.yahoo.com/college-football/articles/expert-picks-longhorns-wire-staff-150301884.html",
-      "source": "Longhorns Wire via Yahoo Sports"
-    },
-    {
-      "id": "a20261219-3",
-      "slot": "left",
-      "headline": "Sark won't let Horns overlook Boise",
-      "url": "https://lindyssports.com/college-football/texas-longhorns/longhorns-hc-details-why-he-wont-let-team-overlook-boise-state",
-      "source": "Lindy's Sports"
-    },
-    {
-      "id": "a20261219-2",
-      "slot": "left",
-      "headline": "No changes on Horns injury report",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/latest-from-texas-on-fridays-cfb-playoffs-injury-report-vs-boise-state/",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261219-1",
-      "slot": "left",
-      "headline": "Arch ready despite shoulder injury",
-      "url": "https://www.orangebloods.com/2026/12/18/texas-longhorns-football-about-arch/",
-      "source": "Orangebloods"
-    },
-    {
-      "id": "a20261218-b",
-      "slot": "left",
-      "headline": "Horns host Boise in CFP opener",
-      "url": "https://sports.yahoo.com/college-football/articles/know-texas-returns-cfp-3rd-155833787.html",
-      "source": "AP via Yahoo Sports"
-    },
-    {
-      "id": "a20261218-15",
-      "slot": "right",
-      "headline": "Horns chase Vegas repeat vs. Duke",
-      "url": "https://texaslonghorns.com/news/2026/12/18/womens-basketball-no-3-womens-basketball-preview-players-era-showcase",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F17%2FTeam_Women_s_Basketball_vs_Little_Rock_SAM166.JPG&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
     },
     {
       "id": "a20261218-14",
@@ -312,32 +279,11 @@
       "source": "Eater Austin via Yahoo"
     },
     {
-      "id": "a20261218-13",
-      "slot": "left",
-      "headline": "Rose Bowl trip on the line Saturday",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-vs-boise-state-preview-210733219.html",
-      "source": "SEC Country via Yahoo Sports"
-    },
-    {
       "id": "a20261218-12",
       "slot": "right",
       "headline": "Horns headline loaded Vegas weekend",
       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50813253/players-era-espn-invitational-matchups-analysis-scores",
       "source": "ESPN"
-    },
-    {
-      "id": "a20261218-11",
-      "slot": "center",
-      "headline": "Boise fans pour into Austin",
-      "url": "https://cbsaustin.com/news/local/boise-state-fans-landing-in-austin-for-cfp-looking-forward-to-food-hospitality",
-      "source": "CBS Austin"
-    },
-    {
-      "id": "a20261218-10",
-      "slot": "left",
-      "headline": "Hall of Famer warns on Horns' O-line",
-      "url": "https://www.si.com/college/texas/football/cfb-hall-of-famer-warns-texas-o-line-struggles-could-doom-longhorns",
-      "source": "Texas Longhorns On SI"
     },
     {
       "id": "a20261218-9",
@@ -375,13 +321,6 @@
       "source": "Community Impact"
     },
     {
-      "id": "a20261218-4",
-      "slot": "center",
-      "headline": "CFP-record $116M gap vs. Boise",
-      "url": "https://sports.yahoo.com/college-football/articles/boise-state-faces-historic-financial-164611074.html",
-      "source": "Heavy via Yahoo Sports"
-    },
-    {
       "id": "a20261218-3",
       "slot": "center",
       "headline": "UT enrollment hits record 55,172",
@@ -389,22 +328,6 @@
       "source": "UT News",
       "image": "https://news.utexas.edu/wp-content/uploads/2023/02/Tower-and-campus-aerials-from-the-roof-of-Dobie-20171780-scaled-1.jpg",
       "imageCredit": "Photo: UT News"
-    },
-    {
-      "id": "a20261218-2",
-      "slot": "left",
-      "headline": "Horns can't beat themselves vs. Boise",
-      "url": "https://sports.yahoo.com/college-football/articles/keys-texas-win-over-boise-173207492.html",
-      "source": "Longhorns Wire via Yahoo Sports"
-    },
-    {
-      "id": "a20261218-1",
-      "slot": "left",
-      "headline": "Defense carries Horns into CFP",
-      "url": "https://fieldlevelmedia.com/ncaaf/longhorns-bank-on-defense-as-boise-state-hits-texas-for-cfp-opener/",
-      "source": "Field Level Media",
-      "image": "https://fieldlevelmedia.com/wp-content/uploads/2026/12/30521910.jpg",
-      "imageCredit": "Photo: Field Level Media"
     }
   ]
 }
