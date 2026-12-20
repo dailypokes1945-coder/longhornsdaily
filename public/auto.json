@@ -1,13 +1,14 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-20T00:56:36Z",
-  "ticker": "SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN ★ MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+ ★ DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+",
+  "updatedAt": "2026-12-20T11:32:41Z",
+  "ticker": "TODAY: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN ★ MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+ ★ DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+",
   "tickerItems": [
     {
-      "text": "SUN: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN"
+      "text": "TODAY: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN"
     },
     {
-      "text": "MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+"
+      "text": "MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+",
+      "tickets": "https://www.stubhub.com/my/texas-longhorns-basketball-austin-tickets-12-21-2026/event/161756390/"
     },
     {
       "text": "DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+"
@@ -209,14 +210,51 @@
   ],
   "stories": [
     {
-      "id": "a20261219-b",
+      "id": "a20261220-b",
       "slot": "banner",
       "dropTo": "left",
-      "headline": "Fans flood Austin for CFP opener",
-      "url": "https://fox7austin.com/news/texas-vs-boise-state-fans-across-country-flood-austin-cfp-game",
-      "source": "FOX 7 Austin",
-      "image": "https://images.foxtv.com/static.fox7austin.com/www.fox7austin.com/content/uploads/2026/12/1200/630/gettyimages-2306277665.jpg?ve=1&tl=1",
-      "imageCredit": "Photo: FOX 7 Austin"
+      "headline": "Wingo's 3 TDs punch Rose Bowl ticket",
+      "url": "https://texaslonghorns.com/news/2026/12/19/no-5-8-5-football-defeats-no-21-23-nr-boise-state-44-18-in-college-football-playoff-opening-round",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F19%2FKDC06373-2.jpg&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261220-6",
+      "slot": "right",
+      "headline": "Booker's 37 sinks No. 16 Duke",
+      "url": "https://texaslonghorns.com/news/2026/12/19/womens-basketball-no-3-womens-basketball-opens-players-era-showcase-with-84-80-win-over-no-16-duke",
+      "source": "Texas Athletics"
+    },
+    {
+      "id": "a20261220-5",
+      "slot": "center",
+      "headline": "Horns, Wake last met in 1973",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-rose-bowl-matchup-officially-003532277.html",
+      "source": "SEC Country via Yahoo Sports"
+    },
+    {
+      "id": "a20261220-4",
+      "slot": "center",
+      "headline": "Wake's 42.6-point offense up next",
+      "url": "https://sports.yahoo.com/college-football/articles/does-texas-play-next-cfp-001939040.html",
+      "source": "FanSided via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/898276024cdda2ce0c5ee891638264d7b88c0bc7110f6ca49fcd3999fc09091c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffansided_articles_440%2F17d13ea0da5edd33c2ce9af191fb19a2.jpg_up.jpg",
+      "imageCredit": "Photo: FanSided"
+    },
+    {
+      "id": "a20261220-2",
+      "slot": "left",
+      "headline": "Rout leaves Horns an enigma",
+      "url": "https://sports.yahoo.com/college-football/articles/why-longhorns-remain-enigma-despite-052759824.html",
+      "source": "San Antonio Express-News via Yahoo Sports"
+    },
+    {
+      "id": "a20261220-1",
+      "slot": "left",
+      "headline": "Reshuffled O-line bullies Boise",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-football-reshuffled-o-line-023100468.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
     },
     {
       "id": "a20261219-15",
@@ -270,64 +308,6 @@
       "headline": "The Well heads to East Austin",
       "url": "https://communityimpact.com/central-austin/dining/the-well-to-move-to-east-austin-with-a-new-location-coming-next-year/",
       "source": "Community Impact"
-    },
-    {
-      "id": "a20261218-14",
-      "slot": "center",
-      "headline": "Eater's hottest winter openings",
-      "url": "https://www.yahoo.com/lifestyle/food-drink/articles/austin-most-anticipated-2027-winter-150000038.html",
-      "source": "Eater Austin via Yahoo"
-    },
-    {
-      "id": "a20261218-12",
-      "slot": "right",
-      "headline": "Horns headline loaded Vegas weekend",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50813253/players-era-espn-invitational-matchups-analysis-scores",
-      "source": "ESPN"
-    },
-    {
-      "id": "a20261218-9",
-      "slot": "right",
-      "headline": "Illinois series 'really close'",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-basketball-really-close-scheduling-130006693.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261218-8",
-      "slot": "right",
-      "headline": "First 12-0 start since 2009-10",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-pulls-off-mega-rare-142037643.html",
-      "source": "ClutchPoints via Yahoo Sports"
-    },
-    {
-      "id": "a20261218-7",
-      "slot": "right",
-      "headline": "CBS ranks 12-0 Texas No. 1",
-      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-matas-vokietaitis-texas-12-0-top-25-1/",
-      "source": "CBS Sports"
-    },
-    {
-      "id": "a20261218-6",
-      "slot": "center",
-      "headline": "UT wins global Excel title",
-      "url": "https://news.utexas.edu/2026/12/17/longhorns-win-excel-team-championship/",
-      "source": "UT News"
-    },
-    {
-      "id": "a20261218-5",
-      "slot": "center",
-      "headline": "PopUp Bagels opens first Austin shop",
-      "url": "https://communityimpact.com/northwest-austin/dining/ramen-returns-bagels-debut-and-a-bistro-reopens-7-austin-metro-dining-updates",
-      "source": "Community Impact"
-    },
-    {
-      "id": "a20261218-3",
-      "slot": "center",
-      "headline": "UT enrollment hits record 55,172",
-      "url": "https://news.utexas.edu/2026/12/17/a-record-breaking-year-on-the-forty-acres/",
-      "source": "UT News",
-      "image": "https://news.utexas.edu/wp-content/uploads/2023/02/Tower-and-campus-aerials-from-the-roof-of-Dobie-20171780-scaled-1.jpg",
-      "imageCredit": "Photo: UT News"
     }
   ]
 }
