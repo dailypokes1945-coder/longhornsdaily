@@ -1,17 +1,17 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-20T17:55:30Z",
-  "ticker": "TODAY: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN ★ MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+ ★ DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+",
+  "updatedAt": "2026-12-21T00:55:48Z",
+  "ticker": "MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+ ★ DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+ ★ DEC 29: No. 2 Men vs. East Texas A&M, 7 PM",
   "tickerItems": [
-    {
-      "text": "TODAY: No. 3 Women vs. No. 10 UCLA, Las Vegas, 4 PM, ESPN"
-    },
     {
       "text": "MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+",
       "tickets": "https://www.stubhub.com/my/texas-longhorns-basketball-austin-tickets-12-21-2026/event/161756390/"
     },
     {
       "text": "DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+"
+    },
+    {
+      "text": "DEC 29: No. 2 Men vs. East Texas A&M, 7 PM"
     }
   ],
   "expired": [
@@ -206,6 +206,14 @@
     {
       "url": "https://texaslonghorns.com/news/2026/12/14/no-2-2-mens-basketball-preview-memphis",
       "reason": "Memphis game over (Texas W 88-76)"
+    },
+    {
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50813253/players-era-espn-invitational-matchups-analysis-scores",
+      "reason": "UCLA game over (Texas W 63-52)"
+    },
+    {
+      "url": "https://uclabruins.com/news/2026/12/18/no-10-ucla-returns-to-players-era-showcase-to-play-south-carolina-texas",
+      "reason": "UCLA game over (Texas W 63-52)"
     }
   ],
   "stories": [
@@ -220,11 +228,25 @@
       "imageCredit": "Photo: Texas Athletics"
     },
     {
-      "id": "a20261220-9",
+      "id": "a20261220-12",
       "slot": "right",
-      "headline": "Horns chase 15-0 vs. UCLA today",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50813253/players-era-espn-invitational-matchups-analysis-scores",
-      "source": "ESPN"
+      "headline": "Booker's 22 keeps Horns perfect",
+      "url": "https://abcnews.com/Sports/wireStory/booker-cunningham-spark-3-texas-rally-past-10-139080165",
+      "source": "AP via ABC News"
+    },
+    {
+      "id": "a20261220-11",
+      "slot": "center",
+      "headline": "Ketch makes peace with 2026 Horns",
+      "url": "https://www.orangebloods.com/2026/12/20/ketchs-10-thoughts-from-the-weekend-17/",
+      "source": "Orangebloods"
+    },
+    {
+      "id": "a20261220-10",
+      "slot": "left",
+      "headline": "Sark recalls Vince Young's confetti",
+      "url": "https://www.ksat.com/sports/2026/12/20/rose-bowl-matchup-with-wake-forest-a-return-to-site-of-historic-win-for-the-texas-longhorns/",
+      "source": "AP via KSAT"
     },
     {
       "id": "a20261220-8",
@@ -315,13 +337,6 @@
       "source": "Texas Athletics",
       "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F14%2FMarcus_Spears_Jr.__David_Punch__Isaiah_Johnson_Men_s_Basketball_at_the_Texas_Children_s_Hoopfest_BH3271.JPG&width=1600&type=jpeg",
       "imageCredit": "Photo: Texas Athletics"
-    },
-    {
-      "id": "a20261219-7",
-      "slot": "right",
-      "headline": "Horns, UCLA tied 8-8 before rematch",
-      "url": "https://uclabruins.com/news/2026/12/18/no-10-ucla-returns-to-players-era-showcase-to-play-south-carolina-texas",
-      "source": "UCLA Athletics"
     },
     {
       "id": "a20261219-5",
