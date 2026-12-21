@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-21T11:22:04Z",
+  "updatedAt": "2026-12-21T17:55:28Z",
   "ticker": "TONIGHT: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+ ★ DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+ ★ DEC 29: No. 2 Men vs. East Texas A&M, 7 PM, SECN+",
   "tickerItems": [
     {
@@ -226,6 +226,27 @@
       "source": "Orangebloods",
       "image": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/19151242/steve-sarkisian-texas-vs-boise-state-cfp.jpg",
       "imageCredit": "Photo: Orangebloods"
+    },
+    {
+      "id": "a20261221-7",
+      "slot": "right",
+      "headline": "Unbeaten Horns hold No. 3 spot",
+      "url": "https://sports.yahoo.com/womens-college-basketball/breaking-news/article/womens-basketball-ap-poll-south-carolina-the-unanimous-no-1-again-after-rolling-through-las-vegas-showcase-170431705.html",
+      "source": "Yahoo Sports"
+    },
+    {
+      "id": "a20261221-6",
+      "slot": "left",
+      "headline": "Horns must slow Wake's 1,347-yard WR",
+      "url": "https://hookemheadlines.com/3-wake-forest-players-texas-must-prepare-for-in-cfp-quarterfinals-other-than-qb-gio-lopez",
+      "source": "Hook 'Em Headlines"
+    },
+    {
+      "id": "a20261221-5",
+      "slot": "center",
+      "headline": "Edge Smith Orogbo hits the portal",
+      "url": "https://si.com/college/texas/football/texas-longhorns-edge-entering-transfer-portal-after-cfp-win",
+      "source": "Texas Longhorns On SI"
     },
     {
       "id": "a20261221-4",
