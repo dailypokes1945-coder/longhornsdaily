@@ -1,17 +1,17 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-21T00:55:48Z",
-  "ticker": "MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+ ★ DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+ ★ DEC 29: No. 2 Men vs. East Texas A&M, 7 PM",
+  "updatedAt": "2026-12-21T11:22:04Z",
+  "ticker": "TONIGHT: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+ ★ DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+ ★ DEC 29: No. 2 Men vs. East Texas A&M, 7 PM, SECN+",
   "tickerItems": [
     {
-      "text": "MON: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+",
+      "text": "TONIGHT: No. 2 Men vs. Prairie View A&M, 7 PM, SECN+",
       "tickets": "https://www.stubhub.com/my/texas-longhorns-basketball-austin-tickets-12-21-2026/event/161756390/"
     },
     {
       "text": "DEC 28: No. 3 Women vs. Harvard, 7 PM, SECN+"
     },
     {
-      "text": "DEC 29: No. 2 Men vs. East Texas A&M, 7 PM"
+      "text": "DEC 29: No. 2 Men vs. East Texas A&M, 7 PM, SECN+"
     }
   ],
   "expired": [
@@ -218,9 +218,48 @@
   ],
   "stories": [
     {
-      "id": "a20261220-b",
+      "id": "a20261221-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Sark eyes third semi in four years",
+      "url": "https://www.orangebloods.com/2026/12/20/texas-longhorn-football-rose-bowl-playoff-victory/",
+      "source": "Orangebloods",
+      "image": "https://s3.us-west-2.amazonaws.com/orangebloods-static.com/wp-content/uploads/2026/12/19151242/steve-sarkisian-texas-vs-boise-state-cfp.jpg",
+      "imageCredit": "Photo: Orangebloods"
+    },
+    {
+      "id": "a20261221-4",
+      "slot": "right",
+      "headline": "Vokietaitis, No. 2 Horns host PVAMU",
+      "url": "https://www.thescore1260.com/2026/12/20/matas-vokietaitis-stepping-up-for-no-2-texas-as-prairie-view-am-visits/",
+      "source": "Field Level Media via The Score 1260"
+    },
+    {
+      "id": "a20261221-3",
+      "slot": "right",
+      "headline": "Mikey Lewis set for season debut",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/mikey-lewis-ready-first-game-133000503.html",
+      "source": "Austin American-Statesman via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/4f343759188dc3d0fba01c60009e5ffb5726923a46d141a283e7bbe31a17a28f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faustin_american_statesman_hearst_articles_361%2F09a497f96b7f781c6a17f3b051529973.jpg",
+      "imageCredit": "Photo: Austin American-Statesman"
+    },
+    {
+      "id": "a20261221-2",
+      "slot": "center",
+      "headline": "Muschamp braces for nation's top offense",
+      "url": "https://www.saturdaydownsouth.com/news/college-football/steve-sarkisian-will-muschamp-share-early-thoughts-on-wake-forest-as-texas-advances-to-rose-bowl/",
+      "source": "Saturday Down South"
+    },
+    {
+      "id": "a20261221-1",
+      "slot": "left",
+      "headline": "Ex-NFL champ warns of Wake upset",
+      "url": "https://sports.yahoo.com/college-football/articles/wake-forest-might-them-down-064920899.html",
+      "source": "College Football Network via Yahoo Sports"
+    },
+    {
+      "id": "a20261220-b",
+      "slot": "left",
       "headline": "Wingo's 3 TDs punch Rose Bowl ticket",
       "url": "https://texaslonghorns.com/news/2026/12/19/no-5-8-5-football-defeats-no-21-23-nr-boise-state-44-18-in-college-football-playoff-opening-round",
       "source": "Texas Athletics",
@@ -298,52 +337,6 @@
       "headline": "Reshuffled O-line bullies Boise",
       "url": "https://sports.yahoo.com/college-football/articles/texas-football-reshuffled-o-line-023100468.html",
       "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261219-15",
-      "slot": "left",
-      "headline": "Horns rout Boise, Rose Bowl next",
-      "url": "https://fieldlevelmedia.com/recap/no-5-texas-blows-out-no-12-boise-state-in-cfp-opener/",
-      "source": "Field Level Media",
-      "image": "https://fieldlevelmedia.com/wp-content/uploads/2026/12/30628185.jpg",
-      "imageCredit": "Photo: Field Level Media"
-    },
-    {
-      "id": "a20261219-14",
-      "slot": "center",
-      "headline": "Heisman finalist Lopez awaits Horns",
-      "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-rose-bowl-2027-preview-odds-college-football-playoff/",
-      "source": "CBS Sports"
-    },
-    {
-      "id": "a20261219-13",
-      "slot": "left",
-      "headline": "Freshman Cooper runs for 143",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/derrek-cooper-runs-wild-as-texas-cruises-past-boise-state/",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261219-12",
-      "slot": "left",
-      "headline": "Coleman still missing in action",
-      "url": "https://www.si.com/college/texas/football/5-instant-takeaways-from-texas-college-football-playoff-win-over-boise-state",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261219-11",
-      "slot": "right",
-      "headline": "Unbeaten Horns host Prairie View",
-      "url": "https://texaslonghorns.com/news/2026/12/19/no-2-2-mens-basketball-preview-prairie-view-am",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F14%2FMarcus_Spears_Jr.__David_Punch__Isaiah_Johnson_Men_s_Basketball_at_the_Texas_Children_s_Hoopfest_BH3271.JPG&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
-    },
-    {
-      "id": "a20261219-5",
-      "slot": "center",
-      "headline": "The Well heads to East Austin",
-      "url": "https://communityimpact.com/central-austin/dining/the-well-to-move-to-east-austin-with-a-new-location-coming-next-year/",
-      "source": "Community Impact"
     }
   ]
 }
