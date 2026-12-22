@@ -580,5 +580,27 @@
       "url": "https://en.wikipedia.org/wiki/2001_Holiday_Bowl",
       "source": "Wikipedia"
     }
+  ],
+  "12-29": [
+    {
+      "year": 2012,
+      "text": "David Ash threw two fourth-quarter touchdown passes as Texas rallied past No. 15 Oregon State 31-27 in the Alamo Bowl.",
+      "url": "https://texaslonghorns.com/news/2012/12/29/122912aaa_238",
+      "source": "Texas Athletics"
+    },
+    {
+      "year": 2020,
+      "text": "Freshman Bijan Robinson scored three touchdowns as No. 20 Texas routed Colorado 55-23 in the Alamo Bowl.",
+      "url": "https://texaslonghorns.com/news/2020/12/29/no-20-football-wins-valero-alamo-bowl",
+      "source": "Texas Athletics"
+    }
+  ],
+  "12-26": [
+    {
+      "year": 1984,
+      "text": "Iowa quarterback Chuck Long threw for 461 yards and six touchdowns as the Hawkeyes beat Texas 55-17 in a rainy Freedom Bowl in Anaheim.",
+      "url": "https://en.wikipedia.org/wiki/1984_Freedom_Bowl",
+      "source": "Wikipedia"
+    }
   ]
 }
