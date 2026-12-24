@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-24T00:55:19Z",
+  "updatedAt": "2026-12-24T11:50:00Z",
   "ticker": "MON 12/28: No. 3 Women vs. Harvard, 7 PM, SECN+ ★ TUE 12/29: No. 2 Men vs. East Texas A&M, 7 PM, SECN+ ★ THU 12/31: No. 3 Women at Georgia, 1 PM, SECN+",
   "tickerItems": [
     {
@@ -217,14 +217,63 @@
   ],
   "stories": [
     {
-      "id": "a20261223-b",
+      "id": "a20261224-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Wingo's boot just a precaution",
+      "url": "https://hookemheadlines.com/reports-coming-out-of-40-acres-will-ease-concerns-about-ryan-wingo-vs-wake-forest",
+      "source": "Hook 'Em Headlines",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_161,w_3002,h_1688/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01maj16kdzv4gf3eq44f.jpg",
+      "imageCredit": "Photo: Hook 'Em Headlines"
+    },
+    {
+      "id": "a20261224-6",
+      "slot": "right",
+      "headline": "Horns near Illinois home-and-home",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/illinois-texas-nearing-home-home-203022388.html",
+      "source": "Roundtable Sports via Yahoo Sports"
+    },
+    {
+      "id": "a20261224-5",
+      "slot": "center",
+      "headline": "Tex-Mex spot opens on West 29th",
+      "url": "https://communityimpact.com/central-austin/dining/tex-mex-sourdough-pizza-and-karaoke-6-austin-metro-dining-updates/",
+      "source": "Community Impact"
+    },
+    {
+      "id": "a20261224-4",
+      "slot": "center",
+      "headline": "Bye teams 1-7 in quarterfinals",
+      "url": "https://www.wral.com/news/ap/d04b6-no-4-wake-forest-prepares-for-a-pair-of-unexpected-developments-the-rose-bowl-and-no-jake-dickert/",
+      "source": "AP via WRAL"
+    },
+    {
+      "id": "a20261224-3",
+      "slot": "center",
+      "headline": "Cam Coleman inks Oakley Meta deal",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-wr-makes-career-decision-183323898.html",
+      "source": "Athlon Sports via Yahoo Sports"
+    },
+    {
+      "id": "a20261224-2",
+      "slot": "left",
+      "headline": "Arch studies Vince's Rose Bowl tape",
+      "url": "https://bleacherreport.com/articles/25548523-everything-arch-manning-said-ahead-texas-vs-wake-forest-cfp-quarterfinals-rose-bowl",
+      "source": "Bleacher Report"
+    },
+    {
+      "id": "a20261224-1",
+      "slot": "left",
+      "headline": "Arch's toughness drives title push",
+      "url": "https://sports.yahoo.com/college-football/articles/toughness-permeates-qb-arch-manning-120000049.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
+      "id": "a20261223-b",
+      "slot": "left",
       "headline": "Smothers warms up, Wingo sits out",
       "url": "https://www.on3.com/teams/texas-longhorns/news/wide-receiver-ryan-wingo-not-present-tuesday-texas-rose-bowl-practice/",
-      "source": "Inside Texas (On3)",
-      "image": "https://on3static.com/cdn-cgi/image/height=675,width=1200,quality=90,fit=cover,gravity=0.5x0.5,format=auto,metadata=none/uploads/dev/assets/cms/2026/08/05161001/Ryan-Wingo.png",
-      "imageCredit": "Photo: Inside Texas (On3)"
+      "source": "Inside Texas (On3)"
     },
     {
       "id": "a20261223-11",
@@ -348,13 +397,6 @@
       "source": "Athlon Sports"
     },
     {
-      "id": "a20261222-4",
-      "slot": "left",
-      "headline": "Wingo in boot, misses practice",
-      "url": "https://athlonsports.com/college-football/texas-wr-ryan-wingo-dealt-unfortunate-injury-news-before-rose-bowl",
-      "source": "Athlon Sports"
-    },
-    {
       "id": "a20261222-3",
       "slot": "right",
       "headline": "Horns hang 117 on Prairie View",
@@ -378,62 +420,6 @@
       "headline": "Neuheisel picks Wake over Texas",
       "url": "https://www.si.com/fannation/college/cfb-hq/picks/former-ucla-coach-rick-neuheisel-predicts-rose-bowl-winner-texas-wake-forest",
       "source": "College Football HQ (SI)"
-    },
-    {
-      "id": "a20261221-10",
-      "slot": "center",
-      "headline": "Sark: Disneyland on their own time",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/everything-texas-coach-steve-sarkisian-said-wake-forest-rose-bowl-longhorns-cfp/",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261221-9",
-      "slot": "left",
-      "headline": "Gio Lopez brings 25 TD passes",
-      "url": "https://www.si.com/college/texas/football/what-texas-fans-can-expect-from-wake-forest-in-the-rose-bowl",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261221-8",
-      "slot": "right",
-      "headline": "Horns stay No. 2 in AP poll",
-      "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-illinois-remains-no-1-as-uconn-suffers-latest-loss-this-time-to-virginia-180349645.html",
-      "source": "Yahoo Sports"
-    },
-    {
-      "id": "a20261221-7",
-      "slot": "right",
-      "headline": "Unbeaten Horns hold No. 3 spot",
-      "url": "https://sports.yahoo.com/womens-college-basketball/breaking-news/article/womens-basketball-ap-poll-south-carolina-the-unanimous-no-1-again-after-rolling-through-las-vegas-showcase-170431705.html",
-      "source": "Yahoo Sports"
-    },
-    {
-      "id": "a20261221-6",
-      "slot": "left",
-      "headline": "Horns must slow Wake's 1,347-yard WR",
-      "url": "https://hookemheadlines.com/3-wake-forest-players-texas-must-prepare-for-in-cfp-quarterfinals-other-than-qb-gio-lopez",
-      "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261221-5",
-      "slot": "center",
-      "headline": "Edge Smith Orogbo hits the portal",
-      "url": "https://si.com/college/texas/football/texas-longhorns-edge-entering-transfer-portal-after-cfp-win",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261221-2",
-      "slot": "center",
-      "headline": "Muschamp braces for nation's top offense",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/steve-sarkisian-will-muschamp-share-early-thoughts-on-wake-forest-as-texas-advances-to-rose-bowl/",
-      "source": "Saturday Down South"
-    },
-    {
-      "id": "a20261221-1",
-      "slot": "left",
-      "headline": "Ex-NFL champ warns of Wake upset",
-      "url": "https://sports.yahoo.com/college-football/articles/wake-forest-might-them-down-064920899.html",
-      "source": "College Football Network via Yahoo Sports"
     }
   ]
 }
