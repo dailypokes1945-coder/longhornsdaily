@@ -630,5 +630,25 @@
       "url": "https://texaslonghorns.com/news/2019/12/31/football-wins-valero-alamo-bowl-38-10-over-no-11-utah",
       "source": "Texas Athletics"
     }
+  ],
+  "01-01": [
+    {
+      "year": 2025,
+      "text": "Texas beat Arizona State 39-31 in the Peach Bowl.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Texas_Longhorns_bowl_games",
+      "source": "Wikipedia"
+    },
+    {
+      "year": 2019,
+      "text": "Texas beat Georgia 28-21 in the Sugar Bowl.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Texas_Longhorns_bowl_games",
+      "source": "Wikipedia"
+    },
+    {
+      "year": 2005,
+      "text": "Texas edged Michigan 38-37 in the Rose Bowl.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Texas_Longhorns_bowl_games",
+      "source": "Wikipedia"
+    }
   ]
 }
