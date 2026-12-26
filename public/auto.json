@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-26T01:00:12Z",
+  "updatedAt": "2026-12-26T11:29:50Z",
   "ticker": "MON 12/28: No. 3 Women vs. Harvard, 7 PM, SECN+ ★ TUE 12/29: No. 2 Men vs. East Texas A&M, 7 PM, SECN+ ★ THU 12/31: No. 3 Women at Georgia, 1 PM, SECN+",
   "tickerItems": [
     {
@@ -217,9 +217,46 @@
   ],
   "stories": [
     {
-      "id": "a20261225-b",
+      "id": "a20261226-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Horns resume Rose Bowl prep today",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/inside-texas-christmas-check-in-practice-plans-offensive-changes-and-injury-updates/",
+      "source": "Inside Texas (On3)",
+      "image": "https://on3static.com/cdn-cgi/image/height=675,width=1200,quality=90,fit=cover,gravity=0.5x0.5,format=auto,metadata=none/uploads/dev/assets/cms/2026/12/23135657/2026-12-19T232148Z_1618213293_MT1USATODAY30629714_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS.jpg",
+      "imageCredit": "Photo: Inside Texas (On3)"
+    },
+    {
+      "id": "a20261226-4",
+      "slot": "right",
+      "headline": "Horns coaches balk at foreign-player cap",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-basketball-coaches-arent-happy-141500795.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
+      "id": "a20261226-3",
+      "slot": "center",
+      "headline": "Wake blog: Horns D ranks fifth",
+      "url": "https://sports.yahoo.com/college-football/articles/scouting-report-texas-longhorns-170000519.html",
+      "source": "SB Nation via Yahoo Sports"
+    },
+    {
+      "id": "a20261226-2",
+      "slot": "center",
+      "headline": "TV preview picks Wake 27-23",
+      "url": "https://cwcolumbus.com/sports/content/cfp-quarterfinals-preview-the-bye-week-curse-sleeper-teams-poised-for-deep-playoff-runs-texas-longhorns-miami-hurricanes-utah-iowa-notre-dame-georgia-national-championship-college-football-playoff",
+      "source": "WSYX / CW Columbus"
+    },
+    {
+      "id": "a20261226-1",
+      "slot": "left",
+      "headline": "Horns' 12 most valuable of 2026",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/twelve-days-texas-football-dozen-most-valuable-best-longhorns-2026/",
+      "source": "Inside Texas (On3)"
+    },
+    {
+      "id": "a20261225-b",
+      "slot": "left",
       "headline": "Golden's ASU epic tops Horns' CFP list",
       "url": "https://www.si.com/college/texas/football/ranking-the-5-best-individual-performances-in-texas-cfp-history",
       "source": "Texas Longhorns On SI",
@@ -287,9 +324,7 @@
       "slot": "left",
       "headline": "Wingo's boot just a precaution",
       "url": "https://hookemheadlines.com/reports-coming-out-of-40-acres-will-ease-concerns-about-ryan-wingo-vs-wake-forest",
-      "source": "Hook 'Em Headlines",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_161,w_3002,h_1688/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01maj16kdzv4gf3eq44f.jpg",
-      "imageCredit": "Photo: Hook 'Em Headlines"
+      "source": "Hook 'Em Headlines"
     },
     {
       "id": "a20261224-14",
@@ -385,69 +420,6 @@
       "headline": "Arch studies Vince's Rose Bowl tape",
       "url": "https://bleacherreport.com/articles/25548523-everything-arch-manning-said-ahead-texas-vs-wake-forest-cfp-quarterfinals-rose-bowl",
       "source": "Bleacher Report"
-    },
-    {
-      "id": "a20261224-1",
-      "slot": "left",
-      "headline": "Arch's toughness drives title push",
-      "url": "https://sports.yahoo.com/college-football/articles/toughness-permeates-qb-arch-manning-120000049.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261223-11",
-      "slot": "right",
-      "headline": "Texas hoops a combined 28-0",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/longhorns-daily-news-texas-men-202300412.html",
-      "source": "Burnt Orange Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261223-10",
-      "slot": "center",
-      "headline": "Topps drops $11.99 Arch Manning card",
-      "url": "https://athlonsports.com/college-football/arch-manning-off-field-news-emerges-ahead-of-texas-game-against-wake-forest",
-      "source": "Athlon Sports"
-    },
-    {
-      "id": "a20261223-9",
-      "slot": "left",
-      "headline": "Wake D held six foes under 10",
-      "url": "https://sports.yahoo.com/college-football/articles/wake-forest-historic-defense-neutralize-150700500.html",
-      "source": "Lindy's Sports via Yahoo Sports"
-    },
-    {
-      "id": "a20261223-8",
-      "slot": "right",
-      "headline": "Foe: Spears should be in the NBA",
-      "url": "https://hookemheadlines.com/texas-fans-will-love-marcus-spears-response-to-prairie-view-hc-byron-smiths-praise-of-his-son",
-      "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261223-7",
-      "slot": "center",
-      "headline": "TLC Austin closes after nine years",
-      "url": "https://communityimpact.com/central-austin/dining/seafood-eatery-tlc-austin-closes-after-nine-years-in-south-austin/",
-      "source": "Community Impact"
-    },
-    {
-      "id": "a20261223-6",
-      "slot": "left",
-      "headline": "Muschamp: The ball, the ball, the ball",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/everything-will-muschamp-said-rose-bowl-press-conference-longhorns-wake-forest/",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261223-5",
-      "slot": "right",
-      "headline": "13-0 Horns chase No. 1 Illinois",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-basketball-best-team-country-120000908.html",
-      "source": "SEC Country via Yahoo Sports"
-    },
-    {
-      "id": "a20261223-4",
-      "slot": "center",
-      "headline": "Le Bleu closing after eight years",
-      "url": "https://communityimpact.com/central-austin/dining/le-bleu-to-shutter-after-eight-years-in-north-austin/",
-      "source": "Community Impact"
     }
   ]
 }

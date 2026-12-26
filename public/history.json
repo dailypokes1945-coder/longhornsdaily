@@ -650,5 +650,39 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Texas_Longhorns_bowl_games",
       "source": "Wikipedia"
     }
+  ],
+  "01-02": [
+    {
+      "year": 2025,
+      "text": "Texas won its first SEC women's basketball game ever, 80-73 at No. 9 Oklahoma, as Jordan Lee hit four 3-pointers off the bench.",
+      "url": "https://texaslonghorns.com/news/2025/1/3/womens-basketball-no-5-6-womens-basketball-wins-sec-opener-at-no-9-10-oklahoma-80-73",
+      "source": "Texas Athletics"
+    },
+    {
+      "year": 1984,
+      "text": "Unbeaten, No. 2 Texas lost the Cotton Bowl to Georgia 10-9 after a muffed punt set up the Bulldogs' late touchdown, ending its national title hopes.",
+      "url": "https://en.wikipedia.org/wiki/1984_Cotton_Bowl_Classic",
+      "source": "Wikipedia"
+    },
+    {
+      "year": 1978,
+      "text": "Top-ranked Texas fell 38-10 to Notre Dame in the Cotton Bowl despite 116 rushing yards from Heisman winner Earl Campbell.",
+      "url": "https://en.wikipedia.org/wiki/1978_Cotton_Bowl_Classic",
+      "source": "Wikipedia"
+    }
+  ],
+  "01-03": [
+    {
+      "year": 2026,
+      "text": "Dailyn Swain posted career highs of 34 points and 14 rebounds, but Texas fell to Mississippi State 101-98 in overtime at Moody Center.",
+      "url": "https://texaslonghorns.com/news/2026/1/3/mens-basketball-falls-to-mississippi-state-in-overtime-101-98",
+      "source": "Texas Athletics"
+    },
+    {
+      "year": 2024,
+      "text": "No. 10 Texas women routed Texas Tech 74-47 in Lubbock, forcing 18 turnovers.",
+      "url": "https://texastech.com/news/2024/1/3/womens-basketball-lady-raiders-fall-to-no-10-texas",
+      "source": "Texas Tech Athletics"
+    }
   ]
 }
