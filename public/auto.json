@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-28T00:54:50Z",
-  "ticker": "MON 12/28: No. 3 Women vs. Harvard, 7 PM, SECN+ ★ TUE 12/29: No. 2 Men vs. East Texas A&M, 7 PM, SECN+ ★ THU 12/31: No. 3 Women at Georgia, 1 PM, SECN+",
+  "updatedAt": "2026-12-28T11:27:16Z",
+  "ticker": "TONIGHT: No. 3 Women vs. Harvard, 7 PM, SECN+ ★ TUE 12/29: No. 2 Men vs. East Texas A&M, 7 PM, SECN+ ★ THU 12/31: No. 3 Women at Georgia, 1 PM, SECN+",
   "tickerItems": [
     {
-      "text": "MON 12/28: No. 3 Women vs. Harvard, 7 PM, SECN+"
+      "text": "TONIGHT: No. 3 Women vs. Harvard, 7 PM, SECN+"
     },
     {
       "text": "TUE 12/29: No. 2 Men vs. East Texas A&M, 7 PM, SECN+"
@@ -217,9 +217,55 @@
   ],
   "stories": [
     {
-      "id": "a20261227-b",
+      "id": "a20261228-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Horns, Wake collide Friday in Pasadena",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-faces-acc-champion-wake-052420948.html",
+      "source": "SEC Country via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/58acfa649d94a247d424e436c77afca4523d19b8500d9166a67f661e9f561fa4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsec_country_157%2F7b32faa39d1609259c614e5bd633354f.jpg",
+      "imageCredit": "Photo: SEC Country"
+    },
+    {
+      "id": "a20261228-5",
+      "slot": "center",
+      "headline": "Heavy rain threatens Rose Bowl week",
+      "url": "https://www.yahoo.com/news/articles/texas-football-vs-wake-forest-230000197.html",
+      "source": "Austin American-Statesman via Yahoo",
+      "image": "https://s.yimg.com/lo/mysterio/api/d5b5f53ae458a8245c07a1db6bb6ba1c0a79c5a3bea094f66888c541bc4cb6f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faustin_american_statesman_hearst_articles_361%2Ff3a86b7f3d54b353a4a9c045575b381c.jpg",
+      "imageCredit": "Photo: Austin American-Statesman"
+    },
+    {
+      "id": "a20261228-4",
+      "slot": "center",
+      "headline": "Wake unveils Rose Bowl helmets",
+      "url": "https://www.orangebloods.com/2026/12/27/texas-longhorns-football-wake-releases-rose-bowl-helmet/",
+      "source": "Orangebloods"
+    },
+    {
+      "id": "a20261228-3",
+      "slot": "right",
+      "headline": "Horns 8-0 at Moody as Lions visit",
+      "url": "https://www.orangebloods.com/2026/12/27/texas-basketball-vs-east-texas-am-preview/",
+      "source": "Orangebloods"
+    },
+    {
+      "id": "a20261228-2",
+      "slot": "center",
+      "headline": "Pricey Horns roster vs. bargain Wake",
+      "url": "https://sports.yahoo.com/college-football/articles/wake-forest-vs-texas-college-161103084.html",
+      "source": "News & Observer via Yahoo Sports"
+    },
+    {
+      "id": "a20261228-1",
+      "slot": "left",
+      "headline": "Rose Bowl shot to fix neutral woes",
+      "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-gives-texas-chance-190901473.html",
+      "source": "Texas Longhorns On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261227-b",
+      "slot": "left",
       "headline": "Arch Manning now a Texas grad",
       "url": "https://athlonsports.com/college-football/arch-manning-reacts-to-career-news-ahead-of-texas-game-against-wake-forest",
       "source": "Athlon Sports",
@@ -231,7 +277,9 @@
       "slot": "right",
       "headline": "13-0 Horns host East Texas A&M",
       "url": "https://texaslonghorns.com/news/2026/12/27/no-2-2-mens-basketball-preview-east-texas-am",
-      "source": "Texas Athletics"
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F19%2FStarting_5_Men_s_Basketball_vs._Memphis_BEH212.JPG&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
     },
     {
       "id": "a20261227-7",
@@ -287,9 +335,7 @@
       "slot": "left",
       "headline": "Horns resume Rose Bowl prep today",
       "url": "https://www.on3.com/teams/texas-longhorns/news/inside-texas-christmas-check-in-practice-plans-offensive-changes-and-injury-updates/",
-      "source": "Inside Texas (On3)",
-      "image": "https://on3static.com/cdn-cgi/image/height=675,width=1200,quality=90,fit=cover,gravity=0.5x0.5,format=auto,metadata=none/uploads/dev/assets/cms/2026/12/23135657/2026-12-19T232148Z_1618213293_MT1USATODAY30629714_RTRMADP_3_NCAA-FOOTBALL-CFP-NATIONAL-PLAYOFF-FIRST-ROUND-BOISE-STATE-AT-TEXAS.jpg",
-      "imageCredit": "Photo: Inside Texas (On3)"
+      "source": "Inside Texas (On3)"
     },
     {
       "id": "a20261226-12",
@@ -297,13 +343,6 @@
       "headline": "Horns' Jan. 19 LSU trip looms large",
       "url": "https://www.si.com/college/vanderbilt/basketball/can-vanderbilt-basketball-be-the-last-undefeated-team-in-college-basketball",
       "source": "Vanderbilt Commodores On SI"
-    },
-    {
-      "id": "a20261226-11",
-      "slot": "center",
-      "headline": "Soggy Rose Bowl forecast looms",
-      "url": "https://sports.yahoo.com/college-football/articles/early-rose-bowl-forecast-texas-192856353.html",
-      "source": "The Spun via Yahoo Sports"
     },
     {
       "id": "a20261226-10",
@@ -374,94 +413,6 @@
       "headline": "Horns' 12 most valuable of 2026",
       "url": "https://www.on3.com/teams/texas-longhorns/news/twelve-days-texas-football-dozen-most-valuable-best-longhorns-2026/",
       "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261225-b",
-      "slot": "left",
-      "headline": "Golden's ASU epic tops Horns' CFP list",
-      "url": "https://www.si.com/college/texas/football/ranking-the-5-best-individual-performances-in-texas-cfp-history",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261225-8",
-      "slot": "left",
-      "headline": "Horns' Rose Bowl past fuels return",
-      "url": "https://hookemheadlines.com/history-behind-why-texas-longhorns-excited-return-rose-bowl",
-      "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261225-7",
-      "slot": "left",
-      "headline": "Sark: Wake won't fold without Dickert",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-hc-steve-sarkisian-doesn-190621416.html",
-      "source": "Heavy via Yahoo Sports"
-    },
-    {
-      "id": "a20261225-6",
-      "slot": "center",
-      "headline": "Miami's Wake blueprint for Horns",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-learn-only-team-beat-180002840.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261225-4",
-      "slot": "left",
-      "headline": "Horns' 10 greatest bowl games ranked",
-      "url": "https://www.si.com/college/texas/football/ranking-the-10-greatest-bowl-games-in-texas-longhorns-history",
-      "source": "Texas Longhorns On SI"
-    },
-    {
-      "id": "a20261225-3",
-      "slot": "right",
-      "headline": "ESPN keeps 13-0 Horns at No. 2",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867410/mens-college-basketball-power-rankings-kentucky",
-      "source": "ESPN"
-    },
-    {
-      "id": "a20261225-2",
-      "slot": "center",
-      "headline": "Player-led Wake eyes Rose Bowl proof",
-      "url": "https://on3.com/sites/deacons-illustrated/news/rose-bowl-is-wakes-chance-to-prove-itself-as-player-led-team",
-      "source": "Deacons Illustrated (On3)"
-    },
-    {
-      "id": "a20261224-13",
-      "slot": "center",
-      "headline": "Fifth Street Diner shuts downtown",
-      "url": "https://austin.culturemap.com/news/restaurants-bars/fifth-street-diner-closing-thompson/",
-      "source": "CultureMap Austin",
-      "image": "https://austin.culturemap.com/media-library/fifth-street-diner-interior.jpg?id=68993496&width=1200&height=600&coordinates=0%2C19%2C0%2C19",
-      "imageCredit": "Photo: CultureMap Austin"
-    },
-    {
-      "id": "a20261224-12",
-      "slot": "right",
-      "headline": "Fans' wish: softball three-peat",
-      "url": "https://hookemheadlines.com/3-gifts-longhorn-nation-would-like-to-find-under-their-christmas-tree-for-2027",
-      "source": "Hook 'Em Headlines",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_153,w_7005,h_3940/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/245/01maf895qrvwspbnfwa4.jpg",
-      "imageCredit": "Photo: Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261224-10",
-      "slot": "center",
-      "headline": "Wake faced CFP's softest slate",
-      "url": "https://sports.yahoo.com/college-football/articles/strength-schedule-texas-had-toughest-171547348.html",
-      "source": "Longhorns Wire via Yahoo Sports"
-    },
-    {
-      "id": "a20261224-8",
-      "slot": "right",
-      "headline": "ESPN ranks Horns women No. 2",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50853611/womens-basketball-2026-2027-power-rankings-texas",
-      "source": "ESPN"
-    },
-    {
-      "id": "a20261224-6",
-      "slot": "right",
-      "headline": "Horns near Illinois home-and-home",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/illinois-texas-nearing-home-home-203022388.html",
-      "source": "Roundtable Sports via Yahoo Sports"
     }
   ]
 }

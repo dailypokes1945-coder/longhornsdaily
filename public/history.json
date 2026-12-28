@@ -684,5 +684,20 @@
       "url": "https://texastech.com/news/2024/1/3/womens-basketball-lady-raiders-fall-to-no-10-texas",
       "source": "Texas Tech Athletics"
     }
+  ],
+  "01-04": [
+    {
+      "year": 2006,
+      "text": "Vince Young ran for 200 yards and scored the winning 8-yard touchdown with 19 seconds left as No. 2 Texas beat No. 1 USC 41-38 in the Rose Bowl for the national title.",
+      "url": "https://texaslonghorns.com/news/2006/1/4/010406aaa_835",
+      "source": "Texas Athletics",
+      "top": true
+    },
+    {
+      "year": 2022,
+      "text": "Marcus Carr scored 19 points as Texas won 70-57 at Kansas State.",
+      "url": "https://texaslonghorns.com/news/2022/1/4/no-14-16-mens-basketball-wins-at-k-state-70-57",
+      "source": "Texas Athletics"
+    }
   ]
 }
