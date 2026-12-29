@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-29T14:59:01Z",
+  "updatedAt": "2026-12-29T15:13:48Z",
   "ticker": "TONIGHT: No. 2 Men vs. East Texas A&M, 7 PM, SECN+ ★ THU: No. 3 Women at Georgia, 1 PM, SECN+ ★ FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN",
   "tickerItems": [
     {
@@ -240,6 +240,20 @@
       "imageCredit": "Photo: Austin American-Statesman"
     },
     {
+      "id": "a20261229-9",
+      "slot": "center",
+      "headline": "DT Josiah Sharma heads to portal",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/texas-dl-josiah-sharma-expected-to-enter-ncaa-transfer-portal/",
+      "source": "Inside Texas (On3)"
+    },
+    {
+      "id": "a20261229-8",
+      "slot": "center",
+      "headline": "TE Masunas granted extra year",
+      "url": "https://ouraustin.org/news/2026/12/29/masunas-extra-eligibility-texas-football",
+      "source": "Our Austin"
+    },
+    {
       "id": "a20261229-7",
       "slot": "right",
       "headline": "Clark, Cunningham help sink Harvard",
@@ -349,13 +363,6 @@
       "imageCredit": "Photo: Austin American-Statesman"
     },
     {
-      "id": "a20261228-4",
-      "slot": "center",
-      "headline": "Wake unveils Rose Bowl helmets",
-      "url": "https://www.orangebloods.com/2026/12/27/texas-longhorns-football-wake-releases-rose-bowl-helmet/",
-      "source": "Orangebloods"
-    },
-    {
       "id": "a20261228-3",
       "slot": "right",
       "headline": "Horns 8-0 at Moody as Lions visit",
@@ -393,46 +400,11 @@
       "source": "Texas Athletics"
     },
     {
-      "id": "a20261227-7",
-      "slot": "center",
-      "headline": "Vet Tix brings veterans to Rose Bowl",
-      "url": "https://athlonsports.com/college-football/rose-bowl-announcement-wake-forest-texas-college-football-playoff",
-      "source": "Athlon Sports"
-    },
-    {
-      "id": "a20261227-6",
-      "slot": "left",
-      "headline": "Horns go Icy White for Rose Bowl",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-longhorns-uniform-rose-bowl-160209318.html",
-      "source": "Longhorns Wire"
-    },
-    {
-      "id": "a20261227-4",
-      "slot": "center",
-      "headline": "Wake's 108 flags a Horns edge",
-      "url": "https://www.si.com/college/texas/football/one-wake-forest-weakness-may-be-texas-longhorns-biggest-rose-bowl-advantage",
-      "source": "Texas Longhorns On SI"
-    },
-    {
       "id": "a20261227-3",
       "slot": "left",
       "headline": "Horns one win from rare CFP feat",
       "url": "https://sports.yahoo.com/college-football/articles/texas-football-one-win-away-113103477.html",
       "source": "Longhorns Wire via Yahoo Sports"
-    },
-    {
-      "id": "a20261227-2",
-      "slot": "center",
-      "headline": "Rose Bowl get-in price dips to $166",
-      "url": "https://sports.yahoo.com/college-football/articles/college-football-playoff-ticket-prices-190404196.html",
-      "source": "USA Today via Yahoo Sports"
-    },
-    {
-      "id": "a20261227-1",
-      "slot": "left",
-      "headline": "Mosley's slot route a key vs. Wake",
-      "url": "https://sports.yahoo.com/college-football/articles/writer-reveals-automatic-play-could-014159675.html",
-      "source": "ClutchPoints via Yahoo Sports"
     }
   ]
 }
