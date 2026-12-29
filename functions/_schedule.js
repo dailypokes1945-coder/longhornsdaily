@@ -6,7 +6,7 @@ import { TEAM, SPORTS, API, H, SCHOOL, SHORT, getJson, normalize, central, centr
 const UPCOMING_DAYS = 45;   // bar: upcoming games this far ahead
 const FOOTBALL_DAYS = 8;    // gameday box: football game this far ahead
 const FINAL_HOURS = 22;     // gameday box: keep a final this long after it ends
-const CACHE_KEY = "/__schedule_v1";
+const CACHE_KEY = "/__schedule_v2";
 
 async function seriesFacts(env, origin) {
   try {
@@ -71,10 +71,10 @@ function buildBar(games, now) {
   games.filter(g => !isLive(g) && !isFinal(g, now) && g.start <= now + UPCOMING_DAYS * 24 * H)
     .forEach(g => {
       const n = perSport.get(g.sport) || 0;
-      if (n < 2) { next.push(g); perSport.set(g.sport, n + 1); } // up to the next two games in each sport
+      if (n < 4) { next.push(g); perSport.set(g.sport, n + 1); } // up to the next four games in each sport
     });
   next.sort((a, b) => a.start - b.start);
-  const items = [...finals, ...live, ...next.slice(0, 8)];
+  const items = [...finals, ...live, ...next.slice(0, 14)];
   if (!items.length) return "";
   return `<div class="sched-in"><span class="sched-lbl">${esc(SHORT)}</span>` + items.map(g => barItem(g, now)).join("") + `</div>`;
 }
