@@ -273,6 +273,11 @@
           site.ticker = auto.ticker.trim();
           if (Array.isArray(auto.tickerItems)) site.tickerItems = auto.tickerItems;
         }
+        // "UPDATED" shows the newest of the owner's last publish and the automatic update
+        if (auto && auto.updatedAt && !isNaN(Date.parse(auto.updatedAt)) &&
+            (!site.updatedAt || Date.parse(auto.updatedAt) > Date.parse(site.updatedAt))) {
+          site.updatedAt = auto.updatedAt;
+        }
       } catch (e) { /* auto stories are optional */ }
       // Texas games on ESPN (/api/live): a Gamecast link first in the top headline row from game day until
       // 24 hours after the game ends (start time, then LIVE + score, then FINAL + score),
