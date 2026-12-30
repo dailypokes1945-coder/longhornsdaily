@@ -1,17 +1,17 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-30T00:55:38Z",
-  "ticker": "TONIGHT: No. 2 Men vs. East Texas A&M, 7 PM, SECN+ ★ THU: No. 3 Women at Georgia, 1 PM, SECN+ ★ FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN",
+  "updatedAt": "2026-12-30T11:35:00Z",
+  "ticker": "THU: No. 3 Women at Georgia, 1 PM, SECN+ ★ FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN",
   "tickerItems": [
-    {
-      "text": "TONIGHT: No. 2 Men vs. East Texas A&M, 7 PM, SECN+"
-    },
     {
       "text": "THU: No. 3 Women at Georgia, 1 PM, SECN+"
     },
     {
       "text": "FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN",
       "tickets": "https://www.stubhub.com/rose-bowl-pasadena-tickets-1-1-2027/event/160417691/"
+    },
+    {
+      "text": "SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN"
     }
   ],
   "expired": [
@@ -226,13 +226,55 @@
     {
       "url": "https://texaslonghorns.com/news/2026/11/16/soccer-to-host-ncaa-tournament-first-round-match-against-houston",
       "reason": "Houston soccer match Nov. 20-21, long over"
+    },
+    {
+      "url": "https://texaslonghorns.com/news/2026/12/27/no-2-2-mens-basketball-preview-east-texas-am",
+      "reason": "East Texas A&M game over (W 97-66)"
+    },
+    {
+      "url": "https://fieldlevelmedia.com/preview/no-2-texas-welcomes-east-texas-am-in-last-tuneup-before-sec-play/",
+      "reason": "East Texas A&M game over (W 97-66)"
+    },
+    {
+      "url": "https://www.orangebloods.com/2026/12/27/texas-basketball-vs-east-texas-am-preview/",
+      "reason": "East Texas A&M game over (W 97-66)"
     }
   ],
   "stories": [
     {
-      "id": "a20261229-b",
+      "id": "a20261230-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Horns roll to 14-0 before SEC play",
+      "url": "https://texaslonghorns.com/news/2026/12/29/no-2-2-mens-basketball-runs-past-east-texas-am-97-66",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F29%2FSAM03482.JPG&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261230-3",
+      "slot": "left",
+      "headline": "Arch: Texas has got everything",
+      "url": "https://www.wbap.com/2026/12/29/texas-has-everything-arch-manning-speaks-out-on-longhorns-nfl-future/",
+      "source": "WBAP"
+    },
+    {
+      "id": "a20261230-2",
+      "slot": "center",
+      "headline": "Cojoe among six out for Rose Bowl",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/six-on-texas-initial-injury-report-for-cfb-playoff-vs-wake-forest/",
+      "source": "Inside Texas (On3)"
+    },
+    {
+      "id": "a20261230-1",
+      "slot": "right",
+      "headline": "Rusty Horns still pull away late",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/rusty-no-2-texas-takes-down-eager-east-texas-am-in-non-conference-finale/",
+      "source": "Inside Texas (On3)"
+    },
+    {
+      "id": "a20261229-b",
+      "slot": "left",
       "headline": "97% rain chance for Rose Bowl kickoff",
       "url": "https://sports.yahoo.com/college-football/articles/texas-football-wont-face-rose-044618405.html",
       "source": "Austin American-Statesman via Yahoo Sports",
@@ -252,13 +294,6 @@
       "headline": "Horns chase 5-star PG Tai Bell",
       "url": "https://hookemheadlines.com/sean-miller-is-going-head-to-head-with-lot-of-p4-teams-to-land-5-star-pg-tai-bell",
       "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261229-14",
-      "slot": "left",
-      "headline": "Cojoe status looms over Rose Bowl D",
-      "url": "https://www.orangebloods.com/2026/12/29/texas-longhorn-football-intel-rose-bowl/",
-      "source": "Orangebloods"
     },
     {
       "id": "a20261229-13",
@@ -323,7 +358,9 @@
       "slot": "center",
       "headline": "South Lamar's TLC closes after 9 years",
       "url": "https://austin.culturemap.com/news/restaurants-bars/tlc",
-      "source": "CultureMap Austin"
+      "source": "CultureMap Austin",
+      "image": "https://austin.culturemap.com/media-library/tlc-austin-dishes.jpg?id=69031403&width=1200&height=600&coordinates=0%2C19%2C0%2C19",
+      "imageCredit": "Photo: CultureMap Austin"
     },
     {
       "id": "a20261229-4",
@@ -340,13 +377,6 @@
       "source": "KXAN via Yahoo Sports"
     },
     {
-      "id": "a20261228-b",
-      "slot": "left",
-      "headline": "Horns, Wake collide Friday in Pasadena",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-faces-acc-champion-wake-052420948.html",
-      "source": "SEC Country via Yahoo Sports"
-    },
-    {
       "id": "a20261228-11",
       "slot": "left",
       "headline": "Frosh RB Walker headed to portal",
@@ -359,13 +389,6 @@
       "headline": "Rose Bowl trip all business for Horns",
       "url": "https://sports.yahoo.com/college-football/articles/texas-visit-rose-bowl-purely-154020264.html",
       "source": "Burnt Orange Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261228-9",
-      "slot": "right",
-      "headline": "Horns' first 13-0 start since 2009-10",
-      "url": "https://fieldlevelmedia.com/preview/no-2-texas-welcomes-east-texas-am-in-last-tuneup-before-sec-play/",
-      "source": "Field Level Media"
     },
     {
       "id": "a20261228-8",
@@ -389,22 +412,6 @@
       "source": "AP via NBC DFW"
     },
     {
-      "id": "a20261228-5",
-      "slot": "center",
-      "headline": "Heavy rain threatens Rose Bowl week",
-      "url": "https://www.yahoo.com/news/articles/texas-football-vs-wake-forest-230000197.html",
-      "source": "Austin American-Statesman via Yahoo",
-      "image": "https://s.yimg.com/lo/mysterio/api/d5b5f53ae458a8245c07a1db6bb6ba1c0a79c5a3bea094f66888c541bc4cb6f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faustin_american_statesman_hearst_articles_361%2Ff3a86b7f3d54b353a4a9c045575b381c.jpg",
-      "imageCredit": "Photo: Austin American-Statesman"
-    },
-    {
-      "id": "a20261228-3",
-      "slot": "right",
-      "headline": "Horns 8-0 at Moody as Lions visit",
-      "url": "https://www.orangebloods.com/2026/12/27/texas-basketball-vs-east-texas-am-preview/",
-      "source": "Orangebloods"
-    },
-    {
       "id": "a20261228-2",
       "slot": "center",
       "headline": "Pricey Horns roster vs. bargain Wake",
@@ -417,29 +424,6 @@
       "headline": "Rose Bowl shot to fix neutral woes",
       "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-gives-texas-chance-190901473.html",
       "source": "Texas Longhorns On SI via Yahoo Sports"
-    },
-    {
-      "id": "a20261227-b",
-      "slot": "left",
-      "headline": "Arch Manning now a Texas grad",
-      "url": "https://athlonsports.com/college-football/arch-manning-reacts-to-career-news-ahead-of-texas-game-against-wake-forest",
-      "source": "Athlon Sports",
-      "image": "https://athlonsports.com/.image/MjY6MDAwMDAwMDAxNTk4OTc1/texas-quarterback-arch-manning-16-celebrates-after-a-college-football-game-between-tennessee-and-texas-at-neyland-stadium-in.jpg?profile=share16-9",
-      "imageCredit": "Photo: Athlon Sports"
-    },
-    {
-      "id": "a20261227-8",
-      "slot": "right",
-      "headline": "13-0 Horns host East Texas A&M",
-      "url": "https://texaslonghorns.com/news/2026/12/27/no-2-2-mens-basketball-preview-east-texas-am",
-      "source": "Texas Athletics"
-    },
-    {
-      "id": "a20261227-3",
-      "slot": "left",
-      "headline": "Horns one win from rare CFP feat",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-football-one-win-away-113103477.html",
-      "source": "Longhorns Wire via Yahoo Sports"
     }
   ]
 }
