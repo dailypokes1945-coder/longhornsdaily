@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-31T00:55:48Z",
-  "ticker": "THU: No. 3 Women at Georgia, 1 PM, SECN+ ★ FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN",
+  "updatedAt": "2026-12-31T11:50:00Z",
+  "ticker": "TODAY: No. 3 Women at Georgia, 1 PM, SECN+ ★ FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN",
   "tickerItems": [
     {
-      "text": "THU: No. 3 Women at Georgia, 1 PM, SECN+"
+      "text": "TODAY: No. 3 Women at Georgia, 1 PM, SECN+"
     },
     {
       "text": "FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN",
@@ -242,9 +242,55 @@
   ],
   "stories": [
     {
-      "id": "a20261230-b",
+      "id": "a20261231-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "[Rose Parade] postponed, game still on",
+      "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1230%2Fr1595109_1296x729_16%2D9.jpg",
+      "imageCredit": "Photo: ESPN"
+    },
+    {
+      "id": "a20261231-5",
+      "slot": "right",
+      "headline": "Florida routs LIU before Austin trip",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/3-encouraging-takeaways-gators-finish-012816363.html",
+      "source": "Florida Gators On SI via Yahoo Sports"
+    },
+    {
+      "id": "a20261231-4",
+      "slot": "center",
+      "headline": "Dells' $1B UT gift tops Austin year",
+      "url": "https://austin.culturemap.com/news/city-life/top-austin-news-stories-2026/",
+      "source": "CultureMap Austin"
+    },
+    {
+      "id": "a20261231-3",
+      "slot": "center",
+      "headline": "Coach exit opens Fakatou door?",
+      "url": "https://hookemheadlines.com/larry-johnsons-retirement-from-gives-texas-longhorns-perfect-in-to-flip-5-star-marcus-fakatou",
+      "source": "Hook 'Em Headlines"
+    },
+    {
+      "id": "a20261231-2",
+      "slot": "left",
+      "headline": "Kanu, Smothers eyed for semifinal",
+      "url": "https://www.on3.com/teams/texas-longhorns/news/no-changes-for-texas-cfp-quarterfinal-but-wake-forest-injury-movement-on-thursdays-availability-report/",
+      "source": "Inside Texas (On3)"
+    },
+    {
+      "id": "a20261231-1",
+      "slot": "left",
+      "headline": "Sark: Let's just kick it off",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-coach-steve-sarkisian-possibly-100500940.html",
+      "source": "Austin American-Statesman via Yahoo Sports",
+      "image": "https://s.yimg.com/lo/mysterio/api/0cce9a061f4274178a9a7baada696c8272097151b035d0018c963363e8d11d68/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faustin_american_statesman_hearst_articles_361%2Fe8129884dc3cb6212f31eba6e8d73b03.jpg",
+      "imageCredit": "Photo: Austin American-Statesman"
+    },
+    {
+      "id": "a20261230-b",
+      "slot": "right",
       "headline": "Horns roll to 14-0 before SEC play",
       "url": "https://texaslonghorns.com/news/2026/12/29/no-2-2-mens-basketball-runs-past-east-texas-am-97-66",
       "source": "Texas Athletics",
@@ -324,15 +370,6 @@
       "source": "Inside Texas (On3)"
     },
     {
-      "id": "a20261229-b",
-      "slot": "left",
-      "headline": "97% rain chance for Rose Bowl kickoff",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-football-wont-face-rose-044618405.html",
-      "source": "Austin American-Statesman via Yahoo Sports",
-      "image": "https://s.yimg.com/lo/mysterio/api/9e4876f7a3b84255db16a2e4435bde4de9a27922ed44137c8a1a4e203620c86b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faustin_american_statesman_hearst_articles_361%2F726d52e44fb47c41231070def7c40e14.jpg",
-      "imageCredit": "Photo: Austin American-Statesman"
-    },
-    {
       "id": "a20261229-16",
       "slot": "right",
       "headline": "Horns legend Smith-Knight dies at 64",
@@ -400,9 +437,7 @@
       "slot": "right",
       "headline": "Booker climbs to No. 2 scoring spot",
       "url": "https://www.nbcsports.com/womens-college-basketball/news/booker-scores-18-points-as-no-3-texas-defeats-harvard-76-60",
-      "source": "AP via NBC Sports",
-      "image": "https://nbcsports.brightspotcdn.com/dims4/default/67b2564/2147483647/strip/true/crop/5008x2817+0+261/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F54%2Fea4bb9a94512a2934209051097c4%2F2026-12-29t000838z-1294604349-mt1usatoday30673845-rtrmadp-3-ncaa-womens-basketball-harvard-at-texas.jpg",
-      "imageCredit": "Photo: NBC Sports"
+      "source": "AP via NBC Sports"
     },
     {
       "id": "a20261229-5",
@@ -412,60 +447,11 @@
       "source": "CultureMap Austin"
     },
     {
-      "id": "a20261229-4",
-      "slot": "center",
-      "headline": "Wake's first CFP game comes vs. Horns",
-      "url": "https://sports.yahoo.com/college-football/articles/wake-forests-remarkable-season-another-023524132.html",
-      "source": "Wake Forest On SI via Yahoo Sports"
-    },
-    {
       "id": "a20261229-1",
       "slot": "left",
       "headline": "Sark preaches ball security in rain",
       "url": "https://sports.yahoo.com/college-football/articles/sarkisian-emphasizes-ball-security-heavy-001938675.html",
       "source": "KXAN via Yahoo Sports"
-    },
-    {
-      "id": "a20261228-11",
-      "slot": "left",
-      "headline": "Frosh RB Walker headed to portal",
-      "url": "https://athlonsports.com/college-football/texas-steve-sarkisian-jett-walker-transfer-portal-wake-forest-rose-bowl",
-      "source": "Athlon Sports"
-    },
-    {
-      "id": "a20261228-10",
-      "slot": "center",
-      "headline": "Rose Bowl trip all business for Horns",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-visit-rose-bowl-purely-154020264.html",
-      "source": "Burnt Orange Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261228-8",
-      "slot": "right",
-      "headline": "Horns stay No. 2 over holiday break",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/2026-college-basketball-top-25-172950099.html",
-      "source": "The Big Lead via Yahoo Sports"
-    },
-    {
-      "id": "a20261228-7",
-      "slot": "center",
-      "headline": "Wake names new OC before Rose Bowl",
-      "url": "https://athlonsports.com/college-football/wake-forest-hires-joe-craddock-offensive-coordinator-texas-rose-bowl",
-      "source": "Athlon Sports"
-    },
-    {
-      "id": "a20261228-6",
-      "slot": "left",
-      "headline": "Arch shakes off noise for Rose Bowl",
-      "url": "https://www.nbcdfw.com/news/sports/ncaaf/arch-manning-shakes-off-the-scrutiny-and-speculation-and-has-texas-in-the-cfp-quarterfinals-vs-deacs/4122307/",
-      "source": "AP via NBC DFW"
-    },
-    {
-      "id": "a20261228-1",
-      "slot": "left",
-      "headline": "Rose Bowl shot to fix neutral woes",
-      "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-gives-texas-chance-190901473.html",
-      "source": "Texas Longhorns On SI via Yahoo Sports"
     }
   ]
 }
