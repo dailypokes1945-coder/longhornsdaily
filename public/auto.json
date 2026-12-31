@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-31T11:50:00Z",
+  "updatedAt": "2026-12-31T18:20:00Z",
   "ticker": "TODAY: No. 3 Women at Georgia, 1 PM, SECN+ ★ FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN",
   "tickerItems": [
     {
@@ -250,6 +250,34 @@
       "source": "ESPN",
       "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1230%2Fr1595109_1296x729_16%2D9.jpg",
       "imageCredit": "Photo: ESPN"
+    },
+    {
+      "id": "a20261231-9",
+      "slot": "right",
+      "headline": "Texas Rising shows Miller's speeches",
+      "url": "https://www.orangebloods.com/2026/12/30/texas-basketball-behind-the-scenes-speeches-by-sean-miller/",
+      "source": "Orangebloods"
+    },
+    {
+      "id": "a20261231-8",
+      "slot": "right",
+      "headline": "Five freshmen fuel Schaefer's Horns",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/texas-basketball-welcomed-5-stud-120000499.html",
+      "source": "Austin American-Statesman via Yahoo Sports"
+    },
+    {
+      "id": "a20261231-7",
+      "slot": "center",
+      "headline": "Sark: No Arch draft call yet",
+      "url": "https://bleacherreport.com/articles/25550899-arch-mannings-texas-future-addressed-steve-sarkisian-amid-2027-nfl-draft-rumors",
+      "source": "Bleacher Report"
+    },
+    {
+      "id": "a20261231-6",
+      "slot": "left",
+      "headline": "Spetic chasing three Texas records",
+      "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-k-160828007.html",
+      "source": "Burnt Orange Nation via Yahoo Sports"
     },
     {
       "id": "a20261231-5",
