@@ -1,6 +1,6 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-30T17:56:39Z",
+  "updatedAt": "2026-12-31T00:55:48Z",
   "ticker": "THU: No. 3 Women at Georgia, 1 PM, SECN+ ★ FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN",
   "tickerItems": [
     {
@@ -250,6 +250,27 @@
       "source": "Texas Athletics",
       "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F29%2FSAM03482.JPG&width=1600&type=jpeg",
       "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20261230-10",
+      "slot": "right",
+      "headline": "Women open SEC play at Georgia",
+      "url": "https://texaslonghorns.com/news/2026/12/30/womens-basketball-no-3-womens-basketball-preview-georgia",
+      "source": "Texas Athletics"
+    },
+    {
+      "id": "a20261230-9",
+      "slot": "center",
+      "headline": "Heisman No. 3 Lopez awaits Horns",
+      "url": "https://spectrumlocalnews.com/nc/charlotte/news/2026/12/30/the-climb-of-qb-gio-lopez",
+      "source": "Spectrum News"
+    },
+    {
+      "id": "a20261230-8",
+      "slot": "left",
+      "headline": "Win would set Horns ranked-wins mark",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-set-program-record-win-113200994.html",
+      "source": "Burnt Orange Nation via Yahoo Sports"
     },
     {
       "id": "a20261230-7",
