@@ -1,17 +1,17 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2026-12-31T18:20:00Z",
-  "ticker": "TODAY: No. 3 Women at Georgia, 1 PM, SECN+ ★ FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN",
+  "updatedAt": "2027-01-01T01:20:00Z",
+  "ticker": "FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN ★ SUN: No. 3 Women vs. No. 1 South Carolina, 2 PM",
   "tickerItems": [
-    {
-      "text": "TODAY: No. 3 Women at Georgia, 1 PM, SECN+"
-    },
     {
       "text": "FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN",
       "tickets": "https://www.stubhub.com/rose-bowl-pasadena-tickets-1-1-2027/event/160417691/"
     },
     {
       "text": "SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN"
+    },
+    {
+      "text": "SUN: No. 3 Women vs. No. 1 South Carolina, 2 PM"
     }
   ],
   "expired": [
@@ -252,6 +252,27 @@
       "imageCredit": "Photo: ESPN"
     },
     {
+      "id": "a20261231-12",
+      "slot": "right",
+      "headline": "Booker's 21 sinks Georgia, Horns 17-0",
+      "url": "https://texaslonghorns.com/news/2026/12/31/womens-basketball-no-3-womens-basketball-wins-sec-opener-70-50-at-georgia",
+      "source": "Texas Athletics"
+    },
+    {
+      "id": "a20261231-11",
+      "slot": "left",
+      "headline": "Simmons nearly healthy for Rose Bowl",
+      "url": "https://www.espn.com/college-football/story/_/id/50930899/arch-manning-avoids-future-talk-says-texas-ready-rain",
+      "source": "ESPN"
+    },
+    {
+      "id": "a20261231-10",
+      "slot": "center",
+      "headline": "Vespaio, Wheatsville top 2026 closures",
+      "url": "https://www.kut.org/business/2026-12-31/austin-tx-businesses-closed-2026",
+      "source": "KUT"
+    },
+    {
       "id": "a20261231-9",
       "slot": "right",
       "headline": "Texas Rising shows Miller's speeches",
@@ -324,13 +345,6 @@
       "source": "Texas Athletics",
       "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F29%2FSAM03482.JPG&width=1600&type=jpeg",
       "imageCredit": "Photo: Texas Athletics"
-    },
-    {
-      "id": "a20261230-10",
-      "slot": "right",
-      "headline": "Women open SEC play at Georgia",
-      "url": "https://texaslonghorns.com/news/2026/12/30/womens-basketball-no-3-womens-basketball-preview-georgia",
-      "source": "Texas Athletics"
     },
     {
       "id": "a20261230-9",
@@ -466,20 +480,6 @@
       "headline": "Booker climbs to No. 2 scoring spot",
       "url": "https://www.nbcsports.com/womens-college-basketball/news/booker-scores-18-points-as-no-3-texas-defeats-harvard-76-60",
       "source": "AP via NBC Sports"
-    },
-    {
-      "id": "a20261229-5",
-      "slot": "center",
-      "headline": "South Lamar's TLC closes after 9 years",
-      "url": "https://austin.culturemap.com/news/restaurants-bars/tlc",
-      "source": "CultureMap Austin"
-    },
-    {
-      "id": "a20261229-1",
-      "slot": "left",
-      "headline": "Sark preaches ball security in rain",
-      "url": "https://sports.yahoo.com/college-football/articles/sarkisian-emphasizes-ball-security-heavy-001938675.html",
-      "source": "KXAN via Yahoo Sports"
     }
   ]
 }
