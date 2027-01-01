@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2027-01-01T00:56:00Z",
-  "ticker": "FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN ★ SUN: No. 3 Women vs. No. 1 South Carolina, 2 PM",
+  "updatedAt": "2027-01-01T11:32:30Z",
+  "ticker": "TONIGHT: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN ★ SUN: No. 3 Women vs. No. 1 South Carolina, 2 PM",
   "tickerItems": [
     {
-      "text": "FRI: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN",
+      "text": "TONIGHT: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN",
       "tickets": "https://www.stubhub.com/rose-bowl-pasadena-tickets-1-1-2027/event/160417691/"
     },
     {
@@ -242,14 +242,67 @@
   ],
   "stories": [
     {
-      "id": "a20261231-b",
+      "id": "a20270101-b",
       "slot": "banner",
       "dropTo": "left",
+      "headline": "Horns return to Rose Bowl vs. Wake",
+      "url": "https://www.click2houston.com/sports/2026/12/31/texas-returns-to-the-rose-bowl-to-face-upstart-wake-forest-in-a-rainy-cfp-quarterfinal-showdown/",
+      "source": "AP via KPRC 2",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/2FTI5AU2JVCIXGC4YHZ7FY2QWM.jpg?api_key=click2houston_85fdeb57f8cd3635",
+      "imageCredit": "Photo: AP via KPRC 2"
+    },
+    {
+      "id": "a20270101-6",
+      "slot": "right",
+      "headline": "WBB's reasons to beat every SEC foe",
+      "url": "https://hookemheadlines.com/an-extra-reason-to-pull-for-texas-womens-basketball-against-every-sec-opponent",
+      "source": "Hook 'Em Headlines"
+    },
+    {
+      "id": "a20270101-5",
+      "slot": "right",
+      "headline": "Unbeaten Horns open SEC vs. Florida",
+      "url": "https://texaslonghorns.com/news/2026/12/31/no-2-2-mens-basketball-preview-no-8-8-florida",
+      "source": "Texas Athletics",
+      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F9%2FBench_Men_s_Basketball_vs_Jackson_State_KPB1178.JPG&width=1600&type=jpeg",
+      "imageCredit": "Photo: Texas Athletics"
+    },
+    {
+      "id": "a20270101-4",
+      "slot": "center",
+      "headline": "Elee, Lee, Howes top portal wish list",
+      "url": "https://sports.yahoo.com/college-football/articles/3-transfer-portal-targets-texas-215051854.html",
+      "source": "ClutchPoints"
+    },
+    {
+      "id": "a20270101-3",
+      "slot": "center",
+      "headline": "Sark backs longer portal window",
+      "url": "https://heavy.com/sports/college-football/texas-longhorns/texas-steve-sarkisian-ncaa-transfer-portal-extension/",
+      "source": "Heavy",
+      "image": "https://heavy.com/wp-content/uploads/2026/12/college-football-playoff-first-round-boise-state-v-texas-austin-texas-32-e1798743180467.jpg?quality=65&strip=all",
+      "imageCredit": "Photo: Heavy"
+    },
+    {
+      "id": "a20270101-2",
+      "slot": "left",
+      "headline": "Staff asks: which team wants it more?",
+      "url": "https://www.orangebloods.com/2026/12/31/texas-longhorns-football-1-big-q-3/",
+      "source": "Orangebloods"
+    },
+    {
+      "id": "a20270101-1",
+      "slot": "left",
+      "headline": "Bijan lone Longhorn in Pro Bowl",
+      "url": "https://hookemheadlines.com/bijan-robinson-undeniably-earned-pro-bowl-spot-but-few-texas-longhorn-legends-snubbed",
+      "source": "Hook 'Em Headlines"
+    },
+    {
+      "id": "a20261231-b",
+      "slot": "left",
       "headline": "[Rose Parade] postponed, game still on",
       "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1230%2Fr1595109_1296x729_16%2D9.jpg",
-      "imageCredit": "Photo: ESPN"
+      "source": "ESPN"
     },
     {
       "id": "a20261231-12",
@@ -336,150 +389,6 @@
       "source": "Austin American-Statesman via Yahoo Sports",
       "image": "https://s.yimg.com/lo/mysterio/api/0cce9a061f4274178a9a7baada696c8272097151b035d0018c963363e8d11d68/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faustin_american_statesman_hearst_articles_361%2Fe8129884dc3cb6212f31eba6e8d73b03.jpg",
       "imageCredit": "Photo: Austin American-Statesman"
-    },
-    {
-      "id": "a20261230-b",
-      "slot": "right",
-      "headline": "Horns roll to 14-0 before SEC play",
-      "url": "https://texaslonghorns.com/news/2026/12/29/no-2-2-mens-basketball-runs-past-east-texas-am-97-66",
-      "source": "Texas Athletics",
-      "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftexassports_com%2Fimages%2F2026%2F12%2F29%2FSAM03482.JPG&width=1600&type=jpeg",
-      "imageCredit": "Photo: Texas Athletics"
-    },
-    {
-      "id": "a20261230-9",
-      "slot": "center",
-      "headline": "Heisman No. 3 Lopez awaits Horns",
-      "url": "https://spectrumlocalnews.com/nc/charlotte/news/2026/12/30/the-climb-of-qb-gio-lopez",
-      "source": "Spectrum News"
-    },
-    {
-      "id": "a20261230-8",
-      "slot": "left",
-      "headline": "Win would set Horns ranked-wins mark",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-set-program-record-win-113200994.html",
-      "source": "Burnt Orange Nation via Yahoo Sports"
-    },
-    {
-      "id": "a20261230-7",
-      "slot": "right",
-      "headline": "CBS keeps unbeaten Horns at No. 1",
-      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-texas-undefeated-florida/",
-      "source": "CBS Sports"
-    },
-    {
-      "id": "a20261230-6",
-      "slot": "center",
-      "headline": "Franklin move tops Austin food year",
-      "url": "https://austin.culturemap.com/news/restaurants-bars/top-austin-restaurant-news-2026/",
-      "source": "CultureMap Austin",
-      "image": "https://austin.culturemap.com/media-library/franklin-backyard-exterior.jpg?id=62697307&width=1200&height=600&coordinates=0%2C19%2C0%2C19",
-      "imageCredit": "Photo: CultureMap Austin"
-    },
-    {
-      "id": "a20261230-5",
-      "slot": "right",
-      "headline": "Miller: Obiorah's best days ahead",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/best-days-front-him-texas-123000721.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261230-4",
-      "slot": "left",
-      "headline": "Wingo cleared for Rose Bowl",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-football-injury-ryan-wingo-032229391.html",
-      "source": "Austin American-Statesman via Yahoo Sports"
-    },
-    {
-      "id": "a20261230-3",
-      "slot": "left",
-      "headline": "Arch: Texas has got everything",
-      "url": "https://www.wbap.com/2026/12/29/texas-has-everything-arch-manning-speaks-out-on-longhorns-nfl-future/",
-      "source": "WBAP"
-    },
-    {
-      "id": "a20261230-2",
-      "slot": "center",
-      "headline": "Cojoe among six out for Rose Bowl",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/six-on-texas-initial-injury-report-for-cfb-playoff-vs-wake-forest/",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261230-1",
-      "slot": "right",
-      "headline": "Rusty Horns still pull away late",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/rusty-no-2-texas-takes-down-eager-east-texas-am-in-non-conference-finale/",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261229-16",
-      "slot": "right",
-      "headline": "Horns legend Smith-Knight dies at 64",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50906484/texas-basketball-legend-annette-smith-knight-dies-64",
-      "source": "ESPN"
-    },
-    {
-      "id": "a20261229-15",
-      "slot": "center",
-      "headline": "Horns chase 5-star PG Tai Bell",
-      "url": "https://hookemheadlines.com/sean-miller-is-going-head-to-head-with-lot-of-p4-teams-to-land-5-star-pg-tai-bell",
-      "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261229-13",
-      "slot": "left",
-      "headline": "Is Rose Bowl Arch's Texas finale?",
-      "url": "https://heavy.com/sports/college-football/texas-longhorns/texas-arch-manning-ralph-russo-future-transfer-speculation/",
-      "source": "Heavy"
-    },
-    {
-      "id": "a20261229-12",
-      "slot": "center",
-      "headline": "Portal window now runs to Feb. 8",
-      "url": "https://www.orangebloods.com/2026/12/28/texas-football-2027-transfer-portal-window/",
-      "source": "Orangebloods"
-    },
-    {
-      "id": "a20261229-11",
-      "slot": "center",
-      "headline": "Horns carry 88 scholarships to Pasadena",
-      "url": "https://www.orangebloods.com/2026/12/29/texas-longhorns-football-scholarship-board/",
-      "source": "Orangebloods"
-    },
-    {
-      "id": "a20261229-10",
-      "slot": "right",
-      "headline": "Schaefer swaps suit for Jordan sweater",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/why-wasnt-texas-coach-vic-065100619.html",
-      "source": "Austin American-Statesman"
-    },
-    {
-      "id": "a20261229-9",
-      "slot": "center",
-      "headline": "DT Josiah Sharma heads to portal",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/texas-dl-josiah-sharma-expected-to-enter-ncaa-transfer-portal/",
-      "source": "Inside Texas (On3)"
-    },
-    {
-      "id": "a20261229-8",
-      "slot": "center",
-      "headline": "TE Masunas granted extra year",
-      "url": "https://ouraustin.org/news/2026/12/29/masunas-extra-eligibility-texas-football",
-      "source": "Our Austin"
-    },
-    {
-      "id": "a20261229-7",
-      "slot": "right",
-      "headline": "Clark, Cunningham help sink Harvard",
-      "url": "https://hookemheadlines.com/3-winners-1-loser-from-texas-wbbs-win-over-harvard-after-longhorns-leveled-crimson",
-      "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261229-6",
-      "slot": "right",
-      "headline": "Booker climbs to No. 2 scoring spot",
-      "url": "https://www.nbcsports.com/womens-college-basketball/news/booker-scores-18-points-as-no-3-texas-defeats-harvard-76-60",
-      "source": "AP via NBC Sports"
     }
   ]
 }
