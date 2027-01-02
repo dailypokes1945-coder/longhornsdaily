@@ -1,10 +1,10 @@
 {
   "_about": "Written by the morning update. 'ticker' = the next 3 Texas events (shown under the logo unless the owner turns on 'Use my own ticker' in the editor). 'stories' go in columns (left, center, right), plus at most one daily banner story (slot 'banner', with 'dropTo' = the column the owner's banner drops into while it shows); the owner controls feature and top links and can hide or edit the automatic banner. Hidden story ids live in the site's hiddenAuto list. 'expired' = [{url, reason}] of stories (owner's or auto) about games that are over or out of date; the front page hides those in left/center/right, the top links and the banner (never the feature spot) unless the owner listed the URL in keepUrls. Automatic stories may also use slot 'top' (at most 2, real breaking news only); they show first in the top links.",
-  "updatedAt": "2027-01-01T17:55:54Z",
-  "ticker": "TONIGHT: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN ★ SUN: No. 3 Women vs. No. 1 South Carolina, 2 PM",
+  "updatedAt": "2027-01-02T00:55:40Z",
+  "ticker": "SAT: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 3 PM ★ SAT: No. 2 Men vs. No. 8 Florida, 5 PM, ESPN ★ SUN: No. 3 Women vs. No. 1 South Carolina, 2 PM",
   "tickerItems": [
     {
-      "text": "TONIGHT: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 7 PM, ESPN",
+      "text": "SAT: No. 5 Horns vs. No. 4 Wake Forest, Rose Bowl, 3 PM",
       "tickets": "https://www.stubhub.com/rose-bowl-pasadena-tickets-1-1-2027/event/160417691/"
     },
     {
@@ -253,6 +253,34 @@
       "imageCredit": "Photo: AP via KPRC 2"
     },
     {
+      "id": "a20270101-13",
+      "slot": "left",
+      "headline": "[Rose Bowl] moved to Saturday",
+      "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+      "source": "ESPN"
+    },
+    {
+      "id": "a20270101-12",
+      "slot": "center",
+      "headline": "Sark: Safety is No. 1 priority",
+      "url": "https://www.si.com/college/texas/football/steve-sarkisian-releases-statement-after-rose-bowl-postponement",
+      "source": "Texas Longhorns On SI"
+    },
+    {
+      "id": "a20270101-11",
+      "slot": "right",
+      "headline": "Gators 0-4 in SEC openers under Golden",
+      "url": "https://floridagators.com/news/2027/1/1/mens-basketball-sec-opener-florida-at-texas-jan-2-2027",
+      "source": "FloridaGators.com"
+    },
+    {
+      "id": "a20270101-10",
+      "slot": "center",
+      "headline": "Rose Bowl, Florida tip nearly collide",
+      "url": "https://sports.yahoo.com/college-football/articles/move-basketball-game-texas-longhorns-205522909.html",
+      "source": "Austin American-Statesman"
+    },
+    {
       "id": "a20270101-9",
       "slot": "right",
       "headline": "Horns force 23 turnovers at Georgia",
@@ -318,13 +346,6 @@
       "headline": "Bijan lone Longhorn in Pro Bowl",
       "url": "https://hookemheadlines.com/bijan-robinson-undeniably-earned-pro-bowl-spot-but-few-texas-longhorn-legends-snubbed",
       "source": "Hook 'Em Headlines"
-    },
-    {
-      "id": "a20261231-b",
-      "slot": "left",
-      "headline": "[Rose Parade] postponed, game still on",
-      "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
-      "source": "ESPN"
     },
     {
       "id": "a20261231-12",
